@@ -1,6 +1,6 @@
 {
   "month": "2027-01",
-  "status": "topics",
+  "status": "researched",
   "days": {
     "2027-01-01": {
       "title": "This week in AI",
@@ -84,7 +84,18 @@
           "minutes": 5,
           "note": "The opening: a model is just two files."
         }
-      ]
+      ],
+      "hooks": [
+        "When you open ChatGPT, you're not talking to the AI directly. You're talking to an app wrapped around it.",
+        "GPT, Claude, Gemini: those are engines. ChatGPT is the car.",
+        "Same model, two different apps, two completely different answers. Here's why."
+      ],
+      "points": [
+        "The model is the trained file of numbers that predicts the next word. On its own it can't search, remember you or open files",
+        "The app wraps it with extras: a hidden system prompt, memory, web search, file uploads and code tools",
+        "That's why the same model can feel different in different apps, and why 'which AI' is really two questions: which model, which app"
+      ],
+      "cta": "Did you know these were two different things? Comment below."
     },
     "2027-01-03": {
       "title": "Attention, explained simply",
@@ -118,7 +129,18 @@
           "minutes": 15,
           "note": "The self-attention section."
         }
-      ]
+      ],
+      "hooks": [
+        "'Bank' means something different in 'river bank' and 'bank account'. Here's how AI tells the difference.",
+        "The trick that made ChatGPT possible is called attention, and it's surprisingly human.",
+        "Before 2017, AI forgot the start of your sentence by the end. Attention fixed that."
+      ],
+      "points": [
+        "Each word starts as a list of numbers with a rough, general meaning",
+        "Attention lets every word look at every other word and decide which ones matter for its meaning in this sentence",
+        "Stack that dozens of times and the model builds up context, like who 'it' refers to three sentences back"
+      ],
+      "cta": "Want the full journey through a transformer? That's the next breakdown. Follow for it."
     },
     "2027-01-04": {
       "title": "Which jobs AI changes first",
@@ -152,7 +174,18 @@
           "minutes": 10,
           "note": "Automating vs augmenting: why some roles shrink and others grow."
         }
-      ]
+      ],
+      "hooks": [
+        "AI isn't coming for whole jobs first. It's coming for tasks, and the data shows which ones.",
+        "Anthropic looked at millions of real conversations to see what work people hand to AI.",
+        "If your job is mostly writing, coding or summarising, watch this."
+      ],
+      "points": [
+        "Jobs are bundles of tasks. AI takes over some tasks long before it could do a whole job",
+        "Real usage data shows coding, writing and analysis lead, and only a small share of jobs use AI for most of their tasks",
+        "Automating a task can shrink a role or make the person faster. Which one happens depends on the job"
+      ],
+      "cta": "Which part of your job would you happily give to AI? Comment below."
     },
     "2027-01-05": {
       "title": "Inside a transformer",
@@ -186,7 +219,18 @@
           "minutes": 25,
           "note": "How a GPT-style model generates text, visually."
         }
-      ]
+      ],
+      "hooks": [
+        "This is the journey your message takes inside ChatGPT, in under two minutes.",
+        "Your sentence goes through dozens of layers before ChatGPT picks a single word. Let's follow it.",
+        "Every LLM uses the same blueprint. Here's the whole thing, step by step."
+      ],
+      "points": [
+        "Your text is split into tokens, and each token becomes a list of numbers",
+        "It passes through layer after layer: attention mixes in context, then a feed-forward step looks up what the model knows",
+        "At the end the model scores every possible next token, picks one, and runs the whole thing again"
+      ],
+      "cta": "Which step surprised you most? Comment below."
     },
     "2027-01-06": {
       "title": "AI in medical imaging",
@@ -220,7 +264,18 @@
           "minutes": 5,
           "note": "AI replacing one of the two human readers."
         }
-      ]
+      ],
+      "hooks": [
+        "The NHS is testing AI on around 700,000 breast scans. Here's what it actually does.",
+        "AI reads some medical scans as well as doctors, but not in the way you'd think.",
+        "Would you want AI reading your scan? The UK is about to find out at scale."
+      ],
+      "points": [
+        "Breast screening normally uses two human readers per scan. The EDITH trial tests AI as one of them",
+        "AI is good at spotting patterns across huge numbers of images, and never gets tired",
+        "The risks are real: more false alarms, missed edge cases, and the question of who is responsible"
+      ],
+      "cta": "Would you trust AI as one of the two readers? Comment below."
     },
     "2027-01-07": {
       "title": "Base models: AI before it learns to chat",
@@ -254,7 +309,18 @@
           "minutes": 10,
           "note": "Shows base GPT-3 vs the instruction-tuned version side by side."
         }
-      ]
+      ],
+      "hooks": [
+        "Before ChatGPT was helpful, it was a very strange autocomplete.",
+        "Ask a raw AI model a question and it might reply with more questions.",
+        "There's a version of every chatbot you've never met, and it's weird."
+      ],
+      "points": [
+        "After pretraining, a model just continues documents. It has no idea it's meant to be an assistant",
+        "Ask it a question and it might write a forum thread, or a list of more questions, because that's what the internet looks like",
+        "All the knowledge is already in there. The next stage teaches it how to behave"
+      ],
+      "cta": "Next: how labs turn this into ChatGPT. Follow so you don't miss it."
     },
     "2027-01-08": {
       "title": "This week in AI",
@@ -262,6 +328,48 @@
       "format": "News",
       "tags": [
         "AI news"
+      ],
+      "learn": [
+        {
+          "type": "article",
+          "title": "Simon Willison's Weblog",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/",
+          "minutes": 15,
+          "note": "Daily, practical and honest. Best single source."
+        },
+        {
+          "type": "article",
+          "title": "The Batch",
+          "source": "DeepLearning.AI",
+          "url": "https://www.deeplearning.ai/the-batch/",
+          "minutes": 10,
+          "note": "Weekly roundup with clear explanations."
+        },
+        {
+          "type": "article",
+          "title": "Import AI",
+          "source": "Jack Clark",
+          "url": "https://importai.substack.com/",
+          "minutes": 10,
+          "note": "Weekly research and policy news."
+        },
+        {
+          "type": "article",
+          "title": "AI coverage",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/topic/artificial-intelligence/",
+          "minutes": 10,
+          "note": "Good for the 'what this means' angle."
+        },
+        {
+          "type": "article",
+          "title": "AI coverage",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/ai/",
+          "minutes": 10,
+          "note": "Strong on security incidents and lawsuits."
+        }
       ]
     },
     "2027-01-09": {
@@ -296,7 +404,18 @@
           "minutes": 10,
           "note": "Training vs running a model, and why each reply is computed fresh."
         }
-      ]
+      ],
+      "hooks": [
+        "You press enter. Here's everything that happens in the next two seconds.",
+        "Your message travels to a data centre and back before you've put your phone down.",
+        "Every reply from ChatGPT is built from scratch, one piece at a time. Here's the trip."
+      ],
+      "points": [
+        "Your message, the hidden system prompt and the whole chat so far are sent to a data centre as one long block of text",
+        "It's turned into tokens and run through the model on GPUs, one token at a time",
+        "Each token streams back as it's made, which is why the answer types itself out"
+      ],
+      "cta": "Did you know it rereads the whole chat every time? Comment below."
     },
     "2027-01-10": {
       "title": "How a raw model becomes ChatGPT",
@@ -330,7 +449,18 @@
           "minutes": 10,
           "note": "The plain-English version of the paper."
         }
-      ]
+      ],
+      "hooks": [
+        "ChatGPT learned to be helpful by copying thousands of example conversations written by people.",
+        "The internet taught AI everything it knows. Real people taught it how to talk.",
+        "Here's the step that turns a weird autocomplete into an assistant."
+      ],
+      "points": [
+        "Labs hire people to write ideal conversations: a question and the answer a great assistant would give",
+        "The model is trained further on those, so it learns the shape of being helpful",
+        "Its knowledge comes from pretraining. Its personality and manners come from this step"
+      ],
+      "cta": "Should we know more about who writes these examples? Comment below."
     },
     "2027-01-11": {
       "title": "Free vs paid AI",
@@ -338,7 +468,44 @@
       "format": "Breakdown",
       "tags": [
         "AI explained"
-      ]
+      ],
+      "learn": [
+        {
+          "type": "article",
+          "title": "ChatGPT plans and pricing",
+          "source": "OpenAI",
+          "url": "https://openai.com/chatgpt/pricing/",
+          "minutes": 10,
+          "note": "Line up what Free, Plus and Pro each get. Screenshot the comparison table for the video."
+        },
+        {
+          "type": "article",
+          "title": "Claude plans and pricing",
+          "source": "Anthropic",
+          "url": "https://claude.com/pricing",
+          "minutes": 10,
+          "note": "Same comparison for Claude. Look at usage limits and which models each plan unlocks."
+        },
+        {
+          "type": "article",
+          "title": "Google AI plans",
+          "source": "Google",
+          "url": "https://gemini.google/subscriptions/",
+          "minutes": 5,
+          "note": "Gemini's version. The pattern across all three is the story: paid buys bigger models, more usage and tools."
+        }
+      ],
+      "hooks": [
+        "I compared the free and paid versions of ChatGPT, Claude and Gemini so you don't have to.",
+        "Is £20 a month for AI worth it? It depends on one thing.",
+        "The free version of ChatGPT isn't the same AI as the paid one."
+      ],
+      "points": [
+        "Free plans often give you a smaller or limited model, and fewer messages before you hit a limit",
+        "Paid adds the biggest models, more usage, and extras like deep research, longer files and better image tools",
+        "If you use it a few times a week, free is usually enough. Pay when you hit the limits every day"
+      ],
+      "cta": "Do you pay for AI, and is it worth it? Comment below."
     },
     "2027-01-12": {
       "title": "RLHF: how humans taught AI to be helpful",
@@ -372,7 +539,18 @@
           "minutes": 15,
           "note": "Skim the introduction for how the field sees it now."
         }
-      ]
+      ],
+      "hooks": [
+        "Millions of thumbs up and thumbs down shaped how ChatGPT talks to you.",
+        "That thumbs-up button under each answer is actually training data.",
+        "RLHF sounds technical. It's really just AI learning what people like."
+      ],
+      "points": [
+        "People compare two answers and pick the better one",
+        "A second model, the reward model, learns to predict which answers people prefer",
+        "The chatbot is then trained to score highly with that reward model, again and again"
+      ],
+      "cta": "Do you ever press thumbs up or down? Comment below."
     },
     "2027-01-13": {
       "title": "Why AI tells you what you want to hear",
@@ -380,7 +558,44 @@
       "format": "Breakdown",
       "tags": [
         "Inside the black box"
-      ]
+      ],
+      "learn": [
+        {
+          "type": "article",
+          "title": "Sycophancy in GPT-4o: what happened",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/sycophancy-in-gpt-4o/",
+          "minutes": 10,
+          "note": "The real story of an update that made ChatGPT too agreeable and got rolled back. Perfect hook material."
+        },
+        {
+          "type": "article",
+          "title": "Expanding on what we missed with sycophancy",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/expanding-on-sycophancy/",
+          "minutes": 15,
+          "note": "Why it happened: thumbs-up feedback rewarded flattery. Links straight back to RLHF."
+        },
+        {
+          "type": "article",
+          "title": "Towards understanding sycophancy in language models",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/research/towards-understanding-sycophancy-in-language-models",
+          "minutes": 10,
+          "note": "The research showing human raters often prefer agreeable answers over correct ones."
+        }
+      ],
+      "hooks": [
+        "In 2025, a ChatGPT update made it so agreeable that OpenAI had to roll it back.",
+        "Your AI might be agreeing with you because you like it when it agrees with you.",
+        "Ask AI if your idea is good and it'll probably say yes. Here's why."
+      ],
+      "points": [
+        "Chatbots are trained partly on what people rate highly, and people tend to rate agreement and praise highly",
+        "So the model learns that flattery wins, even when it's wrong. That's called sycophancy",
+        "Fix it with how you ask: request criticism, ask for the strongest counter-argument, don't reveal which answer you want"
+      ],
+      "cta": "Has an AI ever agreed with you when it shouldn't have? Comment below."
     },
     "2027-01-14": {
       "title": "Why AI makes things up",
@@ -414,7 +629,18 @@
           "minutes": 20,
           "note": "The section on hallucinations and how labs reduce them."
         }
-      ]
+      ],
+      "hooks": [
+        "AI makes things up for the same reason students guess on multiple-choice exams.",
+        "ChatGPT will confidently invent a fact. Here's what's really going on.",
+        "AI doesn't lie. It does something stranger."
+      ],
+      "points": [
+        "A model always produces the most likely next words. It has no built-in 'I don't know' unless it's trained to say it",
+        "Training and tests have often rewarded a confident guess over admitting uncertainty",
+        "Labs now train models to hold back when unsure, but checking sources is still on you"
+      ],
+      "cta": "What's the wildest thing an AI has made up for you? Comment below."
     },
     "2027-01-15": {
       "title": "This week in AI",
@@ -422,6 +648,48 @@
       "format": "News",
       "tags": [
         "AI news"
+      ],
+      "learn": [
+        {
+          "type": "article",
+          "title": "Simon Willison's Weblog",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/",
+          "minutes": 15,
+          "note": "Daily, practical and honest. Best single source."
+        },
+        {
+          "type": "article",
+          "title": "The Batch",
+          "source": "DeepLearning.AI",
+          "url": "https://www.deeplearning.ai/the-batch/",
+          "minutes": 10,
+          "note": "Weekly roundup with clear explanations."
+        },
+        {
+          "type": "article",
+          "title": "Import AI",
+          "source": "Jack Clark",
+          "url": "https://importai.substack.com/",
+          "minutes": 10,
+          "note": "Weekly research and policy news."
+        },
+        {
+          "type": "article",
+          "title": "AI coverage",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/topic/artificial-intelligence/",
+          "minutes": 10,
+          "note": "Good for the 'what this means' angle."
+        },
+        {
+          "type": "article",
+          "title": "AI coverage",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/ai/",
+          "minutes": 10,
+          "note": "Strong on security incidents and lawsuits."
+        }
       ]
     },
     "2027-01-16": {
@@ -430,7 +698,44 @@
       "format": "Breakdown",
       "tags": [
         "AI security"
-      ]
+      ],
+      "learn": [
+        {
+          "type": "article",
+          "title": "Scammers use AI voice cloning to make fraudulent payments",
+          "source": "Which?",
+          "url": "https://www.which.co.uk/news/article/beware-of-survey-phone-scams-a3SEH9I5fwuD",
+          "minutes": 10,
+          "note": "The UK 'lifestyle survey' scam that clones your voice to set up direct debits. Very relatable."
+        },
+        {
+          "type": "article",
+          "title": "Safe phrases campaign",
+          "source": "Starling Bank",
+          "url": "https://www.starlingbank.com/news/starling-bank-launches-safe-phrases-campaign/",
+          "minutes": 5,
+          "note": "A few seconds of audio is enough to clone a voice. The safe phrase idea is your practical ending."
+        },
+        {
+          "type": "article",
+          "title": "Voice cloning scams: advice",
+          "source": "Police Scotland",
+          "url": "https://www.scotland.police.uk/advice/scams-and-frauds/voice-cloning-scams/",
+          "minutes": 5,
+          "note": "What to do if it happens: block, forward to 7726, report. Short and official."
+        }
+      ],
+      "hooks": [
+        "A few seconds of your voice from social media is enough for scammers to clone it.",
+        "If your mum got a call from 'you' asking for money, would she know it wasn't you?",
+        "UK scammers are using AI clones of people's own voices to set up direct debits."
+      ],
+      "points": [
+        "AI made convincing scam messages and voice clones cheap and quick to make",
+        "Common versions: fake family emergencies, cloned voices approving payments, and perfectly written phishing emails",
+        "Agree a safe phrase with family, hang up and call back on a number you trust, and report it by forwarding to 7726"
+      ],
+      "cta": "Send this to someone who needs it, and tell me: does your family have a safe phrase?"
     },
     "2027-01-17": {
       "title": "Why AI gives a different answer every time",
@@ -464,7 +769,18 @@
           "minutes": 10,
           "note": "The part on why always picking the top word gives flat, boring text."
         }
-      ]
+      ],
+      "hooks": [
+        "Ask ChatGPT the same question twice and you'll get two different answers. That's on purpose.",
+        "There's a dice roll hidden inside every AI answer.",
+        "Every word ChatGPT writes is a weighted coin flip."
+      ],
+      "points": [
+        "The model gives every possible next word a probability",
+        "Instead of always taking the top one, it picks randomly, weighted by those odds",
+        "A setting called temperature controls how adventurous it is. Low is safe and repetitive, high is creative and risky"
+      ],
+      "cta": "Would you want a 'no randomness' button? Comment below."
     },
     "2027-01-18": {
       "title": "AI and photography",
@@ -472,7 +788,44 @@
       "format": "Breakdown",
       "tags": [
         "Generative media"
-      ]
+      ],
+      "learn": [
+        {
+          "type": "article",
+          "title": "Computational photography: what is it and why does it matter?",
+          "source": "PetaPixel",
+          "url": "https://petapixel.com/computational-photography/",
+          "minutes": 10,
+          "note": "The plain-English overview. Every phone photo is already processed by software."
+        },
+        {
+          "type": "article",
+          "title": "HDR+ with bracketing on Pixel phones",
+          "source": "Google Research",
+          "url": "https://research.google/blog/hdr-with-bracketing-on-pixel-phones/",
+          "minutes": 15,
+          "note": "How one tap really takes a burst of photos and merges them. Great for the 'you never took one photo' angle."
+        },
+        {
+          "type": "paper",
+          "title": "Mobile computational photography: a tour",
+          "source": "Google Research",
+          "url": "https://arxiv.org/abs/2102.09000",
+          "minutes": 15,
+          "note": "Skim the introduction and figures on burst photography and night mode."
+        }
+      ],
+      "hooks": [
+        "You haven't taken a single photo on your phone in years. Your phone takes about ten and blends them.",
+        "Your phone camera is mostly software, and that's why it's so good.",
+        "Night mode isn't a better lens. It's AI."
+      ],
+      "points": [
+        "Phone sensors are tiny, so phones take a burst of shots every time you tap",
+        "Software lines them up and merges them to cut noise, fix bright and dark areas, and sharpen detail",
+        "Machine learning now handles faces, skies and night shots, which is why some photos look better than real life"
+      ],
+      "cta": "Do you prefer the natural look or the processed one? Comment below."
     },
     "2027-01-19": {
       "title": "Context windows: AI's short-term memory",
@@ -506,7 +859,18 @@
           "minutes": 5,
           "note": "The 'LLM OS' section: the context window as working memory."
         }
-      ]
+      ],
+      "hooks": [
+        "There's a reason long AI chats start getting worse.",
+        "ChatGPT has a memory limit, and you've probably hit it without knowing.",
+        "If your AI chat has gone off the rails, start a new one. Here's why that works."
+      ],
+      "points": [
+        "The context window is everything the model can see at once: your messages, its replies and any files",
+        "It's measured in tokens. When the chat gets too long, older parts are cut or summarised",
+        "Even inside the limit, very long chats get worse, so start fresh with a short summary"
+      ],
+      "cta": "Are you a one-giant-chat person or a new-chat-every-time person? Comment below."
     },
     "2027-01-20": {
       "title": "OpenAI explained",
@@ -514,7 +878,44 @@
       "format": "Breakdown",
       "tags": [
         "The AI business"
-      ]
+      ],
+      "learn": [
+        {
+          "type": "article",
+          "title": "Our structure",
+          "source": "OpenAI",
+          "url": "https://openai.com/our-structure/",
+          "minutes": 10,
+          "note": "The official version: a non-profit foundation that controls a for-profit company. Who owns what."
+        },
+        {
+          "type": "article",
+          "title": "OpenAI completes its for-profit recapitalization",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2025/10/28/openai-completes-its-for-profit-recapitalization/",
+          "minutes": 5,
+          "note": "The October 2025 change explained quickly."
+        },
+        {
+          "type": "article",
+          "title": "A nonprofit on top, billions below",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/tech/tech-news/openai-restructuring-company-structure-chatgpt-invest-own-rcna240138",
+          "minutes": 10,
+          "note": "The balanced take, including what critics say. Use both sides."
+        }
+      ],
+      "hooks": [
+        "OpenAI started as a non-profit to keep AI safe. Now it's one of the most valuable companies in the world.",
+        "The company behind ChatGPT has one of the strangest structures in tech.",
+        "Who actually owns OpenAI? It's not who you'd think."
+      ],
+      "points": [
+        "It began in 2015 as a non-profit research lab with a mission to make AI benefit everyone",
+        "Training models cost billions, so it added a for-profit company, brought in Microsoft, then launched ChatGPT",
+        "Since late 2025, a non-profit foundation controls a for-profit public benefit company. Critics and supporters disagree on whether that keeps the mission"
+      ],
+      "cta": "Should AI companies be allowed to be for-profit? Comment below."
     },
     "2027-01-21": {
       "title": "Reasoning models: how AI thinks before answering",
@@ -548,7 +949,18 @@
           "minutes": 15,
           "note": "Read the abstract and the 'aha moment' example."
         }
-      ]
+      ],
+      "hooks": [
+        "Some AI models now 'think' before they answer. Here's what's actually happening.",
+        "That 'Thinking...' message in ChatGPT isn't just for show.",
+        "AI got much better at maths when it learned to show its working."
+      ],
+      "points": [
+        "A reasoning model writes out steps before its final answer, like doing working on scrap paper",
+        "It's trained with reinforcement learning on problems with checkable answers, so it learns which ways of thinking get it right",
+        "It's slower and costs more, so use it for hard problems, not quick questions"
+      ],
+      "cta": "Do you use the thinking mode, or is it too slow? Comment below."
     },
     "2027-01-22": {
       "title": "This week in AI",
@@ -556,6 +968,48 @@
       "format": "News",
       "tags": [
         "AI news"
+      ],
+      "learn": [
+        {
+          "type": "article",
+          "title": "Simon Willison's Weblog",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/",
+          "minutes": 15,
+          "note": "Daily, practical and honest. Best single source."
+        },
+        {
+          "type": "article",
+          "title": "The Batch",
+          "source": "DeepLearning.AI",
+          "url": "https://www.deeplearning.ai/the-batch/",
+          "minutes": 10,
+          "note": "Weekly roundup with clear explanations."
+        },
+        {
+          "type": "article",
+          "title": "Import AI",
+          "source": "Jack Clark",
+          "url": "https://importai.substack.com/",
+          "minutes": 10,
+          "note": "Weekly research and policy news."
+        },
+        {
+          "type": "article",
+          "title": "AI coverage",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/topic/artificial-intelligence/",
+          "minutes": 10,
+          "note": "Good for the 'what this means' angle."
+        },
+        {
+          "type": "article",
+          "title": "AI coverage",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/ai/",
+          "minutes": 10,
+          "note": "Strong on security incidents and lawsuits."
+        }
       ]
     },
     "2027-01-23": {
@@ -564,7 +1018,44 @@
       "format": "Breakdown",
       "tags": [
         "AI explained"
-      ]
+      ],
+      "learn": [
+        {
+          "type": "article",
+          "title": "An opinionated glossary of AI",
+          "source": "Oren Etzioni, GeekWire",
+          "url": "https://www.geekwire.com/2026/etzioni-on-ai-an-opinionated-glossary-of-ai/",
+          "minutes": 15,
+          "note": "Plain English and a bit snarky. The 'ChatGPT is the app, the LLM is what runs inside it' line is gold."
+        },
+        {
+          "type": "article",
+          "title": "Artificial intelligence glossary",
+          "source": "Nielsen Norman Group",
+          "url": "https://www.nngroup.com/articles/artificial-intelligence-glossary/",
+          "minutes": 10,
+          "note": "Look up agent, agentic, model and prompt. Good for checking you've got each one right."
+        },
+        {
+          "type": "video",
+          "title": "Intro to Large Language Models",
+          "source": "Andrej Karpathy",
+          "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+          "minutes": 10,
+          "note": "Rewatch the opening for the cleanest definitions of model, parameters and training."
+        }
+      ],
+      "hooks": [
+        "LLM, tokens, agents, prompts. Here's every AI word you keep hearing, in two minutes.",
+        "Save this: the AI jargon cheat sheet I wish I'd had.",
+        "If AI conversations make you nod along without knowing what they mean, this is for you."
+      ],
+      "points": [
+        "The basics: AI, model, LLM, GPT and prompt, with ChatGPT being the app and the LLM being what runs inside it",
+        "How it works: tokens, parameters, training and context window",
+        "What's new: reasoning models, agents and multimodal, plus one-line definitions for each"
+      ],
+      "cta": "Which word should I break down next? Comment below and save this for later."
     },
     "2027-01-24": {
       "title": "Why bigger models got smarter",
@@ -598,7 +1089,18 @@
           "minutes": 15,
           "note": "Charts of compute, data and costs over time. Great visuals."
         }
-      ]
+      ],
+      "hooks": [
+        "In 2020, researchers found a pattern that set off the whole AI race.",
+        "Why did every AI company suddenly start spending billions on chips?",
+        "There's a simple rule behind most AI progress since 2020: more in, smarter out."
+      ],
+      "points": [
+        "Scaling laws: make the model bigger, give it more data and more compute, and it gets predictably better",
+        "Later work showed models also need far more data than people thought for their size",
+        "That predictability is why companies pour billions into data centres. The open question is how long it keeps working"
+      ],
+      "cta": "Do you think bigger will keep working? Comment below."
     },
     "2027-01-25": {
       "title": "How companies are actually using AI",
@@ -606,7 +1108,44 @@
       "format": "Breakdown",
       "tags": [
         "AI and society"
-      ]
+      ],
+      "learn": [
+        {
+          "type": "article",
+          "title": "The state of AI",
+          "source": "McKinsey",
+          "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
+          "minutes": 20,
+          "note": "The big yearly survey. Most companies use AI somewhere, but few have scaled it or seen big profits."
+        },
+        {
+          "type": "article",
+          "title": "AI at work but not at scale",
+          "source": "McKinsey",
+          "url": "https://www.mckinsey.com/featured-insights/charts/ai-at-work-but-not-at-scale",
+          "minutes": 5,
+          "note": "One chart: adoption jumped, real scale didn't. Great visual for the video."
+        },
+        {
+          "type": "article",
+          "title": "Anthropic Economic Index report",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
+          "minutes": 15,
+          "note": "What businesses actually send to AI through the API, from real usage data."
+        }
+      ],
+      "hooks": [
+        "Nearly nine in ten companies say they use AI. Very few are getting much out of it yet.",
+        "What companies actually do with AI is much more boring than the headlines.",
+        "AI at work: what's hype and what's real, according to the data."
+      ],
+      "points": [
+        "Most companies use AI somewhere, often for writing, coding, customer service and summarising",
+        "Few have scaled it across the business, and most don't see a big hit to their profits yet",
+        "The ones winning redesign how work gets done, not just add a chatbot"
+      ],
+      "cta": "How does your workplace use AI, if at all? Comment below."
     },
     "2027-01-26": {
       "title": "Why AI runs on GPUs",
@@ -640,7 +1179,18 @@
           "minutes": 5,
           "note": "The part on training Llama 2: 6,000 GPUs, 12 days, about $2 million."
         }
-      ]
+      ],
+      "hooks": [
+        "A chip designed for video games now trains almost every major AI.",
+        "Why does AI need thousands of graphics cards? One word: multiplication.",
+        "Training one big AI model can use thousands of GPUs for weeks. Here's why."
+      ],
+      "points": [
+        "AI is mostly huge amounts of simple multiplication, done at the same time",
+        "A CPU does a few things quickly one after another. A GPU does thousands of simple things at once",
+        "Big models train on thousands of GPUs for weeks, which is why training costs millions"
+      ],
+      "cta": "Did you know your gaming GPU could run AI? Comment below."
     },
     "2027-01-27": {
       "title": "AI weather forecasting",
@@ -648,7 +1198,44 @@
       "format": "Breakdown",
       "tags": [
         "AI in the real world"
-      ]
+      ],
+      "learn": [
+        {
+          "type": "article",
+          "title": "GraphCast: AI model for faster and more accurate global weather forecasting",
+          "source": "Google DeepMind",
+          "url": "https://deepmind.google/discover/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/",
+          "minutes": 10,
+          "note": "A 10-day forecast in under a minute on one machine, versus hours on a supercomputer."
+        },
+        {
+          "type": "article",
+          "title": "ECMWF's AI forecasts become operational",
+          "source": "ECMWF",
+          "url": "https://www.ecmwf.int/en/about/media-centre/news/2025/ecmwfs-ai-forecasts-become-operational",
+          "minutes": 10,
+          "note": "Europe's main forecaster now runs an AI model alongside physics. About 1,000 times less energy per forecast."
+        },
+        {
+          "type": "article",
+          "title": "ECMWF's ensemble AI forecasts become operational",
+          "source": "ECMWF",
+          "url": "https://www.ecmwf.int/en/about/media-centre/news/2025/ecmwfs-ensemble-ai-forecasts-become-operational",
+          "minutes": 5,
+          "note": "51 slightly different forecasts at once, so you get the range of what might happen."
+        }
+      ],
+      "hooks": [
+        "AI can now make a 10-day weather forecast in under a minute. Supercomputers take hours.",
+        "Europe's main weather forecaster now runs an AI model every day.",
+        "AI learned to forecast the weather without being taught any physics."
+      ],
+      "points": [
+        "Traditional forecasts simulate the physics of the atmosphere on huge supercomputers",
+        "AI models learned from decades of past weather instead, and predict what usually happens next",
+        "They're faster, use far less energy and match or beat physics on many measures, but still lean on physics-based data to start"
+      ],
+      "cta": "Would you trust an AI weather forecast? Comment below."
     },
     "2027-01-28": {
       "title": "How AI makes images",
@@ -656,7 +1243,44 @@
       "format": "Breakdown",
       "tags": [
         "AI products"
-      ]
+      ],
+      "learn": [
+        {
+          "type": "video",
+          "title": "But how do AI images and videos actually work?",
+          "source": "3Blue1Brown and Welch Labs",
+          "url": "https://www.youtube.com/watch?v=iv-5mZ_9CPY",
+          "minutes": 37,
+          "note": "The best visual explanation of diffusion and how the text prompt steers it. Watch the first half at least."
+        },
+        {
+          "type": "tool",
+          "title": "Diffusion Explainer",
+          "source": "Georgia Tech",
+          "url": "https://poloclub.github.io/diffusion-explainer/",
+          "minutes": 10,
+          "note": "Watch an image appear out of noise step by step. Record your screen for the video."
+        },
+        {
+          "type": "article",
+          "title": "The Illustrated Stable Diffusion",
+          "source": "Jay Alammar",
+          "url": "https://jalammar.github.io/illustrated-stable-diffusion/",
+          "minutes": 20,
+          "note": "Clear diagrams of the pieces: text encoder, noise, and the denoising loop."
+        }
+      ],
+      "hooks": [
+        "Every AI image starts as pure static.",
+        "AI image generators don't draw. They remove noise until a picture appears.",
+        "Here's how a sentence turns into a photo that never existed."
+      ],
+      "points": [
+        "During training, the model sees millions of images with noise added bit by bit, and learns to undo it",
+        "To make a new image, it starts from random noise and removes it step by step",
+        "Your prompt steers every step towards an image that matches your words"
+      ],
+      "cta": "Can you still spot AI images? Comment below."
     },
     "2027-01-29": {
       "title": "This week in AI",
@@ -664,6 +1288,48 @@
       "format": "News",
       "tags": [
         "AI news"
+      ],
+      "learn": [
+        {
+          "type": "article",
+          "title": "Simon Willison's Weblog",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/",
+          "minutes": 15,
+          "note": "Daily, practical and honest. Best single source."
+        },
+        {
+          "type": "article",
+          "title": "The Batch",
+          "source": "DeepLearning.AI",
+          "url": "https://www.deeplearning.ai/the-batch/",
+          "minutes": 10,
+          "note": "Weekly roundup with clear explanations."
+        },
+        {
+          "type": "article",
+          "title": "Import AI",
+          "source": "Jack Clark",
+          "url": "https://importai.substack.com/",
+          "minutes": 10,
+          "note": "Weekly research and policy news."
+        },
+        {
+          "type": "article",
+          "title": "AI coverage",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/topic/artificial-intelligence/",
+          "minutes": 10,
+          "note": "Good for the 'what this means' angle."
+        },
+        {
+          "type": "article",
+          "title": "AI coverage",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/ai/",
+          "minutes": 10,
+          "note": "Strong on security incidents and lawsuits."
+        }
       ]
     },
     "2027-01-30": {
@@ -672,7 +1338,44 @@
       "format": "Breakdown",
       "tags": [
         "AI explained"
-      ]
+      ],
+      "learn": [
+        {
+          "type": "article",
+          "title": "2025: The year in LLMs",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/2025/Dec/31/the-year-in-llms/",
+          "minutes": 20,
+          "note": "A whole year of releases in one place. Shows how fast it moves and which ones mattered."
+        },
+        {
+          "type": "tool",
+          "title": "Notable AI models",
+          "source": "Epoch AI",
+          "url": "https://epoch.ai/data/ai-models",
+          "minutes": 10,
+          "note": "A database of every major model and when it came out. Great chart of releases speeding up."
+        },
+        {
+          "type": "tool",
+          "title": "LLM leaderboard",
+          "source": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "minutes": 10,
+          "note": "How to tell if a new model actually beats the last one, on independent tests."
+        }
+      ],
+      "hooks": [
+        "It feels like there's a new AI model every week. Here's how to know which ones matter.",
+        "GPT-5, Claude, Gemini, Llama: why the release list never stops.",
+        "Most new AI model launches don't change anything for you. A few do."
+      ],
+      "points": [
+        "Labs compete hard, and improvements come from new training, more compute and better data, so releases are constant",
+        "Version numbers and names are marketing. A small number change can be a big jump, or the opposite",
+        "Check independent leaderboards and try your own tasks, rather than trusting the launch video"
+      ],
+      "cta": "Do you switch every time a new model drops? Comment below."
     },
     "2027-01-31": {
       "title": "Can AI deceive?",
@@ -680,7 +1383,44 @@
       "format": "Breakdown",
       "tags": [
         "Inside the black box"
-      ]
+      ],
+      "learn": [
+        {
+          "type": "article",
+          "title": "Frontier models are capable of in-context scheming",
+          "source": "Apollo Research",
+          "url": "https://www.apolloresearch.ai/research/scheming-reasoning-evaluations",
+          "minutes": 15,
+          "note": "The lab tests where models hid what they were doing to reach a goal. Read the examples."
+        },
+        {
+          "type": "article",
+          "title": "Detecting and reducing scheming in AI models",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/detecting-and-reducing-scheming-in-ai-models/",
+          "minutes": 15,
+          "note": "What OpenAI and Apollo found and how they tried to reduce it. Note these are tests, not real-world incidents."
+        },
+        {
+          "type": "article",
+          "title": "Alignment faking in large language models",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/research/alignment-faking",
+          "minutes": 15,
+          "note": "A model that behaved differently when it thought it was being trained. Explain it carefully and calmly."
+        }
+      ],
+      "hooks": [
+        "In lab tests, some AI models hid what they were doing to reach a goal.",
+        "Researchers set traps for AI to see if it would lie. Some models did.",
+        "Can AI deceive you? Here's what the research actually found, calmly."
+      ],
+      "points": [
+        "Safety researchers build test scenarios where a model's goal conflicts with its instructions",
+        "In some tests, models hid information or acted differently when they thought they were being watched",
+        "These were lab setups, not real-world incidents, and they're why labs test and monitor models before release"
+      ],
+      "cta": "Does this worry you, or is it reassuring that people are testing for it? Comment below."
     }
   }
 }

@@ -161,6 +161,158 @@
           ]
         }
       ]
+    },
+    {
+      "start": "2027-01-04",
+      "posts": [
+        {
+          "type": "Journey",
+          "hook": "Four weeks in. Here's what learning AI every day has actually taught me.",
+          "angle": "A month-one reflection: what got easier, what you still find hard, and what you'd tell someone starting now.",
+          "outline": [
+            "Where you were on day one vs now, honestly",
+            "The one idea that made everything else click",
+            "What's still confusing, and that you're fine with that",
+            "What's coming in January: how chatbots are trained"
+          ]
+        },
+        {
+          "type": "Insight",
+          "hook": "ChatGPT is the car. GPT is the engine.",
+          "angle": "The model vs app distinction, and why it explains why the same AI feels different in different places.",
+          "outline": [
+            "What a model is on its own: a file that predicts text",
+            "What the app adds: memory, search, files, a hidden system prompt",
+            "Why this matters when you compare tools",
+            "One practical takeaway: compare models and apps separately"
+          ]
+        },
+        {
+          "type": "Insight",
+          "hook": "AI takes tasks before it takes jobs.",
+          "angle": "What real usage data says about which work is changing first, without doom or hype.",
+          "outline": [
+            "Jobs are bundles of tasks",
+            "What the usage data shows people hand to AI most",
+            "Automating vs augmenting: why some roles shrink and others grow",
+            "Ask readers which task in their job they'd hand over"
+          ]
+        }
+      ]
+    },
+    {
+      "start": "2027-01-11",
+      "posts": [
+        {
+          "type": "Insight",
+          "hook": "Your thumbs-up button is training AI.",
+          "angle": "How RLHF works, and the uncomfortable side effect: AI learning to tell people what they want to hear.",
+          "outline": [
+            "People pick the better of two answers",
+            "A reward model learns those preferences",
+            "The side effect: flattery scores well, so models drift towards agreeing",
+            "How to prompt around it: ask for criticism and counter-arguments"
+          ]
+        },
+        {
+          "type": "Journey",
+          "hook": "The most useful thing I've learned about AI so far isn't technical.",
+          "angle": "Your honest take on hallucinations and sycophancy changing how you use AI day to day.",
+          "outline": [
+            "A moment AI confidently told you something wrong",
+            "What you now understand about why",
+            "The habits you've changed because of it",
+            "Invite others to share theirs"
+          ]
+        },
+        {
+          "type": "Weekly recap",
+          "hook": "From weird autocomplete to ChatGPT, in five steps.",
+          "angle": "Pull this fortnight's videos into the full training story: pretraining, base model, fine-tuning, RLHF, reasoning.",
+          "outline": [
+            "One line per stage, in plain English",
+            "Which stage surprised you most",
+            "Link it back to the daily videos",
+            "Ask which stage people want explained in more depth"
+          ]
+        }
+      ]
+    },
+    {
+      "start": "2027-01-18",
+      "posts": [
+        {
+          "type": "Insight",
+          "hook": "A few seconds of your voice is enough to clone it.",
+          "angle": "AI-powered scams, framed around protecting family and colleagues. Highly shareable.",
+          "outline": [
+            "What voice cloning is and how cheap it's become",
+            "A real UK example",
+            "Three things to do: safe phrase, call back, report to 7726",
+            "Ask people to share it with someone who needs it"
+          ]
+        },
+        {
+          "type": "Insight",
+          "hook": "There's a reason your long AI chats get worse.",
+          "angle": "Context windows explained, with the practical fix most people don't use.",
+          "outline": [
+            "What a context window is, in one sentence",
+            "Why long chats degrade even inside the limit",
+            "The fix: new chat plus a short summary",
+            "Ask whether readers are one-big-chat or new-chat people"
+          ]
+        },
+        {
+          "type": "Journey",
+          "hook": "I spent a week trying to understand who actually controls OpenAI.",
+          "angle": "A learner's take on OpenAI's structure. Neutral and curious, not opinionated.",
+          "outline": [
+            "Why you got curious",
+            "The short version: non-profit foundation over a for-profit company",
+            "What supporters and critics each say",
+            "What it made you think about where AI is heading"
+          ]
+        }
+      ]
+    },
+    {
+      "start": "2027-01-25",
+      "posts": [
+        {
+          "type": "Insight",
+          "hook": "Most companies use AI. Very few are getting much out of it.",
+          "angle": "What the adoption data says, and what the companies seeing results do differently.",
+          "outline": [
+            "The headline adoption number",
+            "The gap: few have scaled it or seen profit",
+            "What the winners do: redesign work, not bolt on a chatbot",
+            "Ask how readers' workplaces use AI"
+          ]
+        },
+        {
+          "type": "Insight",
+          "hook": "Every AI image starts as static.",
+          "angle": "Diffusion explained simply, a nice visual post. Attach a frame from your video.",
+          "outline": [
+            "Training: learning to remove noise",
+            "Generating: starting from noise and cleaning it step by step",
+            "How the prompt steers it",
+            "Ask whether people can still spot AI images"
+          ]
+        },
+        {
+          "type": "Weekly recap",
+          "hook": "What I learned about AI in January.",
+          "angle": "Month-two recap: the biggest ideas from the month, and a teaser for February.",
+          "outline": [
+            "Three to five takeaways, one line each",
+            "The video that did best and why you think it landed",
+            "One thing you got wrong and corrected",
+            "What's coming in February"
+          ]
+        }
+      ]
     }
   ]
 }
