@@ -23,7 +23,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Check data files are valid JSON
-        run: for f in data/*.json data/months/*.json; do [ -e "$f" ] || continue; python3 -m json.tool "$f" > /dev/null || { echo "Invalid JSON: $f"; exit 1; }; done
+        run: |
+          for f in data/*.json data/months/*.json; do
+            [ -e "$f" ] || continue
+            python3 -m json.tool "$f" > /dev/null || { echo "Invalid JSON in $f"; exit 1; }
+          done
       - uses: actions/configure-pages@v5
       - name: Collect site files
         run: |
