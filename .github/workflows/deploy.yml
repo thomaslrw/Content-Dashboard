@@ -11,18 +11,19 @@ permissions:
   id-token: write
   actions: read
 
+# One deploy at a time. New runs wait instead of cancelling the one in progress.
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      # Always build the latest main, so a delayed run can never put an older version live.
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Check data files are valid JSON
         run: |
           for f in data/*.json data/months/*.json; do
@@ -36,9 +37,18 @@ jobs:
           cp index.html styles.css app.js config.js _site/
           cp -r data vendor img _site/
           # cache-bust: browsers fetch fresh files after every deploy
-          sed -i "s/__V__/${GITHUB_SHA::8}/g" _site/index.html
+          sed -i "s/__V__/$(git rev-parse --short=8 HEAD)/g" _site/index.html
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
+
+  # Deploying in a separate job means the upload has fully finished first.
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v5
