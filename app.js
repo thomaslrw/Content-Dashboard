@@ -1,0 +1,423 @@
+// Content Dashboard
+// Plan and research live in data/ (plan.json + one file per month in data/months/).
+// Progress lives in Supabase when configured (config.js), otherwise in this browser.
+
+const STAGES = ["Not started", "Learning", "Filming", "Editing", "Posted"];
+const LOCAL_KEY = "content-dashboard-progress-v1";
+const SUPABASE_ESM = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/+esm";
+
+const $ = (s) => document.querySelector(s);
+const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const safeUrl = (u) => (typeof u === "string" && u.startsWith("https://") ? u : null);
+
+// ---------- dates (always local, never UTC) ----------
+const pad = (n) => String(n).padStart(2, "0");
+const keyOf = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+const monthOf = (k) => k.slice(0, 7);
+const parse = (k) => { const [y, m, d] = k.split("-").map(Number); return new Date(y, m - 1, d); };
+const addDays = (k, n) => { const d = parse(k); d.setDate(d.getDate() + n); return keyOf(d); };
+const todayKey = () => keyOf(new Date());
+const fmt = (k, opts) => parse(k).toLocaleDateString("en-GB", opts);
+const monthName = (m) => parse(m + "-01").toLocaleDateString("en-GB", { month: "long", year: "numeric" });
+
+// ---------- state ----------
+const state = {
+  plan: null,
+  days: {},          // date -> day content from month files
+  monthStatus: {},   // "2027-01" -> "researched" | "topics"
+  progress: {},      // date -> { stage, notes, learned: [] }
+  allDays: [],
+  months: [],
+  viewMonth: null,
+  sb: null,
+  user: null,
+};
+
+// ---------- storage ----------
+function loadLocal() {
+  try { return JSON.parse(localStorage.getItem(LOCAL_KEY)) || {}; } catch { return {}; }
+}
+function saveLocal() {
+  try { localStorage.setItem(LOCAL_KEY, JSON.stringify(state.progress)); } catch { /* storage unavailable */ }
+}
+const entry = (k) => state.progress[k] || { stage: 0, notes: "", learned: [] };
+
+const pending = new Map();
+function saveDay(k, patch) {
+  state.progress[k] = { ...entry(k), ...patch };
+  saveLocal();
+  if (!state.sb || !state.user) return Promise.resolve("local");
+  // one write at a time per day, coalescing quick edits
+  clearTimeout(pending.get(k));
+  return new Promise((resolve) => {
+    pending.set(k, setTimeout(async () => {
+      const e = state.progress[k];
+      const { error } = await state.sb.from("progress").upsert(
+        { user_id: state.user.id, day: k, stage: e.stage, notes: e.notes, learned: e.learned, updated_at: new Date().toISOString() },
+        { onConflict: "user_id,day" }
+      );
+      setSync(error ? "Sync failed, saved here" : "Synced", !error);
+      resolve(error ? "error" : "cloud");
+    }, 500));
+  });
+}
+
+async function loadCloud() {
+  const { data, error } = await state.sb.from("progress").select("day, stage, notes, learned");
+  if (error) { setSync("Sync failed, saved here", false); return; }
+  const cloud = {};
+  for (const r of data) cloud[r.day] = { stage: r.stage, notes: r.notes || "", learned: Array.isArray(r.learned) ? r.learned : [] };
+  // push anything saved on this device before signing in that the cloud doesn't have
+  const local = state.progress;
+  const missing = Object.keys(local).filter((k) => !cloud[k] && (local[k].stage || local[k].notes || local[k].learned?.length));
+  if (missing.length) {
+    await state.sb.from("progress").upsert(
+      missing.map((k) => ({ user_id: state.user.id, day: k, stage: local[k].stage, notes: local[k].notes, learned: local[k].learned || [] })),
+      { onConflict: "user_id,day" }
+    );
+    for (const k of missing) cloud[k] = local[k];
+  }
+  state.progress = cloud;
+  saveLocal();
+  setSync("Synced", true);
+}
+
+function setSync(text, ok) {
+  const s = $("#sync-status");
+  s.textContent = text;
+  s.classList.toggle("ok", !!ok);
+}
+
+async function initSupabase() {
+  const cfg = window.DASHBOARD_CONFIG || {};
+  if (!cfg.supabaseUrl || !cfg.supabaseAnonKey) { setSync("Saved on this device", false); return; }
+  try {
+    const { createClient } = await import(SUPABASE_ESM);
+    state.sb = createClient(cfg.supabaseUrl, cfg.supabaseAnonKey);
+  } catch {
+    setSync("Saved on this device", false);
+    return;
+  }
+  const btn = $("#sync-btn");
+  btn.hidden = false;
+  const { data } = await state.sb.auth.getSession();
+  await onAuth(data.session);
+  state.sb.auth.onAuthStateChange((_e, session) => { if ((session?.user?.id || null) !== (state.user?.id || null)) onAuth(session); });
+  btn.addEventListener("click", async () => {
+    if (state.user) { await state.sb.auth.signOut(); } else { $("#login-msg").textContent = ""; $("#login").showModal(); }
+  });
+}
+
+async function onAuth(session) {
+  state.user = session?.user || null;
+  const btn = $("#sync-btn");
+  if (state.user) {
+    btn.textContent = "Sign out";
+    setSync("Syncing", false);
+    await loadCloud();
+  } else {
+    btn.textContent = "Sign in to sync";
+    setSync("Saved on this device", false);
+  }
+  render();
+}
+
+function bindLogin() {
+  const dlg = $("#login");
+  $("#login-cancel").addEventListener("click", () => dlg.close());
+  $("#login-form").addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    if (!state.sb) return;
+    const email = $("#login-email").value.trim();
+    const msg = $("#login-msg");
+    msg.textContent = "Sending...";
+    const { error } = await state.sb.auth.signInWithOtp({ email, options: { emailRedirectTo: location.origin + location.pathname } });
+    msg.textContent = error ? "Couldn't send the link: " + error.message : "Check your email for the sign-in link.";
+  });
+}
+
+// ---------- data ----------
+async function loadData() {
+  const res = await fetch("data/plan.json", { cache: "no-cache" });
+  if (!res.ok) throw new Error("Couldn't load data/plan.json");
+  state.plan = await res.json();
+
+  state.allDays = [];
+  for (let k = state.plan.start; k <= state.plan.end; k = addDays(k, 1)) state.allDays.push(k);
+  state.months = [...new Set(state.allDays.map(monthOf))];
+
+  const files = await Promise.all((state.plan.months || []).map(async (m) => {
+    try {
+      const r = await fetch(`data/months/${m}.json`, { cache: "no-cache" });
+      return r.ok ? await r.json() : null;
+    } catch { return null; }
+  }));
+  for (const f of files) {
+    if (!f || !f.month) continue;
+    state.monthStatus[f.month] = f.status === "researched" ? "researched" : "topics";
+    for (const [k, d] of Object.entries(f.days || {})) state.days[k] = d;
+  }
+}
+
+const phaseOf = (k) => (state.plan.phases || []).find((p) => k >= p.from && k <= p.to);
+const dayNumber = (k) => state.allDays.indexOf(k) + 1;
+const inRange = (k) => k >= state.plan.start && k <= state.plan.end;
+const clampDay = (k) => (k < state.plan.start ? state.plan.start : k > state.plan.end ? state.plan.end : k);
+
+// ---------- stats ----------
+function renderStats() {
+  const t = todayKey();
+  const total = state.allDays.length;
+  const posted = state.allDays.filter((k) => entry(k).stage === 4).length;
+  let streak = 0;
+  let k = entry(t).stage === 4 ? t : addDays(t, -1);
+  while (inRange(k) && entry(k).stage === 4) { streak++; k = addDays(k, -1); }
+
+  if (t < state.plan.start) {
+    const n = Math.round((parse(state.plan.start) - parse(t)) / 864e5);
+    $("#s-day").textContent = n; $("#s-day-l").textContent = n === 1 ? "Day until start" : "Days until start";
+  } else if (t > state.plan.end) {
+    $("#s-day").textContent = total; $("#s-day-l").textContent = "Days, finished";
+  } else {
+    $("#s-day").textContent = dayNumber(t); $("#s-day-l").textContent = `Day of ${total}`;
+  }
+  $("#s-posted").textContent = posted;
+  $("#s-streak").textContent = streak;
+  const pct = Math.round((posted / total) * 100);
+  $("#s-pct").textContent = pct + "%";
+  $("#yearbar-fill").style.width = pct + "%";
+  $("#range").textContent = `One video a day, ${fmt(state.plan.start, { day: "numeric", month: "short", year: "numeric" })} to ${fmt(state.plan.end, { day: "numeric", month: "short", year: "numeric" })}`;
+}
+
+// ---------- day view ----------
+function renderDay(k) {
+  const el = $("#view-day");
+  const d = state.days[k] || {};
+  const e = entry(k);
+  const ph = phaseOf(k);
+  const isToday = k === todayKey();
+  const learn = Array.isArray(d.learn) ? d.learn : [];
+  const mins = learn.reduce((a, r) => a + (Number(r.minutes) || 0), 0);
+  const prev = k > state.plan.start ? addDays(k, -1) : null;
+  const next = k < state.plan.end ? addDays(k, 1) : null;
+  const ms = state.monthStatus[monthOf(k)];
+
+  const learnHtml = learn.length
+    ? `<ul class="learn">${learn.map((r, i) => {
+        const url = safeUrl(r.url);
+        const t = url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(r.title)}</a>` : esc(r.title);
+        const meta = [r.source, r.note].filter(Boolean).map(esc).join(" · ");
+        return `<li>
+          <input type="checkbox" data-learn="${i}" aria-label="Done: ${esc(r.title)}" ${e.learned.includes(i) ? "checked" : ""}>
+          <div><span class="type">${esc(r.type || "link")}</span> ${t}${meta ? `<div class="meta">${meta}</div>` : ""}</div>
+          ${r.minutes ? `<span class="mins">${esc(r.minutes)} min</span>` : ""}
+        </li>`;
+      }).join("")}</ul>`
+    : `<p class="empty-state">${ms === "topics" ? "Learning resources arrive with this month's research drop." : "Topic and learning resources arrive with the research drop for this month."}</p>`;
+
+  el.innerHTML = `
+    <div class="day-head">
+      <div>
+        <div class="kicker">${isToday ? "Today · " : ""}Day ${dayNumber(k)} of ${state.allDays.length}</div>
+        <h2>${esc(fmt(k, { weekday: "long", day: "numeric", month: "long", year: "numeric" }))}</h2>
+      </div>
+      <div class="pager">
+        <button class="btn ghost" data-go="${prev || ""}" ${prev ? "" : "disabled"} aria-label="Previous day">← Prev</button>
+        ${isToday ? "" : `<button class="btn ghost" data-go="${clampDay(todayKey())}">Today</button>`}
+        <button class="btn ghost" data-go="${next || ""}" ${next ? "" : "disabled"} aria-label="Next day">Next →</button>
+      </div>
+    </div>
+
+    <article class="card">
+      <div class="pills">
+        ${ph ? `<span class="pill phase">${esc(ph.name)}</span>` : ""}
+        ${d.format ? `<span class="pill">${esc(d.format)}</span>` : ""}
+        ${(d.tags || []).map((t) => `<span class="pill">${esc(t)}</span>`).join("")}
+      </div>
+      <h3 class="video-title ${d.title ? "" : "empty"}">${esc(d.title || "Topic coming soon")}</h3>
+      ${d.topic ? `<p class="lead">${esc(d.topic)}</p>` : ""}
+    </article>
+
+    <div class="grid2">
+      <section class="card" aria-labelledby="learn-h">
+        <h3 class="section-h" id="learn-h"><span>Learn first</span>${mins ? `<span class="muted small">${Math.round(mins / 6) / 10} hrs total</span>` : ""}</h3>
+        ${learnHtml}
+      </section>
+      <section class="card" aria-labelledby="prog-h">
+        <h3 class="section-h" id="prog-h"><span>Progress</span><span class="muted small">${esc(STAGES[e.stage])}</span></h3>
+        <div class="stages">
+          ${[1, 2, 3, 4].map((s) => `<button class="stage ${e.stage >= s ? "done" : ""} ${e.stage === s ? "cur" : ""}" data-s="${s}" aria-pressed="${e.stage >= s}"><i></i>${STAGES[s]}</button>`).join("")}
+        </div>
+        <label class="small muted" for="notes" style="display:block;margin-top:14px">Notes</label>
+        <textarea id="notes" placeholder="Angles, hooks, things that surprised you...">${esc(e.notes)}</textarea>
+        <div class="save-note" id="save-note" role="status"></div>
+      </section>
+    </div>`;
+
+  el.querySelectorAll("[data-go]").forEach((b) => b.addEventListener("click", () => { if (b.dataset.go) location.hash = "day-" + b.dataset.go; }));
+  el.querySelectorAll(".stage").forEach((b) => b.addEventListener("click", async () => {
+    const s = Number(b.dataset.s);
+    const nextStage = entry(k).stage === s ? s - 1 : s; // tap the current stage again to undo it
+    saveDay(k, { stage: nextStage });
+    renderDay(k); renderStats();
+  }));
+  el.querySelectorAll("[data-learn]").forEach((c) => c.addEventListener("change", () => {
+    const i = Number(c.dataset.learn);
+    const set = new Set(entry(k).learned);
+    c.checked ? set.add(i) : set.delete(i);
+    saveDay(k, { learned: [...set].sort((a, b) => a - b) });
+  }));
+  let t;
+  $("#notes").addEventListener("input", (ev) => {
+    clearTimeout(t);
+    $("#save-note").textContent = "Saving...";
+    t = setTimeout(async () => {
+      const where = await saveDay(k, { notes: ev.target.value });
+      $("#save-note").textContent = where === "cloud" ? "Saved and synced" : "Saved";
+    }, 600);
+  });
+}
+
+// ---------- month view ----------
+function renderMonth(m) {
+  const el = $("#view-month");
+  const i = state.months.indexOf(m);
+  const days = state.allDays.filter((k) => monthOf(k) === m);
+  const posted = days.filter((k) => entry(k).stage === 4).length;
+  const ms = state.monthStatus[m];
+  const statusHtml = ms === "researched" ? `<span class="status researched">Research ready</span>`
+    : ms === "topics" ? `<span class="status topics">Topics only</span>`
+    : `<span class="status none">Not planned yet</span>`;
+  const t = todayKey();
+
+  el.innerHTML = `
+    <div class="month-head">
+      <div>
+        <div class="kicker">${posted} of ${days.length} posted</div>
+        <h2>${esc(monthName(m))} ${statusHtml}</h2>
+      </div>
+      <div class="pager">
+        <button class="btn ghost" data-m="${state.months[i - 1] || ""}" ${i > 0 ? "" : "disabled"}>← Prev</button>
+        <button class="btn ghost" data-m="${state.months[i + 1] || ""}" ${i < state.months.length - 1 ? "" : "disabled"}>Next →</button>
+      </div>
+    </div>
+    <ul class="mlist">
+      ${days.map((k) => {
+        const d = state.days[k] || {};
+        return `<li><a class="mrow ${k === t ? "today" : ""}" href="#day-${k}">
+          <span class="d">${esc(fmt(k, { day: "numeric" }))}<small>${esc(fmt(k, { weekday: "short" }))}</small></span>
+          <span><span class="t ${d.title ? "" : "empty"}">${esc(d.title || "Topic coming soon")}</span>${d.format ? `<span class="f">${esc(d.format)}</span>` : ""}</span>
+          <span class="dot" data-s="${entry(k).stage}" title="${esc(STAGES[entry(k).stage])}"></span>
+        </a></li>`;
+      }).join("")}
+    </ul>`;
+  el.querySelectorAll("[data-m]").forEach((b) => b.addEventListener("click", () => {
+    if (!b.dataset.m) return;
+    state.viewMonth = b.dataset.m;
+    renderMonth(state.viewMonth);
+  }));
+}
+
+// ---------- year view ----------
+function renderYear() {
+  const el = $("#view-year");
+  const t = todayKey();
+  const legend = STAGES.map((s, i) => `<span><span class="dot" data-s="${i}"></span>${s}</span>`).join("");
+  el.innerHTML = `
+    <div class="legend">${legend}<span><span class="cell has" style="width:14px;display:inline-block"></span>Topic planned</span></div>
+    <div class="year-grid">
+      ${state.months.map((m) => {
+        const first = parse(m + "-01");
+        const lead = (first.getDay() + 6) % 7; // Monday first
+        const len = new Date(first.getFullYear(), first.getMonth() + 1, 0).getDate();
+        const keys = Array.from({ length: len }, (_, i) => `${m}-${pad(i + 1)}`);
+        const planned = keys.filter((k) => state.days[k]?.title).length;
+        const posted = keys.filter((k) => entry(k).stage === 4).length;
+        const cells = Array(lead).fill(`<span class="cell out"></span>`).concat(keys.map((k) => {
+          if (!inRange(k)) return `<span class="cell out"></span>`;
+          const d = state.days[k];
+          const label = `${fmt(k, { day: "numeric", month: "short" })}: ${d?.title || "Topic coming soon"} (${STAGES[entry(k).stage]})`;
+          return `<a class="cell ${d?.title ? "has" : ""} ${k === t ? "today" : ""}" data-s="${entry(k).stage}" href="#day-${k}" title="${esc(label)}" aria-label="${esc(label)}"></a>`;
+        }));
+        return `<div class="ymonth">
+          <h3><a href="#month" data-m="${m}">${esc(monthName(m))}</a><span>${posted} posted</span></h3>
+          <div class="cal">${["M", "T", "W", "T", "F", "S", "S"].map((w) => `<span class="wd">${w}</span>`).join("")}${cells.join("")}</div>
+          <div class="ymeta">${planned ? `${planned} topics planned` : "Not planned yet"}${state.monthStatus[m] === "researched" ? " · research ready" : ""}</div>
+        </div>`;
+      }).join("")}
+    </div>`;
+  el.querySelectorAll("[data-m]").forEach((a) => a.addEventListener("click", () => { state.viewMonth = a.dataset.m; }));
+}
+
+// ---------- roadmap view ----------
+function renderRoadmap() {
+  const el = $("#view-roadmap");
+  const t = todayKey();
+  const colours = ["var(--s1)", "var(--s2)", "var(--s3)", "var(--s4)"];
+  const phases = state.plan.phases || [];
+  const total = state.allDays.length;
+  el.innerHTML = `
+    <div class="timeline" aria-hidden="true">
+      ${phases.map((p, i) => {
+        const n = state.allDays.filter((k) => k >= p.from && k <= p.to).length;
+        return `<i style="flex:${n};background:${colours[i % 4]}"></i>`;
+      }).join("")}
+    </div>
+    <div class="phases">
+      ${phases.map((p, i) => {
+        const days = state.allDays.filter((k) => k >= p.from && k <= p.to);
+        const posted = days.filter((k) => entry(k).stage === 4).length;
+        const now = t >= p.from && t <= p.to;
+        return `<article class="phase ${now ? "now" : ""}" style="border-left:4px solid ${colours[i % 4]}">
+          <h3>${esc(p.name)}${now ? ` <span class="pill">Now</span>` : ""}</h3>
+          <div class="when">${esc(fmt(p.from, { day: "numeric", month: "short" }))} to ${esc(fmt(p.to, { day: "numeric", month: "short", year: "numeric" }))} · ${days.length} days · ${posted} posted</div>
+          <p>${esc(p.desc)}</p>
+          <div class="pbar"><i style="width:${days.length ? Math.round((posted / days.length) * 100) : 0}%"></i></div>
+        </article>`;
+      }).join("")}
+    </div>
+    <p class="muted small" style="margin-top:16px">${total} days in the plan. Phases are edited in data/plan.json.</p>`;
+}
+
+// ---------- routing ----------
+function render() {
+  if (!state.plan) return;
+  renderStats();
+  const h = location.hash.slice(1) || "today";
+  let view = h;
+  let day = null;
+  if (h.startsWith("day-")) { day = h.slice(4); view = "day"; }
+  if (view === "today") { view = "day"; day = clampDay(todayKey()); }
+  if (view === "day" && !(day && inRange(day))) { view = "day"; day = clampDay(todayKey()); }
+
+  for (const v of ["day", "month", "year", "roadmap"]) $("#view-" + v).hidden = v !== view;
+  document.querySelectorAll(".tabs a").forEach((a) => {
+    const on = a.dataset.view === view || (a.dataset.view === "today" && view === "day");
+    a.classList.toggle("on", on);
+    if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+  });
+
+  if (view === "day") renderDay(day);
+  else if (view === "month") {
+    if (!state.viewMonth) state.viewMonth = monthOf(clampDay(todayKey()));
+    renderMonth(state.viewMonth);
+  } else if (view === "year") renderYear();
+  else if (view === "roadmap") renderRoadmap();
+}
+
+// ---------- start ----------
+(async () => {
+  state.progress = loadLocal();
+  bindLogin();
+  try {
+    await loadData();
+  } catch (err) {
+    const n = $("#load-error");
+    n.hidden = false;
+    n.textContent = "The plan couldn't load. " + err.message;
+    return;
+  }
+  window.addEventListener("hashchange", () => { render(); window.scrollTo(0, 0); });
+  render();
+  initSupabase();
+})();
