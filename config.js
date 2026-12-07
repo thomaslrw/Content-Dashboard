@@ -4,6 +4,6 @@
 // the row level security rules in supabase/schema.sql.
 // NEVER put the service_role / secret key in this file.
 window.DASHBOARD_CONFIG = {
-  supabaseUrl: "",
-  supabaseAnonKey: ""
+  supabaseUrl: "https://jhrpcclabpogtshmtfrg.supabase.co",
+  supabaseAnonKey: "sb_publishable_L47dVR759YFVhMaIp-jX-g_XHQ9c1bc"
 };
