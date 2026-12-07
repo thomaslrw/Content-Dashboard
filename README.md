@@ -6,9 +6,9 @@ It's a static site hosted free on GitHub Pages. Progress syncs through Supabase'
 
 ## Views
 
-- **Today:** the day's title, topic, phase and format, the articles and videos to learn from (with tick boxes), progress stages (Learning, Filming, Editing, Posted) and notes. Prev and Next move between days.
+- **Today:** the day's title, topic, phase and format, the articles and videos to learn from (with tick boxes), a "Mark as posted" tick and notes. Prev and Next move between days.
 - **Month:** every day of a month with its title and progress, and whether that month's research is ready.
-- **Year:** a calendar for every month, coloured by progress, with planned topics marked.
+- **Year:** a calendar for every month, styled like a GitHub contribution graph, with posted days in green and planned topics marked.
 - **Roadmap:** the phases of the plan, with progress through each.
 
 ## How the content works
