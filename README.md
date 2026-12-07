@@ -1,6 +1,6 @@
 # Content Dashboard
 
-A personal dashboard for a year of daily AI videos (7 Dec 2026 to 31 Dec 2027): today's topic, what to learn first, progress on each video, and the whole year at a glance.
+A personal dashboard for a year of daily AI videos (8 Dec 2026 to 31 Dec 2027): today's topic, what to learn first, progress on each video, and the whole year at a glance.
 
 It's a static site hosted free on GitHub Pages. Progress syncs through Supabase's free tier, or saves in the browser until Supabase is set up.
 

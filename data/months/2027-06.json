@@ -3,6 +3,14 @@
   "status": "topics",
   "days": {
     "2027-06-01": {
+      "title": "The economics of every message",
+      "topic": "API pricing and tokens: what each answer costs to make.",
+      "format": "Breakdown",
+      "tags": [
+        "The AI business"
+      ]
+    },
+    "2027-06-02": {
       "title": "AI in your car",
       "topic": "In-car assistants and driver monitoring.",
       "format": "Breakdown",
@@ -10,20 +18,12 @@
         "AI in the real world"
       ]
     },
-    "2027-06-02": {
+    "2027-06-03": {
       "title": "How agents plan",
       "topic": "Think, act, observe, repeat: the loop behind every agent.",
       "format": "Breakdown",
       "tags": [
         "AI products"
-      ]
-    },
-    "2027-06-03": {
-      "title": "AI agents with your passwords",
-      "topic": "The risks of AI browsers and agents that log in as you.",
-      "format": "Breakdown",
-      "tags": [
-        "AI security"
       ]
     },
     "2027-06-04": {
@@ -35,6 +35,14 @@
       ]
     },
     "2027-06-05": {
+      "title": "AI agents with your passwords",
+      "topic": "The risks of AI browsers and agents that log in as you.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
+    },
+    "2027-06-06": {
       "title": "How AI-generated media gets detected",
       "topic": "Detection methods and why it's an arms race.",
       "format": "Breakdown",
@@ -42,7 +50,7 @@
         "Generative media"
       ]
     },
-    "2027-06-06": {
+    "2027-06-07": {
       "title": "Why AI keeps getting cheaper",
       "topic": "How the price of the same intelligence keeps falling fast.",
       "format": "Breakdown",
@@ -50,7 +58,7 @@
         "The AI business"
       ]
     },
-    "2027-06-07": {
+    "2027-06-08": {
       "title": "AI in sport",
       "topic": "Tracking, tactics and training.",
       "format": "Breakdown",
@@ -58,7 +66,7 @@
         "AI in the real world"
       ]
     },
-    "2027-06-08": {
+    "2027-06-09": {
       "title": "How AI coding assistants work",
       "topic": "What tools like Claude Code and Cursor actually do with your codebase.",
       "format": "Breakdown",
@@ -66,20 +74,12 @@
         "AI products"
       ]
     },
-    "2027-06-09": {
+    "2027-06-10": {
       "title": "What AI can do for hackers",
       "topic": "The offensive side: what's real and what's hype.",
       "format": "Breakdown",
       "tags": [
         "AI security"
-      ]
-    },
-    "2027-06-10": {
-      "title": "AI in game development",
-      "topic": "Assets, characters and procedural worlds.",
-      "format": "Breakdown",
-      "tags": [
-        "Generative media"
       ]
     },
     "2027-06-11": {
@@ -91,6 +91,14 @@
       ]
     },
     "2027-06-12": {
+      "title": "AI in game development",
+      "topic": "Assets, characters and procedural worlds.",
+      "format": "Breakdown",
+      "tags": [
+        "Generative media"
+      ]
+    },
+    "2027-06-13": {
       "title": "Are AI startups just wrappers?",
       "topic": "When building on someone else's model is a real business.",
       "format": "Breakdown",
@@ -98,7 +106,7 @@
         "The AI business"
       ]
     },
-    "2027-06-13": {
+    "2027-06-14": {
       "title": "The next physical AI breakthroughs",
       "topic": "What's close, and what's still years away.",
       "format": "Breakdown",
@@ -106,7 +114,7 @@
         "AI in the real world"
       ]
     },
-    "2027-06-14": {
+    "2027-06-15": {
       "title": "Open vs closed AI models",
       "topic": "Open weights vs locked APIs: who can see inside, and why it matters.",
       "format": "Breakdown",
@@ -114,7 +122,7 @@
         "AI products"
       ]
     },
-    "2027-06-15": {
+    "2027-06-16": {
       "title": "Real AI security failures",
       "topic": "Case studies of what went wrong, and the lessons.",
       "format": "Breakdown",
@@ -122,20 +130,12 @@
         "AI security"
       ]
     },
-    "2027-06-16": {
+    "2027-06-17": {
       "title": "AI in advertising",
       "topic": "How brands are using generative media.",
       "format": "Breakdown",
       "tags": [
         "Generative media"
-      ]
-    },
-    "2027-06-17": {
-      "title": "Anthropic explained",
-      "topic": "The safety-focused lab behind Claude, and how it's different.",
-      "format": "Breakdown",
-      "tags": [
-        "The AI business"
       ]
     },
     "2027-06-18": {
@@ -147,6 +147,14 @@
       ]
     },
     "2027-06-19": {
+      "title": "Anthropic explained",
+      "topic": "The safety-focused lab behind Claude, and how it's different.",
+      "format": "Breakdown",
+      "tags": [
+        "The AI business"
+      ]
+    },
+    "2027-06-20": {
       "title": "Running AI on your own laptop",
       "topic": "Local models: what you need and what you can do offline.",
       "format": "Breakdown",
@@ -154,7 +162,7 @@
         "AI products"
       ]
     },
-    "2027-06-20": {
+    "2027-06-21": {
       "title": "Copyright and AI art",
       "topic": "The legal fight over style and training data, in depth.",
       "format": "Breakdown",
@@ -162,7 +170,7 @@
         "Generative media"
       ]
     },
-    "2027-06-21": {
+    "2027-06-22": {
       "title": "Google DeepMind explained",
       "topic": "Google's AI powerhouse, from AlphaGo to Gemini.",
       "format": "Breakdown",
@@ -170,7 +178,7 @@
         "The AI business"
       ]
     },
-    "2027-06-22": {
+    "2027-06-23": {
       "title": "How AI gets graded",
       "topic": "Benchmarks explained, and why every lab claims to be number one.",
       "format": "Breakdown",
@@ -178,20 +186,12 @@
         "AI products"
       ]
     },
-    "2027-06-23": {
+    "2027-06-24": {
       "title": "Where generative media goes next",
       "topic": "Real-time, interactive and personalised media.",
       "format": "Breakdown",
       "tags": [
         "Generative media"
-      ]
-    },
-    "2027-06-24": {
-      "title": "Meta's AI strategy",
-      "topic": "Why Meta gave its models away, and what changed.",
-      "format": "Breakdown",
-      "tags": [
-        "The AI business"
       ]
     },
     "2027-06-25": {
@@ -203,6 +203,14 @@
       ]
     },
     "2027-06-26": {
+      "title": "Meta's AI strategy",
+      "topic": "Why Meta gave its models away, and what changed.",
+      "format": "Breakdown",
+      "tags": [
+        "The AI business"
+      ]
+    },
+    "2027-06-27": {
       "title": "China's AI labs",
       "topic": "DeepSeek, Qwen and others: how they compete with less compute.",
       "format": "Breakdown",
@@ -210,7 +218,7 @@
         "The AI business"
       ]
     },
-    "2027-06-27": {
+    "2027-06-28": {
       "title": "Microsoft, Amazon and the cloud deals",
       "topic": "Why the cloud giants invest billions in AI labs.",
       "format": "Breakdown",
@@ -218,7 +226,7 @@
         "The AI business"
       ]
     },
-    "2027-06-28": {
+    "2027-06-29": {
       "title": "The AI talent war",
       "topic": "Why top AI researchers get paid like footballers.",
       "format": "Breakdown",
@@ -226,20 +234,12 @@
         "The AI business"
       ]
     },
-    "2027-06-29": {
+    "2027-06-30": {
       "title": "Where the AI money is flowing",
       "topic": "Following the investment from chips to apps.",
       "format": "Breakdown",
       "tags": [
         "The AI business"
-      ]
-    },
-    "2027-06-30": {
-      "title": "AI and new materials",
-      "topic": "Discovering materials that don't exist yet.",
-      "format": "Breakdown",
-      "tags": [
-        "AI in the real world"
       ]
     }
   }

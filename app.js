@@ -199,91 +199,156 @@ function renderStats() {
 }
 
 // ---------- day view ----------
-function renderDay(k) {
-  const el = $("#view-day");
+// Each topic's date is the day it gets posted. You learn it the day before.
+const isLearned = (k) => entry(k).stage >= 1;
+const CHECK = `<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.75.75 0 0 1 1.06-1.06L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg>`;
+const shortDate = (k) => fmt(k, { weekday: "short", day: "numeric", month: "short" });
+
+function topicHead(k) {
+  const d = state.days[k] || {};
+  const ph = phaseOf(k);
+  return `<div class="pills">
+      ${ph ? `<span class="pill ph">${esc(ph.name)}</span>` : ""}
+      ${d.format ? `<span class="pill">${esc(d.format)}</span>` : ""}
+      ${(d.tags || []).map((t) => `<span class="pill">${esc(t)}</span>`).join("")}
+    </div>
+    <h3 class="video-title ${d.title ? "" : "empty"}"><a href="#day-${k}">${esc(d.title || "Topic coming soon")}</a></h3>
+    ${d.topic ? `<p class="lead">${esc(d.topic)}</p>` : ""}`;
+}
+
+function learnList(k) {
   const d = state.days[k] || {};
   const e = entry(k);
-  const ph = phaseOf(k);
-  const isToday = k === todayKey();
   const learn = Array.isArray(d.learn) ? d.learn : [];
-  const mins = learn.reduce((a, r) => a + (Number(r.minutes) || 0), 0);
-  const prev = k > state.plan.start ? addDays(k, -1) : null;
-  const next = k < state.plan.end ? addDays(k, 1) : null;
-  const ms = state.monthStatus[monthOf(k)];
+  if (!learn.length) return `<p class="empty-state">${d.title ? "Learning resources arrive with this month's research drop." : "Topic and resources arrive with this month's research drop."}</p>`;
+  return `<ul class="learn">${learn.map((r, i) => {
+    const url = safeUrl(r.url);
+    const t = url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(r.title)}</a>` : esc(r.title);
+    const meta = [r.source, r.note].filter(Boolean).map(esc).join(" · ");
+    return `<li>
+      <input type="checkbox" data-learn="${i}" data-k="${k}" aria-label="Done: ${esc(r.title)}" ${e.learned.includes(i) ? "checked" : ""}>
+      <div><span class="type">${esc(r.type || "link")}</span> ${t}${meta ? `<div class="meta">${meta}</div>` : ""}</div>
+      ${r.minutes ? `<span class="mins">${esc(r.minutes)} min</span>` : ""}
+    </li>`;
+  }).join("")}</ul>`;
+}
 
-  const learnHtml = learn.length
-    ? `<ul class="learn">${learn.map((r, i) => {
-        const url = safeUrl(r.url);
-        const t = url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(r.title)}</a>` : esc(r.title);
-        const meta = [r.source, r.note].filter(Boolean).map(esc).join(" · ");
-        return `<li>
-          <input type="checkbox" data-learn="${i}" aria-label="Done: ${esc(r.title)}" ${e.learned.includes(i) ? "checked" : ""}>
-          <div><span class="type">${esc(r.type || "link")}</span> ${t}${meta ? `<div class="meta">${meta}</div>` : ""}</div>
-          ${r.minutes ? `<span class="mins">${esc(r.minutes)} min</span>` : ""}
-        </li>`;
-      }).join("")}</ul>`
-    : `<p class="empty-state">${ms === "topics" ? "Learning resources arrive with this month's research drop." : "Topic and learning resources arrive with the research drop for this month."}</p>`;
+const learnMins = (k) => (state.days[k]?.learn || []).reduce((a, r) => a + (Number(r.minutes) || 0), 0);
+const hrs = (m) => (m ? `<span class="muted small">${Math.round(m / 6) / 10} hrs</span>` : "");
 
-  el.innerHTML = `
-    <div class="day-head">
-      <div>
-        <div class="kicker">${isToday ? "Today · " : ""}Day ${dayNumber(k)} of ${state.allDays.length}</div>
-        <h2>${esc(fmt(k, { weekday: "long", day: "numeric", month: "long", year: "numeric" }))}</h2>
-      </div>
-      <div class="pager">
-        <button class="btn ghost" data-go="${prev || ""}" ${prev ? "" : "disabled"} aria-label="Previous day">← Prev</button>
-        ${isToday ? "" : `<button class="btn ghost" data-go="${clampDay(todayKey())}">Today</button>`}
-        <button class="btn ghost" data-go="${next || ""}" ${next ? "" : "disabled"} aria-label="Next day">Next →</button>
-      </div>
-    </div>
+function actionBtn(k, kind) {
+  const on = kind === "post" ? isPosted(k) : isLearned(k);
+  const label = kind === "post" ? (on ? "Posted" : "Mark as posted") : (on ? "Learned" : "Mark as learned");
+  return `<button class="post-btn ${on ? "on" : ""}" data-act="${kind}" data-k="${k}" aria-pressed="${on}">${CHECK}${label}</button>`;
+}
 
-    <article class="card">
-      <div class="pills">
-        ${ph ? `<span class="pill ph">${esc(ph.name)}</span>` : ""}
-        ${d.format ? `<span class="pill">${esc(d.format)}</span>` : ""}
-        ${(d.tags || []).map((t) => `<span class="pill">${esc(t)}</span>`).join("")}
-      </div>
-      <h3 class="video-title ${d.title ? "" : "empty"}">${esc(d.title || "Topic coming soon")}</h3>
-      ${d.topic ? `<p class="lead">${esc(d.topic)}</p>` : ""}
-    </article>
+function notesBox(k, label, placeholder) {
+  return `<label class="small" for="notes-${k}">${label}</label>
+    <textarea id="notes-${k}" data-notes="${k}" placeholder="${placeholder}">${esc(entry(k).notes)}</textarea>
+    <div class="save-note" data-saved="${k}" role="status"></div>`;
+}
 
-    <div class="grid2">
-      <section class="card" aria-labelledby="learn-h">
-        <h3 class="section-h" id="learn-h"><span>Learn first</span>${mins ? `<span class="muted small">${Math.round(mins / 6) / 10} hrs total</span>` : ""}</h3>
-        ${learnHtml}
-      </section>
-      <section class="card" aria-labelledby="prog-h">
-        <h3 class="section-h" id="prog-h"><span>Status</span></h3>
-        <button class="post-btn ${e.stage === 4 ? "on" : ""}" id="post-btn" aria-pressed="${e.stage === 4}">
-          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.75.75 0 0 1 1.06-1.06L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg>
-          ${e.stage === 4 ? "Posted" : "Mark as posted"}
-        </button>
-        <label class="small" for="notes">Notes</label>
-        <textarea id="notes" placeholder="Angles, hooks, things that surprised you...">${esc(e.notes)}</textarea>
-        <div class="save-note" id="save-note" role="status"></div>
-      </section>
-    </div>`;
-
-  el.querySelectorAll("[data-go]").forEach((b) => b.addEventListener("click", () => { if (b.dataset.go) location.hash = "day-" + b.dataset.go; }));
-  $("#post-btn").addEventListener("click", () => {
-    saveDay(k, { stage: isPosted(k) ? 0 : 4 });
-    renderDay(k); renderStats();
-  });
-  el.querySelectorAll("[data-learn]").forEach((c) => c.addEventListener("change", () => {
+function bindTopic(root) {
+  root.querySelectorAll("[data-act]").forEach((b) => b.addEventListener("click", () => {
+    const k = b.dataset.k;
+    const s = entry(k).stage;
+    if (b.dataset.act === "post") saveDay(k, { stage: s === 4 ? 1 : 4 });
+    else saveDay(k, { stage: s >= 1 ? 0 : 1 });
+    render();
+  }));
+  root.querySelectorAll("[data-learn]").forEach((c) => c.addEventListener("change", () => {
+    const k = c.dataset.k;
     const i = Number(c.dataset.learn);
     const set = new Set(entry(k).learned);
     c.checked ? set.add(i) : set.delete(i);
     saveDay(k, { learned: [...set].sort((a, b) => a - b) });
   }));
-  let t;
-  $("#notes").addEventListener("input", (ev) => {
-    clearTimeout(t);
-    $("#save-note").textContent = "Saving...";
-    t = setTimeout(async () => {
-      const where = await saveDay(k, { notes: ev.target.value });
-      $("#save-note").textContent = where === "cloud" ? "Saved and synced" : "Saved";
-    }, 600);
+  root.querySelectorAll("[data-notes]").forEach((ta) => {
+    let timer;
+    ta.addEventListener("input", () => {
+      const k = ta.dataset.notes;
+      const msg = root.querySelector(`[data-saved="${k}"]`);
+      clearTimeout(timer);
+      msg.textContent = "Saving...";
+      timer = setTimeout(async () => {
+        const where = await saveDay(k, { notes: ta.value });
+        msg.textContent = where === "cloud" ? "Saved and synced" : "Saved";
+      }, 600);
+    });
   });
+}
+
+function renderToday() {
+  const el = $("#view-day");
+  const t = todayKey();
+  const postK = inRange(t) ? t : null;
+  const learnK = inRange(addDays(t, 1)) ? addDays(t, 1) : null;
+
+  const postCard = postK ? `
+    <section class="card step ${isPosted(postK) ? "complete" : ""}">
+      <div class="step-head"><span class="step-n">1</span><div><h3>Film, edit and post</h3><p class="muted small">Today's video, learned yesterday</p></div></div>
+      ${topicHead(postK)}
+      <div class="step-body">
+        ${notesBox(postK, "What you learned", "Your notes from yesterday: hook, key points, examples...")}
+        ${actionBtn(postK, "post")}
+      </div>
+    </section>`
+    : `<section class="card step"><div class="step-head"><span class="step-n">1</span><div><h3>Nothing to post today</h3><p class="muted small">${t < state.plan.start ? "Your first video goes out tomorrow. Learn it below." : "The plan has finished."}</p></div></div></section>`;
+
+  const learnCard = learnK ? `
+    <section class="card step ${isLearned(learnK) ? "complete" : ""}">
+      <div class="step-head"><span class="step-n">2</span><div><h3>Learn for tomorrow</h3><p class="muted small">Posting ${esc(shortDate(learnK))}</p></div></div>
+      ${topicHead(learnK)}
+      <h4 class="section-h sub"><span>Learn first</span>${hrs(learnMins(learnK))}</h4>
+      ${learnList(learnK)}
+      <div class="step-body">
+        ${notesBox(learnK, "Notes for tomorrow", "Angles, hooks, things that surprised you...")}
+        ${actionBtn(learnK, "learn")}
+      </div>
+    </section>`
+    : `<section class="card step"><div class="step-head"><span class="step-n">2</span><div><h3>Nothing left to learn</h3><p class="muted small">That was the last video in the plan.</p></div></div></section>`;
+
+  el.innerHTML = `
+    <div class="day-head">
+      <div>
+        <div class="kicker">Today${postK ? ` · Day ${dayNumber(postK)} of ${state.allDays.length}` : ""}</div>
+        <h2>${esc(fmt(t, { weekday: "long", day: "numeric", month: "long" }))}</h2>
+      </div>
+    </div>
+    <div class="steps">${postCard}${learnCard}</div>`;
+  bindTopic(el);
+}
+
+function renderDay(k) {
+  const el = $("#view-day");
+  const prev = k > state.plan.start ? addDays(k, -1) : null;
+  const next = k < state.plan.end ? addDays(k, 1) : null;
+  el.innerHTML = `
+    <div class="day-head">
+      <div>
+        <div class="kicker">Day ${dayNumber(k)} of ${state.allDays.length} · Learn ${esc(shortDate(addDays(k, -1)))} · Post ${esc(shortDate(k))}</div>
+        <h2>${esc(fmt(k, { weekday: "long", day: "numeric", month: "long", year: "numeric" }))}</h2>
+      </div>
+      <div class="pager">
+        <button class="btn" data-go="${prev || ""}" ${prev ? "" : "disabled"} aria-label="Previous day">← Prev</button>
+        <a class="btn" href="#today">Today</a>
+        <button class="btn" data-go="${next || ""}" ${next ? "" : "disabled"} aria-label="Next day">Next →</button>
+      </div>
+    </div>
+    <article class="card">${topicHead(k)}</article>
+    <div class="grid2">
+      <section class="card">
+        <h3 class="section-h"><span>Learn first</span>${hrs(learnMins(k))}</h3>
+        ${learnList(k)}
+      </section>
+      <section class="card">
+        <h3 class="section-h"><span>Status</span></h3>
+        <div class="btn-stack">${actionBtn(k, "learn")}${actionBtn(k, "post")}</div>
+        ${notesBox(k, "Notes", "Angles, hooks, things that surprised you...")}
+      </section>
+    </div>`;
+  el.querySelectorAll("[data-go]").forEach((b) => b.addEventListener("click", () => { if (b.dataset.go) location.hash = "day-" + b.dataset.go; }));
+  bindTopic(el);
 }
 
 // ---------- month view ----------
@@ -315,7 +380,7 @@ function renderMonth(m) {
         return `<li><a class="mrow ${k === t ? "today" : ""}" href="#day-${k}">
           <span class="d">${esc(fmt(k, { day: "numeric" }))}<small>${esc(fmt(k, { weekday: "short" }))}</small></span>
           <span><span class="t ${d.title ? "" : "empty"}">${esc(d.title || "Topic coming soon")}</span>${d.format ? `<span class="f">${esc(d.format)}</span>` : ""}</span>
-          ${isPosted(k) ? `<span class="state done" title="Posted"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.75.75 0 0 1 1.06-1.06L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg></span>` : `<span class="state" title="Not posted yet"></span>`}
+          ${isPosted(k) ? `<span class="state done" title="Posted">${CHECK}</span>` : isLearned(k) ? `<span class="state learned" title="Learned, not posted yet"></span>` : `<span class="state" title="Not started"></span>`}
         </a></li>`;
       }).join("")}
     </ul>`;
@@ -330,7 +395,7 @@ function renderMonth(m) {
 function renderYear() {
   const el = $("#view-year");
   const t = todayKey();
-  const legend = `<span><span class="cell sw"></span>Not posted</span><span><span class="cell sw has"></span>Topic planned</span><span><span class="cell sw" data-p="1"></span>Posted</span>`;
+  const legend = `<span><span class="cell sw"></span>Not started</span><span><span class="cell sw" data-p="1"></span>Learned</span><span><span class="cell sw" data-p="2"></span>Posted</span><span><span class="cell sw has"></span>Topic planned</span>`;
   el.innerHTML = `
     <div class="legend">${legend}</div>
     <div class="year-grid">
@@ -344,8 +409,8 @@ function renderYear() {
         const cells = Array(lead).fill(`<span class="cell out"></span>`).concat(keys.map((k) => {
           if (!inRange(k)) return `<span class="cell out"></span>`;
           const d = state.days[k];
-          const label = `${fmt(k, { day: "numeric", month: "short" })}: ${d?.title || "Topic coming soon"} (${isPosted(k) ? "posted" : "not posted"})`;
-          return `<a class="cell ${d?.title ? "has" : ""} ${k === t ? "today" : ""}" data-p="${isPosted(k) ? 1 : 0}" href="#day-${k}" title="${esc(label)}" aria-label="${esc(label)}"></a>`;
+          const label = `${fmt(k, { day: "numeric", month: "short" })}: ${d?.title || "Topic coming soon"} (${isPosted(k) ? "posted" : isLearned(k) ? "learned" : "not started"})`;
+          return `<a class="cell ${d?.title ? "has" : ""} ${k === t ? "today" : ""}" data-p="${isPosted(k) ? 2 : isLearned(k) ? 1 : 0}" href="#day-${k}" title="${esc(label)}" aria-label="${esc(label)}"></a>`;
         }));
         return `<div class="ymonth">
           <h3><a href="#month" data-m="${m}">${esc(monthName(m))}</a><span>${posted} posted</span></h3>
@@ -501,17 +566,17 @@ function render() {
   let view = h;
   let day = null;
   if (h.startsWith("day-")) { day = h.slice(4); view = "day"; }
-  if (view === "today") { view = "day"; day = clampDay(todayKey()); }
-  if (view === "day" && !(day && inRange(day))) { view = "day"; day = clampDay(todayKey()); }
+  let today = false;
+  if (view === "today" || (view === "day" && !(day && inRange(day)))) { view = "day"; today = true; }
 
   for (const v of ["day", "month", "year", "linkedin", "roadmap"]) $("#view-" + v).hidden = v !== view;
   document.querySelectorAll(".tabs a").forEach((a) => {
-    const on = a.dataset.view === view || (a.dataset.view === "today" && view === "day");
+    const on = a.dataset.view === view || (a.dataset.view === "today" && view === "day" && today);
     a.classList.toggle("on", on);
     if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
   });
 
-  if (view === "day") renderDay(day);
+  if (view === "day") today ? renderToday() : renderDay(day);
   else if (view === "month") {
     if (!state.viewMonth) state.viewMonth = monthOf(clampDay(todayKey()));
     renderMonth(state.viewMonth);
