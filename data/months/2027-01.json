@@ -1,0 +1,254 @@
+{
+  "month": "2027-01",
+  "status": "topics",
+  "days": {
+    "2027-01-01": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
+    },
+    "2027-01-02": {
+      "title": "Attention, explained simply",
+      "topic": "How each word looks at the other words to work out what it means in context.",
+      "format": "Breakdown",
+      "tags": [
+        "How AI works"
+      ]
+    },
+    "2027-01-03": {
+      "title": "Which jobs AI changes first",
+      "topic": "Why tasks, not whole jobs, are what get automated.",
+      "format": "Breakdown",
+      "tags": [
+        "AI and society"
+      ]
+    },
+    "2027-01-04": {
+      "title": "Inside a transformer",
+      "topic": "The full journey of your sentence through the model, step by step.",
+      "format": "Breakdown",
+      "tags": [
+        "How AI works"
+      ]
+    },
+    "2027-01-05": {
+      "title": "AI in medical imaging",
+      "topic": "Reading scans: where it beats doctors and where it doesn't.",
+      "format": "Breakdown",
+      "tags": [
+        "AI in the real world"
+      ]
+    },
+    "2027-01-06": {
+      "title": "Base models: AI before it learns to chat",
+      "topic": "What a raw model is like straight after pretraining: an internet document completer.",
+      "format": "Breakdown",
+      "tags": [
+        "How AI works"
+      ]
+    },
+    "2027-01-07": {
+      "title": "What happens when you press enter",
+      "topic": "The full journey of one message, from your phone to a data centre and back.",
+      "format": "Breakdown",
+      "tags": [
+        "AI products"
+      ]
+    },
+    "2027-01-08": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
+    },
+    "2027-01-09": {
+      "title": "How a raw model becomes ChatGPT",
+      "topic": "Fine-tuning on example conversations: how labs teach a model to be an assistant.",
+      "format": "Breakdown",
+      "tags": [
+        "How AI works"
+      ]
+    },
+    "2027-01-10": {
+      "title": "Free vs paid AI",
+      "topic": "What you really get for twenty pounds a month, and when free is enough.",
+      "format": "Breakdown",
+      "tags": [
+        "AI explained"
+      ]
+    },
+    "2027-01-11": {
+      "title": "RLHF: how humans taught AI to be helpful",
+      "topic": "People rate answers, a reward model learns their taste, and the AI is trained to please it.",
+      "format": "Breakdown",
+      "tags": [
+        "How AI works"
+      ]
+    },
+    "2027-01-12": {
+      "title": "Why AI tells you what you want to hear",
+      "topic": "Sycophancy: where it comes from and why it's hard to fix.",
+      "format": "Breakdown",
+      "tags": [
+        "Inside the black box"
+      ]
+    },
+    "2027-01-13": {
+      "title": "Why AI makes things up",
+      "topic": "Hallucinations explained by how models are trained, and why guessing gets rewarded.",
+      "format": "Breakdown",
+      "tags": [
+        "How AI works"
+      ]
+    },
+    "2027-01-14": {
+      "title": "AI-powered scams",
+      "topic": "Phishing and voice-clone fraud: how AI made scams cheaper and more convincing.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
+    },
+    "2027-01-15": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
+    },
+    "2027-01-16": {
+      "title": "Why AI gives a different answer every time",
+      "topic": "Temperature and sampling: the dice roll at the end of every word.",
+      "format": "Breakdown",
+      "tags": [
+        "How AI works"
+      ]
+    },
+    "2027-01-17": {
+      "title": "AI and photography",
+      "topic": "Computational photography in your phone.",
+      "format": "Breakdown",
+      "tags": [
+        "Generative media"
+      ]
+    },
+    "2027-01-18": {
+      "title": "Context windows: AI's short-term memory",
+      "topic": "What fits in the window, what falls out, and why long chats get worse.",
+      "format": "Breakdown",
+      "tags": [
+        "How AI works"
+      ]
+    },
+    "2027-01-19": {
+      "title": "OpenAI explained",
+      "topic": "From non-profit research lab to one of the biggest companies in tech.",
+      "format": "Breakdown",
+      "tags": [
+        "The AI business"
+      ]
+    },
+    "2027-01-20": {
+      "title": "Reasoning models: how AI thinks before answering",
+      "topic": "Chain of thought and reinforcement learning: what o1, R1 and friends do differently.",
+      "format": "Breakdown",
+      "tags": [
+        "How AI works"
+      ]
+    },
+    "2027-01-21": {
+      "title": "AI jargon in plain English",
+      "topic": "LLM, GPT, token, prompt, agent: the words you keep hearing, explained in one go.",
+      "format": "Breakdown",
+      "tags": [
+        "AI explained"
+      ]
+    },
+    "2027-01-22": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
+    },
+    "2027-01-23": {
+      "title": "Why bigger models got smarter",
+      "topic": "Scaling laws: the discovery that more data and compute reliably buys more intelligence.",
+      "format": "Breakdown",
+      "tags": [
+        "How AI works"
+      ]
+    },
+    "2027-01-24": {
+      "title": "How companies are actually using AI",
+      "topic": "Real adoption numbers vs the hype.",
+      "format": "Breakdown",
+      "tags": [
+        "AI and society"
+      ]
+    },
+    "2027-01-25": {
+      "title": "Why AI runs on GPUs",
+      "topic": "Why graphics chips became the engine of AI, and why training costs millions.",
+      "format": "Breakdown",
+      "tags": [
+        "How AI works"
+      ]
+    },
+    "2027-01-26": {
+      "title": "AI weather forecasting",
+      "topic": "Why AI forecasts now rival traditional supercomputers.",
+      "format": "Breakdown",
+      "tags": [
+        "AI in the real world"
+      ]
+    },
+    "2027-01-27": {
+      "title": "How AI makes images",
+      "topic": "Diffusion: starting from pure noise and removing it step by step.",
+      "format": "Breakdown",
+      "tags": [
+        "AI products"
+      ]
+    },
+    "2027-01-28": {
+      "title": "Why there's a new AI model every month",
+      "topic": "Version numbers, release cycles and how to tell if an update actually matters.",
+      "format": "Breakdown",
+      "tags": [
+        "AI explained"
+      ]
+    },
+    "2027-01-29": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
+    },
+    "2027-01-30": {
+      "title": "Can AI deceive?",
+      "topic": "What scheming research has found in lab tests.",
+      "format": "Breakdown",
+      "tags": [
+        "Inside the black box"
+      ]
+    },
+    "2027-01-31": {
+      "title": "How deepfakes are made",
+      "topic": "The technology behind face swaps and fake video, explained.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
+    }
+  }
+}

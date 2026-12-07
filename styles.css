@@ -65,7 +65,7 @@ main { padding-top: 24px; padding-bottom: 64px; }
 .kicker { color: var(--muted); font-weight: 600; margin-bottom: 6px; }
 .pills { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 10px; }
 .pill { font-size: 13px; line-height: 1.4; white-space: nowrap; padding: 3px 10px; border-radius: 999px; background: var(--panel-2); border: 1px solid var(--line); color: var(--ink); }
-.pill.phase { border-color: var(--s1); }
+.pill.ph { border-color: var(--s1); }
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(16px, 3vw, 28px); }
 .card + .card { margin-top: 16px; }
 .video-title { font-size: clamp(24px, 4vw, 36px); font-weight: 800; margin: 4px 0 10px; }
