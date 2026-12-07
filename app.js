@@ -284,11 +284,27 @@ function bindTopic(root) {
   });
 }
 
+// The series intro said after the hook: "Day X of ... Today's topic is Y."
+const KEEP_CASE = new Set(["AI", "ChatGPT", "OpenAI", "AlphaFold", "RLHF", "Nvidia", "GPT", "Claude", "Gemini"]);
+function topicName(title) {
+  const t = (title || "").split(":")[0].trim();
+  const first = t.split(" ")[0];
+  return KEEP_CASE.has(first) || first.slice(1) !== first.slice(1).toLowerCase() ? t : t.charAt(0).toLowerCase() + t.slice(1);
+}
+function introBlock(k) {
+  const d = state.days[k] || {};
+  return `<div class="film-sec"><span class="film-l">Open with</span><ol class="intro">
+    <li>Your hook${d.hooks ? " (pick one below)" : ""}</li>
+    <li>"Day ${dayNumber(k)} of learning everything AI has to offer and presenting my findings."</li>
+    <li>"Today's topic is ${esc(topicName(d.title))}${/[?!.]$/.test(topicName(d.title)) ? "" : "."}"</li>
+  </ol></div>`;
+}
+
 function filmingCard(k) {
   const d = state.days[k] || {};
-  if (!d.hooks && !d.points) return "";
   return `<div class="film">
     <h4 class="film-h">Filming card</h4>
+    ${introBlock(k)}
     ${d.hooks ? `<div class="film-sec"><span class="film-l">Hook options</span><ol class="hooks">${d.hooks.map((h) => `<li>${esc(h)}</li>`).join("")}</ol></div>` : ""}
     ${d.points ? `<div class="film-sec"><span class="film-l">Key points</span><ol>${d.points.map((p) => `<li>${esc(p)}</li>`).join("")}</ol></div>` : ""}
     ${d.cta ? `<div class="film-sec"><span class="film-l">End on</span><p>${esc(d.cta)}</p></div>` : ""}
@@ -724,7 +740,9 @@ async function renderFridayNews(k) {
   if (!$("#friday-news")) return;
   const pb = state.playbook?.formats?.find((f) => f.name === "Plain-English news");
   box.innerHTML = `<div class="film">
-    <h4 class="film-h">This week's top AI stories</h4>
+    <h4 class="film-h">Filming card</h4>
+    ${introBlock(k)}
+    <h4 class="film-h" style="margin-top:12px">This week's top AI stories</h4>
     ${pb ? `<p class="small muted">Hook format: <code>${esc(pb.pattern)}</code></p>` : ""}
     ${items.length ? `<ol class="stories compact">${items.map((s, i) => storyRow(s, i, k)).join("")}</ol>` : `<p class="muted small">Couldn't load stories. Check the News tab.</p>`}
   </div>`;

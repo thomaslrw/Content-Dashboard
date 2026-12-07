@@ -220,6 +220,7 @@ a.btn { display: inline-flex; align-items: center; color: var(--ink); text-decor
 .film li + li { margin-top: 3px; }
 .film p { margin: 0; }
 .hooks li { font-weight: 600; }
+.intro li:first-child { color: var(--muted); }
 code { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 12px; background: rgba(175, 184, 193, 0.2); padding: 1px 5px; border-radius: 6px; overflow-wrap: anywhere; }
 
 /* Hook playbook */
