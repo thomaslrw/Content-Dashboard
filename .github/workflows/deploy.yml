@@ -34,7 +34,7 @@ jobs:
         run: |
           mkdir _site
           cp index.html styles.css app.js config.js _site/
-          cp -r data vendor _site/
+          cp -r data vendor img _site/
           # cache-bust: browsers fetch fresh files after every deploy
           sed -i "s/__V__/${GITHUB_SHA::8}/g" _site/index.html
       - uses: actions/upload-pages-artifact@v5
