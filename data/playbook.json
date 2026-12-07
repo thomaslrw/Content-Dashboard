@@ -6,7 +6,7 @@
       "name": "You're using it wrong",
       "pattern": "Most people use [tool] wrong. Here's [the fix].",
       "why": "Calls out the viewer directly and promises a quick upgrade. The most common hook among the big tips videos.",
-      "example": "Most people use ChatGPT wrong. Here's the one habit that fixes it."
+      "example": "You're asking ChatGPT questions like Google. That's why the answers feel average."
     },
     {
       "name": "Personal story",
@@ -24,13 +24,13 @@
       "name": "Hidden levels",
       "pattern": "There are [N] levels to [topic], and most people only know the first one.",
       "why": "Opens a curiosity gap and promises a ladder to climb, so people stay to the end.",
-      "example": "There are three layers to AI, and most people only know the top one."
+      "example": "AI, machine learning and deep learning fit inside each other like Russian dolls, and most people only know the outside one."
     },
     {
       "name": "Everyone's switching",
       "pattern": "Everyone is [doing a trend], but [most don't know X].",
       "why": "Rides a trend people are already curious about. 'Switching from ChatGPT to Claude' videos did especially well.",
-      "example": "Everyone's switching between ChatGPT, Claude and Gemini. Here's what's actually different."
+      "example": "Half the people I know just moved from ChatGPT to Claude. Is it actually better?"
     },
     {
       "name": "What happens when",
@@ -52,11 +52,13 @@
     }
   ],
   "rules": [
+    "Copy the structure, never the words. Each hook should sound like you, about your topic.",
     "The hook is the first sentence, said within the first 2 seconds. No intro, no 'hey guys'.",
     "Name who it's for or what they use: 'if you use ChatGPT' beats 'AI'.",
-    "Deliver the first payoff fast, then go deeper.",
-    "Numbered lists and rankings get the most saves. Say 'save this' on list videos.",
-    "Most winners were 20 to 70 seconds. Longer videos only worked on big, high-stakes topics.",
+    "Your videos run 90 to 120 seconds, so pay off the hook within 15 seconds, then go deeper. Most viral clips were shorter, so earn the extra time.",
+    "Re-hook halfway with a turn ('but here's the weird part') to stop the mid-video drop-off.",
+    "Give each key point about 25 to 30 seconds: say it simply, give one example or visual, then move on.",
+    "Numbered points and comparisons get the most saves. Say 'save this' when the video is a list.",
     "End on a question people can answer in a few words, to drive comments."
   ]
 }

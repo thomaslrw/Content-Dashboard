@@ -81,7 +81,7 @@
         }
       ],
       "hooks": [
-        "Everyone's switching between ChatGPT, Claude and Gemini. Here's what's actually different.",
+        "Half the people I know just moved from ChatGPT to Claude. Is it actually better?",
         "For writing, research and coding: which AI should you actually use?",
         "Most people pick one AI and use it for everything. That's the mistake."
       ],
@@ -267,7 +267,7 @@
       ],
       "hooks": [
         "AI, machine learning, deep learning: most people mix these up.",
-        "There are three layers to AI, and most people only know the top one.",
+        "AI, machine learning and deep learning fit inside each other like Russian dolls, and most people only know the outside one.",
         "Is ChatGPT AI, machine learning or deep learning? Yes."
       ],
       "points": [
@@ -1041,7 +1041,7 @@
         }
       ],
       "hooks": [
-        "Most people use ChatGPT wrong. Here's the one habit that fixes it.",
+        "You're asking ChatGPT questions like Google. That's why the answers feel average.",
         "Stop looking for magic prompts. Do this instead.",
         "The best prompting advice I've found came from the companies that make the AI."
       ],
