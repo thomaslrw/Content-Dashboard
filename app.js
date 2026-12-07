@@ -2,7 +2,8 @@
 // Plan and research live in data/ (plan.json + one file per month in data/months/).
 // Progress lives in Supabase when configured (config.js), otherwise in this browser.
 
-const STAGES = ["Not started", "Learning", "Filming", "Editing", "Posted"];
+// stage is kept in storage for compatibility: 4 means posted, anything else means not posted.
+const isPosted = (k) => entry(k).stage === 4;
 const LOCAL_KEY = "content-dashboard-progress-v1";
 const SUPABASE_ESM = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/+esm";
 
@@ -168,10 +169,10 @@ const clampDay = (k) => (k < state.plan.start ? state.plan.start : k > state.pla
 function renderStats() {
   const t = todayKey();
   const total = state.allDays.length;
-  const posted = state.allDays.filter((k) => entry(k).stage === 4).length;
+  const posted = state.allDays.filter((k) => isPosted(k)).length;
   let streak = 0;
-  let k = entry(t).stage === 4 ? t : addDays(t, -1);
-  while (inRange(k) && entry(k).stage === 4) { streak++; k = addDays(k, -1); }
+  let k = isPosted(t) ? t : addDays(t, -1);
+  while (inRange(k) && isPosted(k)) { streak++; k = addDays(k, -1); }
 
   if (t < state.plan.start) {
     const n = Math.round((parse(state.plan.start) - parse(t)) / 864e5);
@@ -244,23 +245,22 @@ function renderDay(k) {
         ${learnHtml}
       </section>
       <section class="card" aria-labelledby="prog-h">
-        <h3 class="section-h" id="prog-h"><span>Progress</span><span class="muted small">${esc(STAGES[e.stage])}</span></h3>
-        <div class="stages">
-          ${[1, 2, 3, 4].map((s) => `<button class="stage ${e.stage >= s ? "done" : ""} ${e.stage === s ? "cur" : ""}" data-s="${s}" aria-pressed="${e.stage >= s}"><i></i>${STAGES[s]}</button>`).join("")}
-        </div>
-        <label class="small muted" for="notes" style="display:block;margin-top:14px">Notes</label>
+        <h3 class="section-h" id="prog-h"><span>Status</span></h3>
+        <button class="post-btn ${e.stage === 4 ? "on" : ""}" id="post-btn" aria-pressed="${e.stage === 4}">
+          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.75.75 0 0 1 1.06-1.06L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg>
+          ${e.stage === 4 ? "Posted" : "Mark as posted"}
+        </button>
+        <label class="small" for="notes">Notes</label>
         <textarea id="notes" placeholder="Angles, hooks, things that surprised you...">${esc(e.notes)}</textarea>
         <div class="save-note" id="save-note" role="status"></div>
       </section>
     </div>`;
 
   el.querySelectorAll("[data-go]").forEach((b) => b.addEventListener("click", () => { if (b.dataset.go) location.hash = "day-" + b.dataset.go; }));
-  el.querySelectorAll(".stage").forEach((b) => b.addEventListener("click", async () => {
-    const s = Number(b.dataset.s);
-    const nextStage = entry(k).stage === s ? s - 1 : s; // tap the current stage again to undo it
-    saveDay(k, { stage: nextStage });
+  $("#post-btn").addEventListener("click", () => {
+    saveDay(k, { stage: isPosted(k) ? 0 : 4 });
     renderDay(k); renderStats();
-  }));
+  });
   el.querySelectorAll("[data-learn]").forEach((c) => c.addEventListener("change", () => {
     const i = Number(c.dataset.learn);
     const set = new Set(entry(k).learned);
@@ -283,7 +283,7 @@ function renderMonth(m) {
   const el = $("#view-month");
   const i = state.months.indexOf(m);
   const days = state.allDays.filter((k) => monthOf(k) === m);
-  const posted = days.filter((k) => entry(k).stage === 4).length;
+  const posted = days.filter((k) => isPosted(k)).length;
   const ms = state.monthStatus[m];
   const statusHtml = ms === "researched" ? `<span class="status researched">Research ready</span>`
     : ms === "topics" ? `<span class="status topics">Topics only</span>`
@@ -307,7 +307,7 @@ function renderMonth(m) {
         return `<li><a class="mrow ${k === t ? "today" : ""}" href="#day-${k}">
           <span class="d">${esc(fmt(k, { day: "numeric" }))}<small>${esc(fmt(k, { weekday: "short" }))}</small></span>
           <span><span class="t ${d.title ? "" : "empty"}">${esc(d.title || "Topic coming soon")}</span>${d.format ? `<span class="f">${esc(d.format)}</span>` : ""}</span>
-          <span class="dot" data-s="${entry(k).stage}" title="${esc(STAGES[entry(k).stage])}"></span>
+          ${isPosted(k) ? `<span class="state done" title="Posted"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.75.75 0 0 1 1.06-1.06L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg></span>` : `<span class="state" title="Not posted yet"></span>`}
         </a></li>`;
       }).join("")}
     </ul>`;
@@ -322,9 +322,9 @@ function renderMonth(m) {
 function renderYear() {
   const el = $("#view-year");
   const t = todayKey();
-  const legend = STAGES.map((s, i) => `<span><span class="dot" data-s="${i}"></span>${s}</span>`).join("");
+  const legend = `<span><span class="cell sw"></span>Not posted</span><span><span class="cell sw has"></span>Topic planned</span><span><span class="cell sw" data-p="1"></span>Posted</span>`;
   el.innerHTML = `
-    <div class="legend">${legend}<span><span class="cell has" style="width:14px;display:inline-block"></span>Topic planned</span></div>
+    <div class="legend">${legend}</div>
     <div class="year-grid">
       ${state.months.map((m) => {
         const first = parse(m + "-01");
@@ -332,12 +332,12 @@ function renderYear() {
         const len = new Date(first.getFullYear(), first.getMonth() + 1, 0).getDate();
         const keys = Array.from({ length: len }, (_, i) => `${m}-${pad(i + 1)}`);
         const planned = keys.filter((k) => state.days[k]?.title).length;
-        const posted = keys.filter((k) => entry(k).stage === 4).length;
+        const posted = keys.filter((k) => isPosted(k)).length;
         const cells = Array(lead).fill(`<span class="cell out"></span>`).concat(keys.map((k) => {
           if (!inRange(k)) return `<span class="cell out"></span>`;
           const d = state.days[k];
-          const label = `${fmt(k, { day: "numeric", month: "short" })}: ${d?.title || "Topic coming soon"} (${STAGES[entry(k).stage]})`;
-          return `<a class="cell ${d?.title ? "has" : ""} ${k === t ? "today" : ""}" data-s="${entry(k).stage}" href="#day-${k}" title="${esc(label)}" aria-label="${esc(label)}"></a>`;
+          const label = `${fmt(k, { day: "numeric", month: "short" })}: ${d?.title || "Topic coming soon"} (${isPosted(k) ? "posted" : "not posted"})`;
+          return `<a class="cell ${d?.title ? "has" : ""} ${k === t ? "today" : ""}" data-p="${isPosted(k) ? 1 : 0}" href="#day-${k}" title="${esc(label)}" aria-label="${esc(label)}"></a>`;
         }));
         return `<div class="ymonth">
           <h3><a href="#month" data-m="${m}">${esc(monthName(m))}</a><span>${posted} posted</span></h3>
@@ -353,22 +353,22 @@ function renderYear() {
 function renderRoadmap() {
   const el = $("#view-roadmap");
   const t = todayKey();
-  const colours = ["var(--s1)", "var(--s2)", "var(--s3)", "var(--s4)"];
+  const colours = ["var(--accent)", "var(--done)", "var(--attention)", "var(--severe)", "var(--muted)"];
   const phases = state.plan.phases || [];
   const total = state.allDays.length;
   el.innerHTML = `
     <div class="timeline" aria-hidden="true">
       ${phases.map((p, i) => {
         const n = state.allDays.filter((k) => k >= p.from && k <= p.to).length;
-        return `<i style="flex:${n};background:${colours[i % 4]}"></i>`;
+        return `<i style="flex:${n};background:${colours[i % colours.length]}"></i>`;
       }).join("")}
     </div>
     <div class="phases">
       ${phases.map((p, i) => {
         const days = state.allDays.filter((k) => k >= p.from && k <= p.to);
-        const posted = days.filter((k) => entry(k).stage === 4).length;
+        const posted = days.filter((k) => isPosted(k)).length;
         const now = t >= p.from && t <= p.to;
-        return `<article class="phase ${now ? "now" : ""}" style="border-left:4px solid ${colours[i % 4]}">
+        return `<article class="phase ${now ? "now" : ""}" style="border-left:4px solid ${colours[i % colours.length]}">
           <h3>${esc(p.name)}${now ? ` <span class="pill">Now</span>` : ""}</h3>
           <div class="when">${esc(fmt(p.from, { day: "numeric", month: "short" }))} to ${esc(fmt(p.to, { day: "numeric", month: "short", year: "numeric" }))} · ${days.length} days · ${posted} posted</div>
           <p>${esc(p.desc)}</p>
