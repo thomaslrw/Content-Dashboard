@@ -34,7 +34,18 @@
           "minutes": 30,
           "note": "Read the intro and first section for the big picture."
         }
-      ]
+      ],
+      "hooks": [
+        "I've used ChatGPT almost every day and had no idea what it actually is.",
+        "ChatGPT isn't a database. It's a giant file of numbers.",
+        "Most people think ChatGPT looks answers up. The model itself doesn't."
+      ],
+      "points": [
+        "An LLM is a huge file of learned numbers (parameters) plus a small program that runs it",
+        "Those numbers were learned by reading a massive chunk of the internet",
+        "It answers by predicting the next word, one word at a time"
+      ],
+      "cta": "Did you think it was looking things up? Tell me in the comments."
     },
     "2026-12-09": {
       "title": "ChatGPT vs Claude vs Gemini",
@@ -68,7 +79,18 @@
           "minutes": 15,
           "note": "The opening tour of the ecosystem: ChatGPT, Claude, Gemini and the rest, and how he picks."
         }
-      ]
+      ],
+      "hooks": [
+        "Everyone's switching between ChatGPT, Claude and Gemini. Here's what's actually different.",
+        "For writing, research and coding: which AI should you actually use?",
+        "Most people pick one AI and use it for everything. That's the mistake."
+      ],
+      "points": [
+        "They're all LLMs built the same basic way, by different companies",
+        "Each is tuned differently: writing style, how much it pushes back, which tools it has",
+        "The leaderboards change every month, so pick by task, not by brand"
+      ],
+      "cta": "Which one do you use most, and for what? Comment below."
     },
     "2026-12-10": {
       "title": "The one trick behind every chatbot",
@@ -102,7 +124,18 @@
           "minutes": 30,
           "note": "The early section on how the model predicts tokens and generates text."
         }
-      ]
+      ],
+      "hooks": [
+        "Every AI chatbot is doing one trick, over and over again.",
+        "ChatGPT writes your answer one word at a time. Here's how.",
+        "This one idea explains everything ChatGPT can and can't do."
+      ],
+      "points": [
+        "It looks at everything written so far and scores every possible next word",
+        "It picks one, adds it, and repeats until the answer is finished",
+        "That's why it can sound confident and still be completely wrong"
+      ],
+      "cta": "Did that change how you see it? Follow for the next part."
     },
     "2026-12-11": {
       "title": "This week in AI",
@@ -186,7 +219,18 @@
           "minutes": 15,
           "note": "What people actually use AI for at work, from real usage data."
         }
-      ]
+      ],
+      "hooks": [
+        "Will AI take your job? Here's what the data actually says so far.",
+        "Two big studies looked at AI and jobs, and they don't agree.",
+        "Everyone has an opinion on AI and jobs. Almost nobody has looked at the numbers."
+      ],
+      "points": [
+        "Overall, the job market hasn't shifted much since ChatGPT launched (Yale Budget Lab and Brookings)",
+        "But young workers in the most AI-exposed jobs are falling behind (Stanford)",
+        "So far AI is mostly taking over tasks, not whole jobs"
+      ],
+      "cta": "What's your job, and how much of it could AI do? Comment below."
     },
     "2026-12-13": {
       "title": "AI vs machine learning vs deep learning",
@@ -220,7 +264,18 @@
           "minutes": 8,
           "note": "Rewatch the part on how models are trained rather than programmed."
         }
-      ]
+      ],
+      "hooks": [
+        "AI, machine learning, deep learning: most people mix these up.",
+        "There are three layers to AI, and most people only know the top one.",
+        "Is ChatGPT AI, machine learning or deep learning? Yes."
+      ],
+      "points": [
+        "AI is the big umbrella: any computer doing something that looks smart",
+        "Machine learning is AI that learns from examples instead of hand-written rules",
+        "Deep learning uses big neural networks, and that's what LLMs are built on"
+      ],
+      "cta": "Which one did you think ChatGPT was? Comment below."
     },
     "2026-12-14": {
       "title": "AlphaFold",
@@ -254,7 +309,18 @@
           "minutes": 10,
           "note": "The official page, with visuals you can use."
         }
-      ]
+      ],
+      "hooks": [
+        "The most useful thing AI has done might not be a chatbot.",
+        "AI cracked a 50-year-old science problem and won a Nobel Prize.",
+        "Forget ChatGPT. This is the AI that's changing medicine."
+      ],
+      "points": [
+        "Proteins fold into 3D shapes, and the shape decides what they do in your body",
+        "Working out a single shape used to take months or years in a lab",
+        "AlphaFold predicts them in minutes, and its creators shared the 2024 Nobel Prize in Chemistry"
+      ],
+      "cta": "Did you know AI had already won a Nobel Prize? Comment below."
     },
     "2026-12-15": {
       "title": "What a neural network actually is",
@@ -288,7 +354,18 @@
           "minutes": 15,
           "note": "The section on neural networks and how they're trained."
         }
-      ]
+      ],
+      "hooks": [
+        "Every AI you use is built on this one idea, and it's simpler than you think.",
+        "A neural network is just a lot of tiny dials. Let me show you.",
+        "You hear 'neural network' everywhere. Here's what it actually is."
+      ],
+      "points": [
+        "Layers of simple units, each passing numbers to the next layer",
+        "Every connection has a weight: a dial for how much it matters",
+        "With the right dial settings, pixels turn into 'that's a 7', or words into the next word"
+      ],
+      "cta": "Want to see how the dials get set? That's the next video."
     },
     "2026-12-16": {
       "title": "How AI remembers you",
@@ -322,7 +399,18 @@
           "minutes": 15,
           "note": "The memory and custom instructions section. Key idea: memory is just text added to the context window."
         }
-      ]
+      ],
+      "hooks": [
+        "Your AI chatbot probably remembers more about you than you think.",
+        "ChatGPT doesn't actually remember you. Here's the trick it uses instead.",
+        "Check this setting if you've ever told an AI something personal."
+      ],
+      "points": [
+        "The model itself forgets everything when a chat ends",
+        "Memory is saved notes and past chats that get quietly added back into the conversation",
+        "You can see, edit and delete them in settings, or use a temporary chat"
+      ],
+      "cta": "Have you checked what yours remembers? Go look, then tell me."
     },
     "2026-12-17": {
       "title": "How a neural network learns",
@@ -356,7 +444,18 @@
           "minutes": 10,
           "note": "Press play and watch the loss go down. That's learning."
         }
-      ]
+      ],
+      "hooks": [
+        "AI learns by being wrong millions of times.",
+        "Nobody programs what an AI knows. It finds it by rolling downhill.",
+        "Here's how a pile of random numbers turns into ChatGPT."
+      ],
+      "points": [
+        "Start with random dial settings and make a guess",
+        "Measure how wrong it was, then nudge every dial slightly to be less wrong",
+        "Repeat billions of times. That's gradient descent"
+      ],
+      "cta": "Did the rolling-downhill idea click? Comment below."
     },
     "2026-12-18": {
       "title": "This week in AI",
@@ -440,7 +539,18 @@
           "minutes": 10,
           "note": "Compare big, mini and nano versions side by side on price and speed. Shows the pattern across every lab."
         }
-      ]
+      ],
+      "hooks": [
+        "Opus, Sonnet, Haiku, mini, nano, pro: AI names finally explained.",
+        "AI model names look random, but there's actually a pattern.",
+        "If you've ever picked the wrong AI model, this one's for you."
+      ],
+      "points": [
+        "Most labs sell the same model family in different sizes",
+        "Bigger is smarter but slower and pricier; smaller is fast and cheap",
+        "Version numbers just mean newer, so compare sizes within the same generation"
+      ],
+      "cta": "Which model do you use by default? Comment below."
     },
     "2026-12-20": {
       "title": "What \"a trillion parameters\" actually means",
@@ -474,7 +584,18 @@
           "minutes": 23,
           "note": "Where most parameters live and what they might be doing."
         }
-      ]
+      ],
+      "hooks": [
+        "What does 'a trillion parameters' actually mean?",
+        "Every AI company brags about parameters. Here's what they are.",
+        "An AI model is basically a giant file of dials. Here's how big."
+      ],
+      "points": [
+        "Parameters are the dials a model sets during training",
+        "More dials means it can capture more patterns",
+        "But size isn't everything: the data and training matter just as much"
+      ],
+      "cta": "Bigger or better trained: which matters more? Comment your guess."
     },
     "2026-12-21": {
       "title": "Why nobody fully understands AI",
@@ -508,7 +629,18 @@
           "minutes": 15,
           "note": "The first half shows why billions of numbers are hard to read."
         }
-      ]
+      ],
+      "hooks": [
+        "The people who build AI don't fully understand how it works.",
+        "AI isn't built like normal software. It's grown.",
+        "Nobody can fully explain why ChatGPT gave you that exact answer."
+      ],
+      "points": [
+        "Normal software follows rules a person wrote",
+        "AI's 'rules' are billions of numbers set by training, not by people",
+        "Researchers are building tools to look inside, a bit like a brain scan for AI"
+      ],
+      "cta": "Does that make you trust AI more or less? Comment below."
     },
     "2026-12-22": {
       "title": "Where AI gets its knowledge",
@@ -542,7 +674,18 @@
           "minutes": 5,
           "note": "The free archive of the web that most training data starts from."
         }
-      ]
+      ],
+      "hooks": [
+        "ChatGPT has read more than any human ever could. Here's where it got it.",
+        "Your old posts online might be part of how an AI learned to write.",
+        "Where does ChatGPT actually get its knowledge from?"
+      ],
+      "points": [
+        "It starts with a giant scrape of the public web, like Common Crawl",
+        "Labs filter out junk, duplicates and spam, and keep a fraction",
+        "The model learns patterns from that text. It doesn't keep a copy of the internet"
+      ],
+      "cta": "Should AI companies pay for that data? Comment below."
     },
     "2026-12-23": {
       "title": "What happens to your chats",
@@ -576,7 +719,18 @@
           "minutes": 5,
           "note": "How the press covered it. Shows why people care."
         }
-      ]
+      ],
+      "hooks": [
+        "Check this setting before you paste anything into an AI chatbot.",
+        "Your AI chats might be helping train the next model.",
+        "Where do your ChatGPT and Claude chats actually go?"
+      ],
+      "points": [
+        "Some AI apps can use your chats for training unless you opt out",
+        "Saved chats can be kept for a long time. Temporary chats aren't",
+        "Simple rule: never paste passwords, client data or anything private"
+      ],
+      "cta": "Did you know about the training setting? Comment below."
     },
     "2026-12-24": {
       "title": "Tokens: how AI really reads text",
@@ -610,7 +764,18 @@
           "minutes": 15,
           "note": "Only the first 15 minutes. The rest is code."
         }
-      ]
+      ],
+      "hooks": [
+        "AI doesn't read words. It reads chunks called tokens.",
+        "Here's what your message actually looks like to ChatGPT.",
+        "This is why AI is weirdly bad at spelling."
+      ],
+      "points": [
+        "Your text is split into tokens: whole words, bits of words or symbols",
+        "Each token becomes a number the model works with",
+        "AI pricing and limits are counted in tokens, not words"
+      ],
+      "cta": "Next up: why this means AI can't count the r's in strawberry. Follow for it."
     },
     "2026-12-25": {
       "title": "This week in AI",
@@ -694,7 +859,18 @@
           "minutes": 15,
           "note": "MusicLM, MusicGen and Stable Audio compared."
         }
-      ]
+      ],
+      "hooks": [
+        "How does AI make a full song from one sentence?",
+        "AI music is getting scary good. Here's how it actually works.",
+        "This song was made by AI. Here's what's happening under the hood."
+      ],
+      "points": [
+        "Sound gets chopped into tiny audio tokens",
+        "The model predicts the next sound token, the same way ChatGPT predicts words",
+        "Your prompt steers the style, mood and lyrics"
+      ],
+      "cta": "Could you tell an AI song from a real one? Comment below."
     },
     "2026-12-27": {
       "title": "Why AI can't count the r's in strawberry",
@@ -728,7 +904,18 @@
           "minutes": 5,
           "note": "Type 'strawberry' and show how it really gets split."
         }
-      ]
+      ],
+      "hooks": [
+        "Why can't AI count the r's in strawberry?",
+        "AI can write code but struggles to spell. Here's why.",
+        "Ask an AI to count letters and watch what happens."
+      ],
+      "points": [
+        "AI sees tokens, not letters",
+        "'Strawberry' gets split into chunks, so the individual letters are hidden",
+        "Newer reasoning models work around it by spelling the word out first"
+      ],
+      "cta": "What's the dumbest thing you've seen AI get wrong? Comment below."
     },
     "2026-12-28": {
       "title": "Why Nvidia became so valuable",
@@ -762,7 +949,18 @@
           "minutes": 90,
           "note": "Long, but the best source on the CUDA bet. Listen while doing something else."
         }
-      ]
+      ],
+      "hooks": [
+        "How a graphics card company for gamers ended up powering AI.",
+        "Most of the AI you use was trained on chips from one company.",
+        "Nvidia made graphics cards for games. Now it's one of the most valuable companies in the world."
+      ],
+      "points": [
+        "AI is millions of simple maths problems at once, which is exactly what GPUs are built for",
+        "Nvidia bet early on CUDA, software that let researchers use GPUs for AI",
+        "Now most of the biggest AI models are trained on Nvidia chips"
+      ],
+      "cta": "Did you know a gaming GPU is basically a small AI computer? Comment below."
     },
     "2026-12-29": {
       "title": "Embeddings: turning words into meaning",
@@ -796,7 +994,18 @@
           "minutes": 15,
           "note": "The word vectors section."
         }
-      ]
+      ],
+      "hooks": [
+        "To AI, every word is a location on a map.",
+        "King minus man plus woman equals queen. To AI, that's just maths.",
+        "Here's how AI understands what words mean."
+      ],
+      "points": [
+        "Each word becomes a list of numbers: its address in 'meaning space'",
+        "Words with similar meanings end up close together",
+        "That's how AI search finds what you meant, not just what you typed"
+      ],
+      "cta": "Did the map idea click? Comment below."
     },
     "2026-12-30": {
       "title": "Prompting principles that actually work",
@@ -830,7 +1039,18 @@
           "minutes": 20,
           "note": "Watch how he actually phrases things, and his tips on starting new chats."
         }
-      ]
+      ],
+      "hooks": [
+        "Most people use ChatGPT wrong. Here's the one habit that fixes it.",
+        "Stop looking for magic prompts. Do this instead.",
+        "The best prompting advice I've found came from the companies that make the AI."
+      ],
+      "points": [
+        "Give it context like you're briefing a new colleague",
+        "Say what good looks like: format, length, audience, an example",
+        "Ask it to ask you questions before it starts"
+      ],
+      "cta": "What's your best prompting tip? Comment below."
     },
     "2026-12-31": {
       "title": "The 2017 paper that started it all",
@@ -864,7 +1084,18 @@
           "minutes": 30,
           "note": "The classic visual walkthrough of the paper."
         }
-      ]
+      ],
+      "hooks": [
+        "ChatGPT, Claude and Gemini all trace back to one paper from 2017.",
+        "A team at Google wrote a paper that changed the world, and most people have never heard of it.",
+        "Before 2017, AI couldn't do this. Then one idea changed everything."
+      ],
+      "points": [
+        "Before: AI read text one word at a time and lost track of the start",
+        "The transformer lets every word look at every other word at once. That's attention",
+        "It also trains fast on GPUs, which made today's giant models possible"
+      ],
+      "cta": "Should this paper be as famous as the iPhone? Comment below."
     }
   }
 }

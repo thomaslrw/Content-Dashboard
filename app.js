@@ -31,6 +31,8 @@ const state = {
   months: [],
   viewMonth: null,
   linkedin: null,
+  playbook: null,
+  news: null,
   liDone: {},
   sb: null,
   user: null,
@@ -165,6 +167,10 @@ async function loadData() {
     const r = await fetch("data/linkedin.json", { cache: "no-cache" });
     if (r.ok) state.linkedin = await r.json();
   } catch { /* LinkedIn ideas are optional */ }
+  try {
+    const r = await fetch("data/playbook.json", { cache: "no-cache" });
+    if (r.ok) state.playbook = await r.json();
+  } catch { /* playbook is optional */ }
   try { state.liDone = JSON.parse(localStorage.getItem(LI_KEY)) || {}; } catch { state.liDone = {}; }
 }
 
@@ -278,6 +284,29 @@ function bindTopic(root) {
   });
 }
 
+function filmingCard(k) {
+  const d = state.days[k] || {};
+  if (!d.hooks && !d.points) return "";
+  return `<div class="film">
+    <h4 class="film-h">Filming card</h4>
+    ${d.hooks ? `<div class="film-sec"><span class="film-l">Hook options</span><ol class="hooks">${d.hooks.map((h) => `<li>${esc(h)}</li>`).join("")}</ol></div>` : ""}
+    ${d.points ? `<div class="film-sec"><span class="film-l">Key points</span><ol>${d.points.map((p) => `<li>${esc(p)}</li>`).join("")}</ol></div>` : ""}
+    ${d.cta ? `<div class="film-sec"><span class="film-l">End on</span><p>${esc(d.cta)}</p></div>` : ""}
+  </div>`;
+}
+
+function playbookPanel() {
+  const pb = state.playbook;
+  if (!pb) return "";
+  return `<details class="card playbook">
+    <summary><strong>Hook playbook</strong> <span class="muted small">8 formats behind the most-viewed AI videos</span></summary>
+    <p class="muted small">${esc(pb.basis)}</p>
+    <ol class="pb-list">${(pb.formats || []).map((f) => `<li><strong>${esc(f.name)}</strong> <code>${esc(f.pattern)}</code><div class="muted small">${esc(f.why)}</div><div class="small">e.g. "${esc(f.example)}"</div></li>`).join("")}</ol>
+    <h4 class="section-h sub"><span>Rules</span></h4>
+    <ul class="pb-rules">${(pb.rules || []).map((r) => `<li>${esc(r)}</li>`).join("")}</ul>
+  </details>`;
+}
+
 function renderToday() {
   const el = $("#view-day");
   const t = todayKey();
@@ -288,8 +317,9 @@ function renderToday() {
     <section class="card step ${isPosted(postK) ? "complete" : ""}">
       <div class="step-head"><span class="step-n">1</span><div><h3>Film, edit and post</h3><p class="muted small">Today's video, learned yesterday</p></div></div>
       ${topicHead(postK)}
+      ${state.days[postK]?.format === "News" ? `<div id="friday-news" class="friday"><p class="muted small">Loading this week's stories...</p></div>` : filmingCard(postK)}
       <div class="step-body">
-        ${notesBox(postK, "What you learned", "Your notes from yesterday: hook, key points, examples...")}
+        ${notesBox(postK, state.days[postK]?.format === "News" ? "Stories you saved this week" : "What you learned", "Your notes from yesterday: hook, key points, examples...")}
         ${actionBtn(postK, "post")}
       </div>
     </section>`
@@ -301,6 +331,7 @@ function renderToday() {
       ${topicHead(learnK)}
       <h4 class="section-h sub"><span>Learn first</span>${hrs(learnMins(learnK))}</h4>
       ${learnList(learnK)}
+      ${filmingCard(learnK)}
       <div class="step-body">
         ${notesBox(learnK, "Notes for tomorrow", "Angles, hooks, things that surprised you...")}
         ${actionBtn(learnK, "learn")}
@@ -315,8 +346,10 @@ function renderToday() {
         <h2>${esc(fmt(t, { weekday: "long", day: "numeric", month: "long" }))}</h2>
       </div>
     </div>
-    <div class="steps">${postCard}${learnCard}</div>`;
+    <div class="steps">${postCard}${learnCard}</div>
+    ${playbookPanel()}`;
   bindTopic(el);
+  if (postK && state.days[postK]?.format === "News") renderFridayNews(postK);
 }
 
 function renderDay(k) {
@@ -335,7 +368,7 @@ function renderDay(k) {
         <button class="btn" data-go="${next || ""}" ${next ? "" : "disabled"} aria-label="Next day">Next →</button>
       </div>
     </div>
-    <article class="card">${topicHead(k)}</article>
+    <article class="card">${topicHead(k)}${filmingCard(k)}</article>
     <div class="grid2">
       <section class="card">
         <h3 class="section-h"><span>Learn first</span>${hrs(learnMins(k))}</h3>
@@ -558,6 +591,146 @@ function renderLinkedIn() {
   }
 }
 
+// ---------- News ----------
+// Live AI stories from Hacker News's free search API, refreshed on demand.
+const AI_RE = /\b(AI|A\.I\.|LLMs?|OpenAI|Anthropic|Claude|ChatGPT|GPT[-\w.]*|Gemini|DeepMind|Mistral|Llama|Copilot|Grok|agentic|Nvidia|deepfakes?)\b/i;
+const NEWS_CATS = [
+  { name: "Jobs and work", re: /\b(jobs?|layoffs?|hiring|workers?|employ\w*|careers?|salar\w*|interns?|graduates?)\b/i,
+    tip: "Lead with what changes for people's jobs or careers. Who is affected, and what should they do about it?" },
+  { name: "Privacy and security", re: /\b(security|hack\w*|breach\w*|privacy|leak\w*|vulnerab\w*|exploit\w*|malware|injection|scam\w*|password|surveillance|deepfakes?)\b/i,
+    tip: "Make it personal: what could happen to someone using AI tools, and the one thing they should check or change." },
+  { name: "Laws and rules", re: /\b(law|laws|lawsuit|court|judge|regulat\w*|EU|act|ban\w*|copyright|congress|parliament|government|policy)\b/i,
+    tip: "Explain what changes for people using or making things with AI, not the legal details." },
+  { name: "Money and business", re: /\b(funding|raises?|valuation|billion|IPO|revenue|stock|shares|investors?|acqui\w*|deal|prices?|pricing|subscription|bubble)\b/i,
+    tip: "Why should a normal person care about the money? Prices they pay, which tools survive, or the bubble question." },
+  { name: "New tools and models", re: /\b(launch\w*|releases?|released|introduc\w*|announc\w*|new model|open.?source|open.?weights?|update|version|app)\b/i,
+    tip: "Skip the spec sheet. What can someone do this week that they couldn't last week? Show it working if you can." },
+  { name: "Research", re: /\b(paper|research\w*|study|studies|benchmark\w*|scientists?|experiment\w*|found that)\b/i,
+    tip: "Translate the finding into one plain sentence about how AI works or what it still can't do." },
+];
+const DEFAULT_TIP = "Ask yourself: would someone who uses ChatGPT but doesn't follow AI care? If yes, open with their situation, not the company.";
+const categorise = (title) => NEWS_CATS.find((c) => c.re.test(title)) || { name: "General", tip: DEFAULT_TIP };
+const agoStr = (s) => { const h = Math.round((Date.now() / 1000 - s) / 3600); return h < 1 ? "just now" : h < 24 ? `${h}h ago` : `${Math.round(h / 24)}d ago`; };
+const hostOf = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return "news.ycombinator.com"; } };
+
+async function fetchNews(hours) {
+  const since = Math.floor(Date.now() / 1000) - hours * 3600;
+  const terms = ["AI", "LLM", "OpenAI", "Anthropic", "Claude", "ChatGPT", "Gemini", "Nvidia"];
+  const results = await Promise.all(terms.map((q) =>
+    fetch(`https://hn.algolia.com/api/v1/search?tags=story&query=${encodeURIComponent(q)}&restrictSearchableAttributes=title&numericFilters=created_at_i>${since}&hitsPerPage=40`)
+      .then((r) => (r.ok ? r.json() : { hits: [] })).catch(() => ({ hits: [] }))));
+  const seen = new Set();
+  return results.flatMap((r) => r.hits || [])
+    .filter((h) => h.title && AI_RE.test(h.title) && !seen.has(h.objectID) && seen.add(h.objectID))
+    .sort((x, y) => (y.points || 0) - (x.points || 0))
+    .map((h) => ({ id: h.objectID, title: h.title, url: h.url || `https://news.ycombinator.com/item?id=${h.objectID}`,
+      discuss: `https://news.ycombinator.com/item?id=${h.objectID}`, points: h.points || 0, comments: h.num_comments || 0,
+      host: hostOf(h.url), at: h.created_at_i, cat: categorise(h.title) }));
+}
+
+function nextFriday() {
+  let k = todayKey();
+  for (let i = 0; i < 7; i++) { if (parse(k).getDay() === 5) break; k = addDays(k, 1); }
+  return inRange(k) ? k : null;
+}
+
+function anglePrompt(s) {
+  const v = state.linkedin?.voice?.about || "";
+  return [
+    "I make short videos explaining AI in plain English for people who use tools like ChatGPT but don't follow AI closely.",
+    v ? `About me: ${v}` : "",
+    "",
+    `News story: ${s.title}`,
+    `Link: ${s.url}`,
+    "",
+    "Read the story, then give me:",
+    "1. What happened, in two plain sentences",
+    "2. Why my audience should care (the 'so what' for a normal person)",
+    "3. Three hook options for a 30 to 45 second segment, including a plain-English news hook",
+    "4. Anything I should double-check before saying it on camera",
+    "No em dashes.",
+  ].filter((l, i, arr) => l !== "" || arr[i - 1] !== "").join("\n");
+}
+
+function storyRow(s, i, fri) {
+  const saved = fri && entry(fri).notes.includes(s.url);
+  return `<li class="story">
+    <span class="rank">${i + 1}</span>
+    <div class="story-body">
+      <a class="story-t" href="${esc(safeUrl(s.url) || s.discuss)}" target="_blank" rel="noopener">${esc(s.title)}</a>
+      <div class="story-m">${s.points} points · <a href="${esc(s.discuss)}" target="_blank" rel="noopener">${s.comments} comments</a> · ${esc(s.host)} · ${esc(agoStr(s.at))}</div>
+      <div class="story-tip"><span class="pill">${esc(s.cat.name)}</span> ${esc(s.cat.tip)}</div>
+      <div class="story-a">
+        ${fri ? `<button class="btn btn-sm" data-save="${i}" ${saved ? "disabled" : ""}>${saved ? "Saved for Friday" : "Save for Friday"}</button>` : ""}
+        <button class="btn btn-sm" data-angle="${i}">Copy angle prompt</button>
+        <span class="small muted" data-nmsg="${i}" role="status"></span>
+      </div>
+    </div>
+  </li>`;
+}
+
+function bindStories(root, stories, fri, rerender) {
+  root.querySelectorAll("[data-save]").forEach((b) => b.addEventListener("click", () => {
+    const s = stories[Number(b.dataset.save)];
+    const cur = entry(fri).notes.trim();
+    saveDay(fri, { notes: (cur ? cur + "\n" : "") + `- ${s.title} (${s.url})` });
+    rerender();
+  }));
+  root.querySelectorAll("[data-angle]").forEach((b) => b.addEventListener("click", async () => {
+    const i = Number(b.dataset.angle);
+    const msg = root.querySelector(`[data-nmsg="${i}"]`);
+    try { await navigator.clipboard.writeText(anglePrompt(stories[i])); msg.textContent = "Copied. Paste it into Claude."; }
+    catch { msg.textContent = "Couldn't copy. Open the story and ask Claude for an angle."; }
+  }));
+}
+
+async function renderNews(force) {
+  const el = $("#view-news");
+  const fri = nextFriday();
+  const range = state.newsRange || 48;
+  el.innerHTML = `
+    <div class="li-head news-head">
+      <div>
+        <h2>AI news</h2>
+        <p class="muted">The most talked-about AI stories, live from Hacker News. Each one has a tip for making it land with your audience. Save the best ones for ${fri ? esc(shortDate(fri)) : "Friday"}'s video.</p>
+      </div>
+      <div class="pager">
+        <button class="btn ${range === 48 ? "sel" : ""}" data-range="48">48 hours</button>
+        <button class="btn ${range === 168 ? "sel" : ""}" data-range="168">This week</button>
+        <button class="btn" id="news-refresh" aria-label="Refresh">↻</button>
+      </div>
+    </div>
+    <ol class="stories" id="stories"><li class="muted story-empty">Loading stories...</li></ol>`;
+  el.querySelectorAll("[data-range]").forEach((b) => b.addEventListener("click", () => { state.newsRange = Number(b.dataset.range); state.news = null; renderNews(); }));
+  $("#news-refresh").addEventListener("click", () => { state.news = null; renderNews(true); });
+  try {
+    if (!state.news || force || state.news.range !== range || Date.now() - state.news.at > 15 * 60 * 1000) {
+      state.news = { range, at: Date.now(), items: (await fetchNews(range)).slice(0, 20) };
+    }
+  } catch { state.news = null; }
+  const list = $("#stories");
+  if (!list) return;
+  const items = state.news?.items || [];
+  if (!items.length) { list.innerHTML = `<li class="muted story-empty">Couldn't load stories right now. Press ↻ to try again.</li>`; return; }
+  list.innerHTML = items.map((s, i) => storyRow(s, i, fri)).join("");
+  bindStories(list, items, fri, () => renderNews());
+}
+
+async function renderFridayNews(k) {
+  const box = $("#friday-news");
+  if (!box) return;
+  let items = [];
+  try { items = (await fetchNews(168)).slice(0, 5); } catch { /* shown below */ }
+  if (!$("#friday-news")) return;
+  const pb = state.playbook?.formats?.find((f) => f.name === "Plain-English news");
+  box.innerHTML = `<div class="film">
+    <h4 class="film-h">This week's top AI stories</h4>
+    ${pb ? `<p class="small muted">Hook format: <code>${esc(pb.pattern)}</code></p>` : ""}
+    ${items.length ? `<ol class="stories compact">${items.map((s, i) => storyRow(s, i, k)).join("")}</ol>` : `<p class="muted small">Couldn't load stories. Check the News tab.</p>`}
+  </div>`;
+  bindStories(box, items, k, () => render());
+}
+
 // ---------- routing ----------
 function render() {
   if (!state.plan) return;
@@ -568,10 +741,10 @@ function render() {
   if (h.startsWith("day-")) { day = h.slice(4); view = "day"; }
   let today = false;
   // Unknown hashes (including the sign-in link's #access_token=...) fall back to Today.
-  if (!["day", "month", "year", "linkedin", "roadmap"].includes(view)) view = "today";
+  if (!["day", "month", "year", "news", "linkedin", "roadmap"].includes(view)) view = "today";
   if (view === "today" || (view === "day" && !(day && inRange(day)))) { view = "day"; today = true; }
 
-  for (const v of ["day", "month", "year", "linkedin", "roadmap"]) $("#view-" + v).hidden = v !== view;
+  for (const v of ["day", "month", "year", "news", "linkedin", "roadmap"]) $("#view-" + v).hidden = v !== view;
   document.querySelectorAll(".tabs a").forEach((a) => {
     const on = a.dataset.view === view || (a.dataset.view === "today" && view === "day" && today);
     a.classList.toggle("on", on);
@@ -583,6 +756,7 @@ function render() {
     if (!state.viewMonth) state.viewMonth = monthOf(clampDay(todayKey()));
     renderMonth(state.viewMonth);
   } else if (view === "year") renderYear();
+  else if (view === "news") renderNews();
   else if (view === "linkedin") renderLinkedIn();
   else if (view === "roadmap") renderRoadmap();
 }
