@@ -6,7 +6,7 @@
 const isPosted = (k) => entry(k).stage === 4;
 const LOCAL_KEY = "content-dashboard-progress-v1";
 const LI_KEY = "content-dashboard-linkedin-v1";
-const SUPABASE_ESM = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/+esm";
+const SUPABASE_ESM = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
 
 const $ = (s) => document.querySelector(s);
 const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -567,6 +567,8 @@ function render() {
   let day = null;
   if (h.startsWith("day-")) { day = h.slice(4); view = "day"; }
   let today = false;
+  // Unknown hashes (including the sign-in link's #access_token=...) fall back to Today.
+  if (!["day", "month", "year", "linkedin", "roadmap"].includes(view)) view = "today";
   if (view === "today" || (view === "day" && !(day && inRange(day)))) { view = "day"; today = true; }
 
   for (const v of ["day", "month", "year", "linkedin", "roadmap"]) $("#view-" + v).hidden = v !== view;
