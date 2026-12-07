@@ -4,95 +4,39 @@
   "end": "2027-12-31",
   "phases": [
     {
-      "id": "2026-12",
-      "name": "How AI actually works",
+      "id": "s1",
+      "name": "The big picture",
       "from": "2026-12-07",
-      "to": "2026-12-31",
-      "desc": "The foundations, broad enough for anyone: what LLMs are, how they learn, how they read, how they became chatbots, and why they behave the way they do."
+      "to": "2027-03-11",
+      "desc": "How AI works from the ground up, alongside the questions everyone is asking about AI right now."
     },
     {
-      "id": "2027-01",
-      "name": "How AI products are built",
-      "from": "2027-01-01",
-      "to": "2027-01-31",
-      "desc": "From the model to the apps people use: system prompts, memory, images, voice, search, tools, agents and the open-source world."
+      "id": "s2",
+      "name": "How AI is built and used",
+      "from": "2027-03-12",
+      "to": "2027-06-29",
+      "desc": "The tech behind the products people use, the companies making it, and the risks that affect everyone."
     },
     {
-      "id": "2027-02",
-      "name": "AI security",
-      "from": "2027-02-01",
-      "to": "2027-02-28",
-      "desc": "Prompt injection, jailbreaks, poisoning, data leaks and why AI-built apps ship with holes. Fed by the AI security community."
+      "id": "s3",
+      "name": "Going deeper",
+      "from": "2027-06-30",
+      "to": "2027-09-27",
+      "desc": "Security, agents, the inside of the black box and the business details, for people hooked on the topic."
     },
     {
-      "id": "2027-03",
-      "name": "AI and society",
-      "from": "2027-03-01",
-      "to": "2027-03-31",
-      "desc": "The questions everyone is asking: jobs, copyright, regulation, bias, privacy, power and where it's all heading."
-    },
-    {
-      "id": "2027-04",
-      "name": "The AI industry",
-      "from": "2027-04-01",
-      "to": "2027-04-30",
-      "desc": "Chips, data centres, power and money: how the AI business actually works and who wins."
-    },
-    {
-      "id": "2027-05",
-      "name": "Inside the black box",
-      "from": "2027-05-01",
-      "to": "2027-05-31",
-      "desc": "Interpretability, alignment and safety: what's really going on inside models, and the hard open questions."
-    },
-    {
-      "id": "2027-06",
-      "name": "Agents up close",
-      "from": "2027-06-01",
-      "to": "2027-06-30",
-      "desc": "How AI went from answering to doing: computer use, coding agents, memory, multi-agent systems and their limits."
-    },
-    {
-      "id": "2027-07",
-      "name": "Building with AI",
-      "from": "2027-07-01",
-      "to": "2027-07-31",
-      "desc": "The builder's toolkit: prompting, structured output, RAG, fine-tuning, evals, cost and shipping safely."
-    },
-    {
-      "id": "2027-08",
-      "name": "Generative media",
-      "from": "2027-08-01",
-      "to": "2027-08-31",
-      "desc": "Images, video, voice, music and 3D: how generative media works under the hood, and what it's changing."
-    },
-    {
-      "id": "2027-09",
-      "name": "AI in the real world",
-      "from": "2027-09-01",
-      "to": "2027-09-30",
-      "desc": "Science, medicine, robots, cars and devices: AI leaving the chat window."
-    },
-    {
-      "id": "2027-10",
-      "name": "Advanced AI security",
-      "from": "2027-10-01",
-      "to": "2027-10-31",
-      "desc": "The deep end of AI security: defences, supply chains, offensive AI and securing real apps."
-    },
-    {
-      "id": "2027-11",
-      "name": "The research frontier",
-      "from": "2027-11-01",
+      "id": "s4",
+      "name": "Specialist",
+      "from": "2027-09-28",
       "to": "2027-11-30",
-      "desc": "The ideas shaping the next generation of AI, and how to read the research yourself."
+      "desc": "Builder skills, advanced security and the research frontier, for the most engaged part of the audience."
     },
     {
-      "id": "2027-12",
-      "name": "The year in AI",
+      "id": "s5",
+      "name": "The year in review",
       "from": "2027-12-01",
       "to": "2027-12-31",
-      "desc": "A year of daily breakdowns: looking back, looking forward and what you've learned."
+      "desc": "Looking back on a year of daily breakdowns, and ahead to 2028."
     }
   ],
   "months": [

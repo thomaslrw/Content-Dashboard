@@ -5,157 +5,250 @@
     "2027-10-01": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-10-02": {
-      "title": "Threat modelling an AI app",
-      "topic": "Thinking like an attacker before you build.",
-      "format": "Breakdown"
+      "title": "Test-time compute",
+      "topic": "Making models smarter by letting them think longer.",
+      "format": "Breakdown",
+      "tags": [
+        "Research frontier"
+      ]
     },
     "2027-10-03": {
       "title": "Prompt injection defences",
       "topic": "What works, what doesn't and why there's no silver bullet.",
-      "format": "Breakdown"
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-10-04": {
-      "title": "Designing agents that can't be hijacked",
-      "topic": "Architectures that separate trusted and untrusted input.",
-      "format": "Breakdown"
+      "title": "Function calling",
+      "topic": "How apps let AI trigger real actions safely.",
+      "format": "Breakdown",
+      "tags": [
+        "Building with AI"
+      ]
     },
     "2027-10-05": {
-      "title": "Tool poisoning in MCP",
-      "topic": "Malicious tool descriptions that hijack agents.",
-      "format": "Breakdown"
+      "title": "Learning from verifiable rewards",
+      "topic": "Training on problems with checkable answers.",
+      "format": "Breakdown",
+      "tags": [
+        "Research frontier"
+      ]
     },
     "2027-10-06": {
-      "title": "Securing MCP servers",
-      "topic": "Auth, permissions and what to check before installing one.",
-      "format": "Breakdown"
+      "title": "Designing agents that can't be hijacked",
+      "topic": "Architectures that separate trusted and untrusted input.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-10-07": {
-      "title": "Agent hijacking case studies",
-      "topic": "Real examples of agents turned against their users.",
-      "format": "Breakdown"
+      "title": "Semantic search for builders",
+      "topic": "Using embeddings to search by meaning.",
+      "format": "Breakdown",
+      "tags": [
+        "Building with AI"
+      ]
     },
     "2027-10-08": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-10-09": {
-      "title": "Malicious models",
-      "topic": "Poisoned models on public hubs, and how to spot them.",
-      "format": "Breakdown"
+      "title": "RL environments",
+      "topic": "Why simulated tasks are becoming the new training data.",
+      "format": "Breakdown",
+      "tags": [
+        "Research frontier"
+      ]
     },
     "2027-10-10": {
-      "title": "Model file security",
-      "topic": "Why loading a model file can run someone else's code.",
-      "format": "Breakdown"
+      "title": "Tool poisoning in MCP",
+      "topic": "Malicious tool descriptions that hijack agents.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-10-11": {
-      "title": "Stealing a model",
-      "topic": "How attackers copy a model through its API.",
-      "format": "Breakdown"
+      "title": "Building RAG: chunking",
+      "topic": "Splitting documents so the right piece gets found.",
+      "format": "Breakdown",
+      "tags": [
+        "Building with AI"
+      ]
     },
     "2027-10-12": {
-      "title": "Was my data used to train this?",
-      "topic": "Membership inference attacks explained.",
-      "format": "Breakdown"
+      "title": "Synthetic data",
+      "topic": "Models trained on data made by other models.",
+      "format": "Breakdown",
+      "tags": [
+        "Research frontier"
+      ]
     },
     "2027-10-13": {
-      "title": "Adversarial examples",
-      "topic": "Tiny changes that completely fool AI.",
-      "format": "Breakdown"
+      "title": "Securing MCP servers",
+      "topic": "Auth, permissions and what to check before installing one.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-10-14": {
-      "title": "Red-teaming tools",
-      "topic": "Open-source tools for attacking your own AI app.",
-      "format": "Breakdown"
+      "title": "Fine-tuning: when and when not",
+      "topic": "What fine-tuning fixes, and what prompting fixes cheaper.",
+      "format": "Breakdown",
+      "tags": [
+        "Building with AI"
+      ]
     },
     "2027-10-15": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-10-16": {
-      "title": "What AI can do for hackers",
-      "topic": "The offensive side: what's real and what's hype.",
-      "format": "Breakdown"
+      "title": "Long context",
+      "topic": "How models handle millions of tokens, and what still breaks.",
+      "format": "Breakdown",
+      "tags": [
+        "Research frontier"
+      ]
     },
     "2027-10-17": {
-      "title": "AI finding vulnerabilities",
-      "topic": "Bug-hunting agents and what they've found.",
-      "format": "Breakdown"
+      "title": "Agent hijacking case studies",
+      "topic": "Real examples of agents turned against their users.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-10-18": {
-      "title": "AI for defenders",
-      "topic": "How security teams use AI to keep up.",
-      "format": "Breakdown"
+      "title": "LoRA",
+      "topic": "Fine-tuning a model on a budget.",
+      "format": "Breakdown",
+      "tags": [
+        "Building with AI"
+      ]
     },
     "2027-10-19": {
-      "title": "Secrets in AI apps",
-      "topic": "Keeping keys and tokens away from the model.",
-      "format": "Breakdown"
+      "title": "Continual learning",
+      "topic": "Why models can't learn after training, and attempts to fix it.",
+      "format": "Breakdown",
+      "tags": [
+        "Research frontier"
+      ]
     },
     "2027-10-20": {
-      "title": "Auth and row level security, in depth",
-      "topic": "Locking down data in AI-built apps properly.",
-      "format": "Breakdown"
+      "title": "Malicious models",
+      "topic": "Poisoned models on public hubs, and how to spot them.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-10-21": {
-      "title": "Denial of wallet",
-      "topic": "When attackers run up your AI bill.",
-      "format": "Breakdown"
+      "title": "Evals",
+      "topic": "How to test an AI product before your users do.",
+      "format": "Breakdown",
+      "tags": [
+        "Building with AI"
+      ]
     },
     "2027-10-22": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-10-23": {
-      "title": "Personal data in AI apps",
-      "topic": "Logging, PII and what you should never store.",
-      "format": "Breakdown"
+      "title": "State space models",
+      "topic": "Mamba and the alternatives to the transformer.",
+      "format": "Breakdown",
+      "tags": [
+        "Research frontier"
+      ]
     },
     "2027-10-24": {
-      "title": "GDPR and AI apps",
-      "topic": "What UK and EU data law means for AI builders.",
-      "format": "Breakdown"
+      "title": "Model file security",
+      "topic": "Why loading a model file can run someone else's code.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-10-25": {
-      "title": "Securing RAG",
-      "topic": "Poisoned documents and permission leaks in retrieval.",
-      "format": "Breakdown"
+      "title": "LLM-as-a-judge",
+      "topic": "Using AI to grade AI, and where it goes wrong.",
+      "format": "Breakdown",
+      "tags": [
+        "Building with AI"
+      ]
     },
     "2027-10-26": {
-      "title": "Securing AI browsers",
-      "topic": "Keeping computer-use agents safe.",
-      "format": "Breakdown"
+      "title": "Diffusion language models",
+      "topic": "Generating text all at once instead of word by word.",
+      "format": "Breakdown",
+      "tags": [
+        "Research frontier"
+      ]
     },
     "2027-10-27": {
-      "title": "Real AI security failures",
-      "topic": "Case studies of what went wrong, and the lessons.",
-      "format": "Breakdown"
+      "title": "Stealing a model",
+      "topic": "How attackers copy a model through its API.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-10-28": {
-      "title": "AI bug bounties",
-      "topic": "How labs pay people to find flaws.",
-      "format": "Breakdown"
+      "title": "Why AI apps feel slow",
+      "topic": "Latency explained, and how to speed things up.",
+      "format": "Breakdown",
+      "tags": [
+        "Building with AI"
+      ]
     },
     "2027-10-29": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-10-30": {
-      "title": "AI security standards",
-      "topic": "NIST AI RMF and ISO 42001 in plain English.",
-      "format": "Breakdown"
+      "title": "Sparse models",
+      "topic": "Mixture of experts in more depth, and where it's going.",
+      "format": "Breakdown",
+      "tags": [
+        "Research frontier"
+      ]
     },
     "2027-10-31": {
-      "title": "The future of AI security",
-      "topic": "Where attacks and defences are heading.",
-      "format": "Breakdown"
+      "title": "Was my data used to train this?",
+      "topic": "Membership inference attacks explained.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     }
   }
 }

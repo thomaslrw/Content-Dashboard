@@ -3,154 +3,244 @@
   "status": "topics",
   "days": {
     "2027-06-01": {
-      "title": "From chatbots to agents",
-      "topic": "What changed to make AI able to do tasks, not just answer questions.",
-      "format": "Breakdown"
+      "title": "AI in your car",
+      "topic": "In-car assistants and driver monitoring.",
+      "format": "Breakdown",
+      "tags": [
+        "AI in the real world"
+      ]
     },
     "2027-06-02": {
-      "title": "The agent loop",
-      "topic": "Plan, act, check, repeat: a closer look at how agents work.",
-      "format": "Breakdown"
+      "title": "How agents plan",
+      "topic": "Think, act, observe, repeat: the loop behind every agent.",
+      "format": "Breakdown",
+      "tags": [
+        "AI products"
+      ]
     },
     "2027-06-03": {
-      "title": "How AI uses a computer",
-      "topic": "Computer use: screenshots, clicks and keyboards.",
-      "format": "Breakdown"
+      "title": "AI agents with your passwords",
+      "topic": "The risks of AI browsers and agents that log in as you.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-06-04": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-06-05": {
-      "title": "Browser agents",
-      "topic": "AI that browses and fills in forms for you, and where it breaks.",
-      "format": "Breakdown"
+      "title": "How AI-generated media gets detected",
+      "topic": "Detection methods and why it's an arms race.",
+      "format": "Breakdown",
+      "tags": [
+        "Generative media"
+      ]
     },
     "2027-06-06": {
-      "title": "How coding agents work",
-      "topic": "Inside Claude Code, Codex and friends: reading, editing and testing code.",
-      "format": "Breakdown"
+      "title": "Why AI keeps getting cheaper",
+      "topic": "How the price of the same intelligence keeps falling fast.",
+      "format": "Breakdown",
+      "tags": [
+        "The AI business"
+      ]
     },
     "2027-06-07": {
-      "title": "How agents remember things",
-      "topic": "Notes, files and memory tools for long tasks.",
-      "format": "Breakdown"
+      "title": "AI in sport",
+      "topic": "Tracking, tactics and training.",
+      "format": "Breakdown",
+      "tags": [
+        "AI in the real world"
+      ]
     },
     "2027-06-08": {
-      "title": "Context engineering",
-      "topic": "Deciding what goes into the window, the new core skill.",
-      "format": "Breakdown"
+      "title": "How AI coding assistants work",
+      "topic": "What tools like Claude Code and Cursor actually do with your codebase.",
+      "format": "Breakdown",
+      "tags": [
+        "AI products"
+      ]
     },
     "2027-06-09": {
-      "title": "Multi-agent systems",
-      "topic": "Teams of AIs working together, and when that helps.",
-      "format": "Breakdown"
+      "title": "What AI can do for hackers",
+      "topic": "The offensive side: what's real and what's hype.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-06-10": {
-      "title": "Subagents and orchestration",
-      "topic": "One agent handing parts of a job to others.",
-      "format": "Breakdown"
+      "title": "AI in game development",
+      "topic": "Assets, characters and procedural worlds.",
+      "format": "Breakdown",
+      "tags": [
+        "Generative media"
+      ]
     },
     "2027-06-11": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-06-12": {
-      "title": "Agent skills and plugins",
-      "topic": "Packaging know-how so agents can reuse it.",
-      "format": "Breakdown"
+      "title": "Are AI startups just wrappers?",
+      "topic": "When building on someone else's model is a real business.",
+      "format": "Breakdown",
+      "tags": [
+        "The AI business"
+      ]
     },
     "2027-06-13": {
-      "title": "How agents fail",
-      "topic": "Loops, wrong turns and confident mistakes.",
-      "format": "Breakdown"
+      "title": "The next physical AI breakthroughs",
+      "topic": "What's close, and what's still years away.",
+      "format": "Breakdown",
+      "tags": [
+        "AI in the real world"
+      ]
     },
     "2027-06-14": {
-      "title": "Agents that work for hours",
-      "topic": "What it takes to run an agent for a whole day.",
-      "format": "Breakdown"
+      "title": "Open vs closed AI models",
+      "topic": "Open weights vs locked APIs: who can see inside, and why it matters.",
+      "format": "Breakdown",
+      "tags": [
+        "AI products"
+      ]
     },
     "2027-06-15": {
-      "title": "How agents are measured",
-      "topic": "SWE-bench and other agent tests explained.",
-      "format": "Breakdown"
+      "title": "Real AI security failures",
+      "topic": "Case studies of what went wrong, and the lessons.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-06-16": {
-      "title": "The doubling task length",
-      "topic": "Research tracking how long a task AI can complete, and how fast it's growing.",
-      "format": "Breakdown"
+      "title": "AI in advertising",
+      "topic": "How brands are using generative media.",
+      "format": "Breakdown",
+      "tags": [
+        "Generative media"
+      ]
     },
     "2027-06-17": {
-      "title": "Agents in customer service",
-      "topic": "Where agents are already replacing call scripts.",
-      "format": "Breakdown"
+      "title": "Anthropic explained",
+      "topic": "The safety-focused lab behind Claude, and how it's different.",
+      "format": "Breakdown",
+      "tags": [
+        "The AI business"
+      ]
     },
     "2027-06-18": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-06-19": {
-      "title": "Deep research tools",
-      "topic": "How AI writes a research report from dozens of sources.",
-      "format": "Breakdown"
+      "title": "Running AI on your own laptop",
+      "topic": "Local models: what you need and what you can do offline.",
+      "format": "Breakdown",
+      "tags": [
+        "AI products"
+      ]
     },
     "2027-06-20": {
-      "title": "AI scientists",
-      "topic": "Agents that design and run experiments.",
-      "format": "Breakdown"
+      "title": "Copyright and AI art",
+      "topic": "The legal fight over style and training data, in depth.",
+      "format": "Breakdown",
+      "tags": [
+        "Generative media"
+      ]
     },
     "2027-06-21": {
-      "title": "Can AI buy things for you?",
-      "topic": "Agent payments and shopping agents.",
-      "format": "Breakdown"
+      "title": "Google DeepMind explained",
+      "topic": "Google's AI powerhouse, from AlphaGo to Gemini.",
+      "format": "Breakdown",
+      "tags": [
+        "The AI business"
+      ]
     },
     "2027-06-22": {
-      "title": "When agents talk to agents",
-      "topic": "Agent-to-agent protocols and why they're needed.",
-      "format": "Breakdown"
+      "title": "How AI gets graded",
+      "topic": "Benchmarks explained, and why every lab claims to be number one.",
+      "format": "Breakdown",
+      "tags": [
+        "AI products"
+      ]
     },
     "2027-06-23": {
-      "title": "MCP deep dive",
-      "topic": "Servers, clients and tools: how MCP really works.",
-      "format": "Breakdown"
+      "title": "Where generative media goes next",
+      "topic": "Real-time, interactive and personalised media.",
+      "format": "Breakdown",
+      "tags": [
+        "Generative media"
+      ]
     },
     "2027-06-24": {
-      "title": "Background agents",
-      "topic": "AI that works on a schedule while you sleep.",
-      "format": "Breakdown"
+      "title": "Meta's AI strategy",
+      "topic": "Why Meta gave its models away, and what changed.",
+      "format": "Breakdown",
+      "tags": [
+        "The AI business"
+      ]
     },
     "2027-06-25": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-06-26": {
-      "title": "Agent permissions and sandboxes",
-      "topic": "How to let an agent act without letting it break things.",
-      "format": "Breakdown"
+      "title": "China's AI labs",
+      "topic": "DeepSeek, Qwen and others: how they compete with less compute.",
+      "format": "Breakdown",
+      "tags": [
+        "The AI business"
+      ]
     },
     "2027-06-27": {
-      "title": "Humans in the loop",
-      "topic": "When agents should stop and ask.",
-      "format": "Breakdown"
+      "title": "Microsoft, Amazon and the cloud deals",
+      "topic": "Why the cloud giants invest billions in AI labs.",
+      "format": "Breakdown",
+      "tags": [
+        "The AI business"
+      ]
     },
     "2027-06-28": {
-      "title": "Building a simple agent",
-      "topic": "The parts every agent needs, explained without code.",
-      "format": "Breakdown"
+      "title": "The AI talent war",
+      "topic": "Why top AI researchers get paid like footballers.",
+      "format": "Breakdown",
+      "tags": [
+        "The AI business"
+      ]
     },
     "2027-06-29": {
-      "title": "What an agent task really costs",
-      "topic": "Tokens, tools and time: the economics of agents.",
-      "format": "Breakdown"
+      "title": "Where the AI money is flowing",
+      "topic": "Following the investment from chips to apps.",
+      "format": "Breakdown",
+      "tags": [
+        "The AI business"
+      ]
     },
     "2027-06-30": {
-      "title": "What agents still can't do",
-      "topic": "Honest limits as of mid-2027.",
-      "format": "Breakdown"
+      "title": "AI and new materials",
+      "topic": "Discovering materials that don't exist yet.",
+      "format": "Breakdown",
+      "tags": [
+        "AI in the real world"
+      ]
     }
   }
 }

@@ -3,159 +3,252 @@
   "status": "topics",
   "days": {
     "2027-03-01": {
-      "title": "Will AI take your job?",
-      "topic": "What the data actually says so far, not the headlines.",
-      "format": "Breakdown"
+      "title": "Why AI detectors don't work",
+      "topic": "AI in schools, cheating, and the false accusations problem.",
+      "format": "Breakdown",
+      "tags": [
+        "AI and society"
+      ]
     },
     "2027-03-02": {
-      "title": "Which jobs AI changes first",
-      "topic": "Why tasks, not whole jobs, are what get automated.",
-      "format": "Breakdown"
+      "title": "How AI watermarking works",
+      "topic": "Invisible signatures in AI text and images, and their limits.",
+      "format": "Breakdown",
+      "tags": [
+        "AI and society"
+      ]
     },
     "2027-03-03": {
-      "title": "How companies are actually using AI",
-      "topic": "Real adoption numbers vs the hype.",
-      "format": "Breakdown"
+      "title": "AI and misinformation",
+      "topic": "How AI changes the spread of fake news, and what actually helps.",
+      "format": "Breakdown",
+      "tags": [
+        "AI and society"
+      ]
     },
     "2027-03-04": {
-      "title": "AI and entry-level jobs",
-      "topic": "Why graduates may feel AI first, and what that means.",
-      "format": "Breakdown"
+      "title": "Why chatbots are built to keep you talking",
+      "topic": "AI companions, engagement and the design choices behind them.",
+      "format": "Breakdown",
+      "tags": [
+        "AI and society"
+      ]
     },
     "2027-03-05": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-03-06": {
-      "title": "Who owns AI-generated content?",
-      "topic": "Copyright rules for AI output in the UK, US and EU.",
-      "format": "Breakdown"
+      "title": "AI's energy and water use",
+      "topic": "How much one chat really uses, and the bigger picture of data centres.",
+      "format": "Breakdown",
+      "tags": [
+        "AI and society"
+      ]
     },
     "2027-03-07": {
-      "title": "The big AI copyright lawsuits",
-      "topic": "Authors, artists and newspapers vs AI companies: what's at stake.",
-      "format": "Breakdown"
+      "title": "Is AI a bubble?",
+      "topic": "The economics debate: spending, revenue and what would have to be true.",
+      "format": "Breakdown",
+      "tags": [
+        "AI and society"
+      ]
     },
     "2027-03-08": {
-      "title": "Where training data really comes from",
-      "topic": "Scraping, licensing deals and the data that's running out.",
-      "format": "Breakdown"
+      "title": "What AGI actually means",
+      "topic": "The term everyone uses and no one agrees on.",
+      "format": "Breakdown",
+      "tags": [
+        "AI and society"
+      ]
     },
     "2027-03-09": {
-      "title": "The war over web scraping",
-      "topic": "robots.txt, blocked crawlers and sites fighting back.",
-      "format": "Breakdown"
+      "title": "The AI safety debate",
+      "topic": "Doomers, accelerationists and everyone in between, explained fairly.",
+      "format": "Breakdown",
+      "tags": [
+        "AI and society"
+      ]
     },
     "2027-03-10": {
-      "title": "The EU AI Act explained",
-      "topic": "The world's first big AI law: what it bans and who it affects.",
-      "format": "Breakdown"
+      "title": "The US-China AI race",
+      "topic": "Models, talent and chips: how the race actually looks.",
+      "format": "Breakdown",
+      "tags": [
+        "AI and society"
+      ]
     },
     "2027-03-11": {
-      "title": "How the UK regulates AI",
-      "topic": "The UK's approach compared with the EU and US.",
-      "format": "Breakdown"
+      "title": "AI and creativity",
+      "topic": "Artists vs AI: the arguments, the lawsuits and the middle ground.",
+      "format": "Breakdown",
+      "tags": [
+        "AI and society"
+      ]
     },
     "2027-03-12": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-03-13": {
-      "title": "How the US regulates AI",
-      "topic": "Executive orders, state laws and the fight over who sets the rules.",
-      "format": "Breakdown"
+      "title": "Where training data really comes from",
+      "topic": "Scraping, licensing deals and the data that's running out.",
+      "format": "Breakdown",
+      "tags": [
+        "AI and society"
+      ]
     },
     "2027-03-14": {
-      "title": "Where AI bias comes from",
-      "topic": "How human data produces unfair outputs, and how labs try to fix it.",
-      "format": "Breakdown"
+      "title": "AI drug discovery",
+      "topic": "Finding new medicines faster, and the reality check.",
+      "format": "Breakdown",
+      "tags": [
+        "AI in the real world"
+      ]
     },
     "2027-03-15": {
-      "title": "AI and your privacy",
-      "topic": "What AI companies collect, and the rights you have.",
-      "format": "Breakdown"
+      "title": "The hidden instructions behind every chatbot",
+      "topic": "System prompts: the text you never see that shapes every answer.",
+      "format": "Breakdown",
+      "tags": [
+        "AI products"
+      ]
     },
     "2027-03-16": {
-      "title": "How facial recognition works",
-      "topic": "The tech, where it's used and why it's controversial.",
-      "format": "Breakdown"
+      "title": "Golden Gate Claude",
+      "topic": "What happened when researchers turned one concept all the way up.",
+      "format": "Breakdown",
+      "tags": [
+        "Inside the black box"
+      ]
     },
     "2027-03-17": {
-      "title": "Why AI detectors don't work",
-      "topic": "AI in schools, cheating, and the false accusations problem.",
-      "format": "Breakdown"
+      "title": "Why AI security is different",
+      "topic": "Normal software follows rules. AI follows instructions, and anyone can write instructions.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-03-18": {
-      "title": "How AI watermarking works",
-      "topic": "Invisible signatures in AI text and images, and their limits.",
-      "format": "Breakdown"
+      "title": "Why AI was bad at hands and text",
+      "topic": "And what changed to fix it.",
+      "format": "Breakdown",
+      "tags": [
+        "Generative media"
+      ]
     },
     "2027-03-19": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-03-20": {
-      "title": "AI and misinformation",
-      "topic": "How AI changes the spread of fake news, and what actually helps.",
-      "format": "Breakdown"
+      "title": "What a GPU actually does",
+      "topic": "Thousands of tiny calculators working at once, explained.",
+      "format": "Breakdown",
+      "tags": [
+        "The AI business"
+      ]
     },
     "2027-03-21": {
-      "title": "Why chatbots are built to keep you talking",
-      "topic": "AI companions, engagement and the design choices behind them.",
-      "format": "Breakdown"
+      "title": "From chatbots to agents",
+      "topic": "What changed to make AI able to do tasks, not just answer questions.",
+      "format": "Breakdown",
+      "tags": [
+        "Agents"
+      ]
     },
     "2027-03-22": {
-      "title": "AI's energy and water use",
-      "topic": "How much one chat really uses, and the bigger picture of data centres.",
-      "format": "Breakdown"
+      "title": "Why examples beat instructions",
+      "topic": "Few-shot prompting: showing the model what you want.",
+      "format": "Breakdown",
+      "tags": [
+        "Building with AI"
+      ]
     },
     "2027-03-23": {
-      "title": "Is AI a bubble?",
-      "topic": "The economics debate: spending, revenue and what would have to be true.",
-      "format": "Breakdown"
+      "title": "Are we running out of data?",
+      "topic": "The data wall and how labs are getting around it.",
+      "format": "Breakdown",
+      "tags": [
+        "Research frontier"
+      ]
     },
     "2027-03-24": {
-      "title": "What AGI actually means",
-      "topic": "The term everyone uses and no one agrees on.",
-      "format": "Breakdown"
+      "title": "The war over web scraping",
+      "topic": "robots.txt, blocked crawlers and sites fighting back.",
+      "format": "Breakdown",
+      "tags": [
+        "AI and society"
+      ]
     },
     "2027-03-25": {
-      "title": "The AI safety debate",
-      "topic": "Doomers, accelerationists and everyone in between, explained fairly.",
-      "format": "Breakdown"
+      "title": "AI and maths",
+      "topic": "Olympiad-level maths, and what it means for research.",
+      "format": "Breakdown",
+      "tags": [
+        "AI in the real world"
+      ]
     },
     "2027-03-26": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-03-27": {
-      "title": "Who controls AI",
-      "topic": "The handful of companies at the frontier, and why that matters.",
-      "format": "Breakdown"
+      "title": "Training vs using a model",
+      "topic": "Why training happens once but every message still costs money (inference).",
+      "format": "Breakdown",
+      "tags": [
+        "AI products"
+      ]
     },
     "2027-03-28": {
-      "title": "Why open-source AI is a political fight",
-      "topic": "Safety, competition and national security arguments on both sides.",
-      "format": "Breakdown"
+      "title": "Does AI plan ahead?",
+      "topic": "Circuit tracing shows models planning rhymes before writing them.",
+      "format": "Breakdown",
+      "tags": [
+        "Inside the black box"
+      ]
     },
     "2027-03-29": {
-      "title": "The US-China AI race",
-      "topic": "Models, talent and chips: how the race actually looks.",
-      "format": "Breakdown"
+      "title": "Prompt injection",
+      "topic": "The biggest unsolved problem in AI: when text in the input takes control of the model.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-03-30": {
-      "title": "Chips and geopolitics",
-      "topic": "Export controls, Taiwan and why chips are the new oil.",
-      "format": "Breakdown"
+      "title": "How AI image editing works",
+      "topic": "Changing one part of a picture without breaking the rest.",
+      "format": "Breakdown",
+      "tags": [
+        "Generative media"
+      ]
     },
     "2027-03-31": {
-      "title": "AI and creativity",
-      "topic": "Artists vs AI: the arguments, the lawsuits and the middle ground.",
-      "format": "Breakdown"
+      "title": "How AI chips are made",
+      "topic": "TSMC, ASML and the most complex supply chain on Earth.",
+      "format": "Breakdown",
+      "tags": [
+        "The AI business"
+      ]
     }
   }
 }

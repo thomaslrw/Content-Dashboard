@@ -3,159 +3,252 @@
   "status": "topics",
   "days": {
     "2027-08-01": {
-      "title": "Diffusion deep dive",
-      "topic": "From noise to image, one step at a time, in more detail.",
-      "format": "Breakdown"
+      "title": "How little poison it takes",
+      "topic": "Research showing a small, fixed number of bad documents can backdoor a model.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-08-02": {
-      "title": "Latent space",
-      "topic": "The compressed world where image models actually work.",
-      "format": "Breakdown"
-    },
-    "2027-08-03": {
-      "title": "How text steers an image",
-      "topic": "Conditioning and guidance: turning a prompt into pixels.",
-      "format": "Breakdown"
-    },
-    "2027-08-04": {
-      "title": "Why AI was bad at hands and text",
-      "topic": "And what changed to fix it.",
-      "format": "Breakdown"
-    },
-    "2027-08-05": {
       "title": "Native image models",
       "topic": "Image generation inside chat models, and why it's different.",
-      "format": "Breakdown"
+      "format": "Breakdown",
+      "tags": [
+        "Generative media"
+      ]
+    },
+    "2027-08-03": {
+      "title": "How AI startups raise money",
+      "topic": "Funding rounds, valuations and why the numbers are so big.",
+      "format": "Breakdown",
+      "tags": [
+        "The AI business"
+      ]
+    },
+    "2027-08-04": {
+      "title": "Context engineering",
+      "topic": "Deciding what goes into the window, the new core skill.",
+      "format": "Breakdown",
+      "tags": [
+        "Agents"
+      ]
+    },
+    "2027-08-05": {
+      "title": "The biggest open problems in AI",
+      "topic": "What researchers most want to solve next.",
+      "format": "Breakdown",
+      "tags": [
+        "Research frontier"
+      ]
     },
     "2027-08-06": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-08-07": {
-      "title": "How AI image editing works",
-      "topic": "Changing one part of a picture without breaking the rest.",
-      "format": "Breakdown"
+      "title": "Mixture of experts",
+      "topic": "Why big models only use a small part of their brain for each word.",
+      "format": "Breakdown",
+      "tags": [
+        "AI products"
+      ]
     },
     "2027-08-08": {
-      "title": "Controlling composition",
-      "topic": "Poses, depth and layout control explained.",
-      "format": "Breakdown"
+      "title": "Is AI's reasoning honest?",
+      "topic": "Whether the chain of thought shows what the model really did.",
+      "format": "Breakdown",
+      "tags": [
+        "Inside the black box"
+      ]
     },
     "2027-08-09": {
-      "title": "How AI video stays consistent",
-      "topic": "Characters and scenes that hold together across frames.",
-      "format": "Breakdown"
+      "title": "Can AI leak its training data?",
+      "topic": "Memorisation: when models repeat private text word for word.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-08-10": {
-      "title": "World models",
-      "topic": "AI that simulates a world you can move around in.",
-      "format": "Breakdown"
+      "title": "Controlling composition",
+      "topic": "Poses, depth and layout control explained.",
+      "format": "Breakdown",
+      "tags": [
+        "Generative media"
+      ]
     },
     "2027-08-11": {
-      "title": "AI in film and VFX",
-      "topic": "How studios actually use it today.",
-      "format": "Breakdown"
+      "title": "Hugging Face: the GitHub of AI",
+      "topic": "Where open models and datasets live.",
+      "format": "Breakdown",
+      "tags": [
+        "The AI business"
+      ]
     },
     "2027-08-12": {
-      "title": "How AI music generators work",
-      "topic": "From text prompt to full song.",
-      "format": "Breakdown"
+      "title": "Multi-agent systems",
+      "topic": "Teams of AIs working together, and when that helps.",
+      "format": "Breakdown",
+      "tags": [
+        "Agents"
+      ]
     },
     "2027-08-13": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-08-14": {
-      "title": "Voice cloning deep dive",
-      "topic": "How few seconds it takes, and the safeguards.",
-      "format": "Breakdown"
+      "title": "Reward hacking",
+      "topic": "When AI finds a shortcut to the score instead of doing the task.",
+      "format": "Breakdown",
+      "tags": [
+        "Inside the black box"
+      ]
     },
     "2027-08-15": {
-      "title": "How real-time voice assistants work",
-      "topic": "Talking to AI without awkward pauses.",
-      "format": "Breakdown"
+      "title": "System prompt leaks",
+      "topic": "How people extract the hidden instructions from AI apps, and why that matters.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-08-16": {
-      "title": "AI avatars and lip sync",
-      "topic": "Talking-head video from a photo.",
-      "format": "Breakdown"
-    },
-    "2027-08-17": {
       "title": "3D generation",
       "topic": "Turning text and images into 3D models.",
-      "format": "Breakdown"
+      "format": "Breakdown",
+      "tags": [
+        "Generative media"
+      ]
+    },
+    "2027-08-17": {
+      "title": "Subagents and orchestration",
+      "topic": "One agent handing parts of a job to others.",
+      "format": "Breakdown",
+      "tags": [
+        "Agents"
+      ]
     },
     "2027-08-18": {
-      "title": "AI upscaling",
-      "topic": "How AI adds detail that wasn't there.",
-      "format": "Breakdown"
+      "title": "What alignment actually means",
+      "topic": "Making AI do what we intend, not just what we said.",
+      "format": "Breakdown",
+      "tags": [
+        "Inside the black box"
+      ]
     },
     "2027-08-19": {
-      "title": "Training an image model on a style",
-      "topic": "Fine-tuning image models on your own look.",
-      "format": "Breakdown"
+      "title": "Slopsquatting",
+      "topic": "AI invents software packages that don't exist, and attackers register them.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-08-20": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-08-21": {
       "title": "Content credentials",
       "topic": "C2PA: proving where a photo or video came from.",
-      "format": "Breakdown"
+      "format": "Breakdown",
+      "tags": [
+        "Generative media"
+      ]
     },
     "2027-08-22": {
-      "title": "How AI-generated media gets detected",
-      "topic": "Detection methods and why it's an arms race.",
-      "format": "Breakdown"
+      "title": "Agent skills and plugins",
+      "topic": "Packaging know-how so agents can reuse it.",
+      "format": "Breakdown",
+      "tags": [
+        "Agents"
+      ]
     },
     "2027-08-23": {
-      "title": "AI and photography",
-      "topic": "Computational photography in your phone.",
-      "format": "Breakdown"
+      "title": "Constitutional AI",
+      "topic": "Training a model against a written set of principles.",
+      "format": "Breakdown",
+      "tags": [
+        "Inside the black box"
+      ]
     },
     "2027-08-24": {
-      "title": "AI in game development",
-      "topic": "Assets, characters and procedural worlds.",
-      "format": "Breakdown"
+      "title": "How AI labs red-team their models",
+      "topic": "Paid attackers trying to break models before release.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-08-25": {
-      "title": "AI in advertising",
-      "topic": "How brands are using generative media.",
-      "format": "Breakdown"
+      "title": "Open vs closed image models",
+      "topic": "Why open image models changed the field.",
+      "format": "Breakdown",
+      "tags": [
+        "Generative media"
+      ]
     },
     "2027-08-26": {
-      "title": "The creator economy and AI",
-      "topic": "What changes for people who make content.",
-      "format": "Breakdown"
+      "title": "How agents fail",
+      "topic": "Loops, wrong turns and confident mistakes.",
+      "format": "Breakdown",
+      "tags": [
+        "Agents"
+      ]
     },
     "2027-08-27": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-08-28": {
-      "title": "Copyright and AI art",
-      "topic": "The legal fight over style and training data, in depth.",
-      "format": "Breakdown"
+      "title": "AI rulebooks",
+      "topic": "Model specs and constitutions: how labs write down how AI should behave.",
+      "format": "Breakdown",
+      "tags": [
+        "Inside the black box"
+      ]
     },
     "2027-08-29": {
-      "title": "Open vs closed image models",
-      "topic": "Why open image models changed the field.",
-      "format": "Breakdown"
+      "title": "The OWASP Top 10 for AI apps",
+      "topic": "The industry's list of the biggest AI app risks, in plain English.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-08-30": {
       "title": "What a video costs to generate",
       "topic": "The compute behind a few seconds of AI video.",
-      "format": "Breakdown"
+      "format": "Breakdown",
+      "tags": [
+        "Generative media"
+      ]
     },
     "2027-08-31": {
-      "title": "Where generative media goes next",
-      "topic": "Real-time, interactive and personalised media.",
-      "format": "Breakdown"
+      "title": "Agents that work for hours",
+      "topic": "What it takes to run an agent for a whole day.",
+      "format": "Breakdown",
+      "tags": [
+        "Agents"
+      ]
     }
   }
 }

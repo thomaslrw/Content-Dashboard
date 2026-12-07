@@ -3,144 +3,228 @@
   "status": "topics",
   "days": {
     "2027-02-01": {
-      "title": "Why AI security is different",
-      "topic": "Normal software follows rules. AI follows instructions, and anyone can write instructions.",
-      "format": "Breakdown"
+      "title": "The creator economy and AI",
+      "topic": "What changes for people who make content.",
+      "format": "Breakdown",
+      "tags": [
+        "Generative media"
+      ]
     },
     "2027-02-02": {
-      "title": "Prompt injection",
-      "topic": "The biggest unsolved problem in AI: when text in the input takes control of the model.",
-      "format": "Breakdown"
+      "title": "AI and entry-level jobs",
+      "topic": "Why graduates may feel AI first, and what that means.",
+      "format": "Breakdown",
+      "tags": [
+        "AI and society"
+      ]
     },
     "2027-02-03": {
-      "title": "Hidden instructions in websites and emails",
-      "topic": "Indirect prompt injection: attacks your AI reads without you seeing them.",
-      "format": "Breakdown"
+      "title": "How self-driving cars see",
+      "topic": "Cameras, lidar and the models behind them.",
+      "format": "Breakdown",
+      "tags": [
+        "AI in the real world"
+      ]
     },
     "2027-02-04": {
-      "title": "Jailbreaks",
-      "topic": "How people trick AI into ignoring its rules, from role-play to weird encodings.",
-      "format": "Breakdown"
+      "title": "How AI makes video",
+      "topic": "Video models: diffusion over time, and the hard problem of keeping things consistent.",
+      "format": "Breakdown",
+      "tags": [
+        "AI products"
+      ]
     },
     "2027-02-05": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-02-06": {
-      "title": "Why jailbreaks are so hard to stop",
-      "topic": "Why every patch gets bypassed, and what labs try instead.",
-      "format": "Breakdown"
+      "title": "Can AI be creative?",
+      "topic": "What creativity means for a model, and where it falls short.",
+      "format": "Breakdown",
+      "tags": [
+        "Inside the black box"
+      ]
     },
     "2027-02-07": {
-      "title": "The lethal trifecta",
-      "topic": "Private data, untrusted content and a way to send data out: the combination that makes agents dangerous.",
-      "format": "Breakdown"
+      "title": "Using AI tools safely",
+      "topic": "A practical checklist for using AI at work and at home.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-02-08": {
-      "title": "Data poisoning",
-      "topic": "Corrupting an AI by planting bad data in what it learns from.",
-      "format": "Breakdown"
+      "title": "Who owns AI-generated content?",
+      "topic": "Copyright rules for AI output in the UK, US and EU.",
+      "format": "Breakdown",
+      "tags": [
+        "AI and society"
+      ]
     },
     "2027-02-09": {
-      "title": "How little poison it takes",
-      "topic": "Research showing a small, fixed number of bad documents can backdoor a model.",
-      "format": "Breakdown"
+      "title": "Waymo vs Tesla",
+      "topic": "Two very different bets on self-driving.",
+      "format": "Breakdown",
+      "tags": [
+        "AI in the real world"
+      ]
     },
     "2027-02-10": {
-      "title": "Sleeper agents",
-      "topic": "Hidden backdoors in models, and whether safety training removes them.",
-      "format": "Breakdown"
+      "title": "How AI voices work",
+      "topic": "Text-to-speech and voice cloning: how a few seconds of audio becomes a voice.",
+      "format": "Breakdown",
+      "tags": [
+        "AI products"
+      ]
     },
     "2027-02-11": {
-      "title": "What happens to your chats",
-      "topic": "Where your conversations go, who can read them and what's used for training.",
-      "format": "Breakdown"
+      "title": "Does AI understand anything?",
+      "topic": "The big debate, with the best arguments from each side.",
+      "format": "Breakdown",
+      "tags": [
+        "Inside the black box"
+      ]
     },
     "2027-02-12": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-02-13": {
-      "title": "Can AI leak its training data?",
-      "topic": "Memorisation: when models repeat private text word for word.",
-      "format": "Breakdown"
+      "title": "The big AI copyright lawsuits",
+      "topic": "Authors, artists and newspapers vs AI companies: what's at stake.",
+      "format": "Breakdown",
+      "tags": [
+        "AI and society"
+      ]
     },
     "2027-02-14": {
-      "title": "System prompt leaks",
-      "topic": "How people extract the hidden instructions from AI apps, and why that matters.",
-      "format": "Breakdown"
+      "title": "Why robots are harder than chatbots",
+      "topic": "The data problem of the physical world.",
+      "format": "Breakdown",
+      "tags": [
+        "AI in the real world"
+      ]
     },
     "2027-02-15": {
-      "title": "Why AI-built apps ship with holes",
-      "topic": "What AI app builders get wrong about security by default.",
-      "format": "Breakdown"
+      "title": "What an AI agent actually is",
+      "topic": "A model in a loop with tools and a goal. What makes it different from a chatbot.",
+      "format": "Breakdown",
+      "tags": [
+        "AI products"
+      ]
     },
     "2027-02-16": {
-      "title": "The most common holes in vibe-coded apps",
-      "topic": "Exposed keys, missing logins and open databases, with real patterns.",
-      "format": "Breakdown"
+      "title": "Could AI be conscious?",
+      "topic": "What researchers think, and why some labs study model welfare.",
+      "format": "Breakdown",
+      "tags": [
+        "Inside the black box"
+      ]
     },
     "2027-02-17": {
-      "title": "Why your database might be public",
-      "topic": "Row level security explained, and why so many Supabase apps get it wrong.",
-      "format": "Breakdown"
+      "title": "The EU AI Act explained",
+      "topic": "The world's first big AI law: what it bans and who it affects.",
+      "format": "Breakdown",
+      "tags": [
+        "AI and society"
+      ]
     },
     "2027-02-18": {
-      "title": "Leaked API keys",
-      "topic": "How bots find keys on GitHub within minutes, and what they do with them.",
-      "format": "Breakdown"
+      "title": "Humanoid robots",
+      "topic": "Why so many companies are building human-shaped robots.",
+      "format": "Breakdown",
+      "tags": [
+        "AI in the real world"
+      ]
     },
     "2027-02-19": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-02-20": {
-      "title": "Slopsquatting",
-      "topic": "AI invents software packages that don't exist, and attackers register them.",
-      "format": "Breakdown"
+      "title": "What's really happening when you vibe code",
+      "topic": "What AI app builders generate, and what they don't tell you.",
+      "format": "Breakdown",
+      "tags": [
+        "AI products"
+      ]
     },
     "2027-02-21": {
-      "title": "AI-powered scams",
-      "topic": "Phishing and voice-clone fraud: how AI made scams cheaper and more convincing.",
-      "format": "Breakdown"
+      "title": "How AI models get their personality",
+      "topic": "Character training and why Claude, ChatGPT and Gemini feel different.",
+      "format": "Breakdown",
+      "tags": [
+        "Inside the black box"
+      ]
     },
     "2027-02-22": {
-      "title": "How deepfakes are made",
-      "topic": "The technology behind face swaps and fake video, explained.",
-      "format": "Breakdown"
+      "title": "Where AI bias comes from",
+      "topic": "How human data produces unfair outputs, and how labs try to fix it.",
+      "format": "Breakdown",
+      "tags": [
+        "AI and society"
+      ]
     },
     "2027-02-23": {
-      "title": "How AI labs red-team their models",
-      "topic": "Paid attackers trying to break models before release.",
-      "format": "Breakdown"
+      "title": "AI in the military",
+      "topic": "What's being used, and the ethical lines.",
+      "format": "Breakdown",
+      "tags": [
+        "AI in the real world"
+      ]
     },
     "2027-02-24": {
-      "title": "The OWASP Top 10 for AI apps",
-      "topic": "The industry's list of the biggest AI app risks, in plain English.",
-      "format": "Breakdown"
+      "title": "AI and your privacy",
+      "topic": "What AI companies collect, and the rights you have.",
+      "format": "Breakdown",
+      "tags": [
+        "AI and society"
+      ]
     },
     "2027-02-25": {
-      "title": "Guardrails",
-      "topic": "How AI apps filter what goes in and what comes out, and where that fails.",
-      "format": "Breakdown"
+      "title": "AI on your phone",
+      "topic": "On-device models: what runs locally and why.",
+      "format": "Breakdown",
+      "tags": [
+        "AI in the real world"
+      ]
     },
     "2027-02-26": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-02-27": {
-      "title": "AI agents with your passwords",
-      "topic": "The risks of AI browsers and agents that log in as you.",
-      "format": "Breakdown"
+      "title": "How facial recognition works",
+      "topic": "The tech, where it's used and why it's controversial.",
+      "format": "Breakdown",
+      "tags": [
+        "AI and society"
+      ]
     },
     "2027-02-28": {
-      "title": "Using AI tools safely",
-      "topic": "A practical checklist for using AI at work and at home.",
-      "format": "Breakdown"
+      "title": "AI glasses and wearables",
+      "topic": "Assistants that see what you see.",
+      "format": "Breakdown",
+      "tags": [
+        "AI in the real world"
+      ]
     }
   }
 }

@@ -3,154 +3,244 @@
   "status": "topics",
   "days": {
     "2027-09-01": {
-      "title": "AlphaFold",
-      "topic": "How AI cracked protein folding and won a Nobel Prize.",
-      "format": "Breakdown"
+      "title": "Testing AI for dangerous abilities",
+      "topic": "How labs check for cyber, bio and autonomy risks before launch.",
+      "format": "Breakdown",
+      "tags": [
+        "Inside the black box"
+      ]
     },
     "2027-09-02": {
-      "title": "AI drug discovery",
-      "topic": "Finding new medicines faster, and the reality check.",
-      "format": "Breakdown"
+      "title": "Guardrails",
+      "topic": "How AI apps filter what goes in and what comes out, and where that fails.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-09-03": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-09-04": {
-      "title": "AI in medical imaging",
-      "topic": "Reading scans: where it beats doctors and where it doesn't.",
-      "format": "Breakdown"
+      "title": "How agents are measured",
+      "topic": "SWE-bench and other agent tests explained.",
+      "format": "Breakdown",
+      "tags": [
+        "Agents"
+      ]
     },
     "2027-09-05": {
-      "title": "AI weather forecasting",
-      "topic": "Why AI forecasts now rival traditional supercomputers.",
-      "format": "Breakdown"
+      "title": "Responsible scaling policies",
+      "topic": "The safety rules labs set for themselves, and how they work.",
+      "format": "Breakdown",
+      "tags": [
+        "Inside the black box"
+      ]
     },
     "2027-09-06": {
-      "title": "AI and maths",
-      "topic": "Olympiad-level maths, and what it means for research.",
-      "format": "Breakdown"
+      "title": "AI finding vulnerabilities",
+      "topic": "Bug-hunting agents and what they've found.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-09-07": {
-      "title": "AI and new materials",
-      "topic": "Discovering materials that don't exist yet.",
-      "format": "Breakdown"
+      "title": "The doubling task length",
+      "topic": "Research tracking how long a task AI can complete, and how fast it's growing.",
+      "format": "Breakdown",
+      "tags": [
+        "Agents"
+      ]
     },
     "2027-09-08": {
-      "title": "AI and climate",
-      "topic": "Where AI helps the climate, and where it adds to the problem.",
-      "format": "Breakdown"
+      "title": "Emergent abilities",
+      "topic": "Skills that seem to appear suddenly at scale: real or an illusion?",
+      "format": "Breakdown",
+      "tags": [
+        "Inside the black box"
+      ]
     },
     "2027-09-09": {
-      "title": "How self-driving cars see",
-      "topic": "Cameras, lidar and the models behind them.",
-      "format": "Breakdown"
+      "title": "Auth and row level security, in depth",
+      "topic": "Locking down data in AI-built apps properly.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-09-10": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-09-11": {
-      "title": "Waymo vs Tesla",
-      "topic": "Two very different bets on self-driving.",
-      "format": "Breakdown"
+      "title": "AI scientists",
+      "topic": "Agents that design and run experiments.",
+      "format": "Breakdown",
+      "tags": [
+        "Agents"
+      ]
     },
     "2027-09-12": {
-      "title": "Why robots are harder than chatbots",
-      "topic": "The data problem of the physical world.",
-      "format": "Breakdown"
+      "title": "Why AI forgets nothing and remembers nothing",
+      "topic": "Memorisation vs generalisation.",
+      "format": "Breakdown",
+      "tags": [
+        "Inside the black box"
+      ]
     },
     "2027-09-13": {
-      "title": "Humanoid robots",
-      "topic": "Why so many companies are building human-shaped robots.",
-      "format": "Breakdown"
+      "title": "Denial of wallet",
+      "topic": "When attackers run up your AI bill.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-09-14": {
-      "title": "Robot brains",
-      "topic": "Vision-language-action models: LLMs for robots.",
-      "format": "Breakdown"
+      "title": "When agents talk to agents",
+      "topic": "Agent-to-agent protocols and why they're needed.",
+      "format": "Breakdown",
+      "tags": [
+        "Agents"
+      ]
     },
     "2027-09-15": {
-      "title": "Training robots in simulation",
-      "topic": "Practising millions of times in a virtual world.",
-      "format": "Breakdown"
+      "title": "Grokking",
+      "topic": "When a model suddenly \"gets it\" long after it seemed stuck.",
+      "format": "Breakdown",
+      "tags": [
+        "Inside the black box"
+      ]
     },
     "2027-09-16": {
-      "title": "AI in farming",
-      "topic": "From crop monitoring to robot harvesters.",
-      "format": "Breakdown"
+      "title": "GDPR and AI apps",
+      "topic": "What UK and EU data law means for AI builders.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-09-17": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-09-18": {
-      "title": "AI in manufacturing",
-      "topic": "Inspection, maintenance and smarter factories.",
-      "format": "Breakdown"
+      "title": "MCP deep dive",
+      "topic": "Servers, clients and tools: how MCP really works.",
+      "format": "Breakdown",
+      "tags": [
+        "Agents"
+      ]
     },
     "2027-09-19": {
-      "title": "AI in engineering design",
-      "topic": "Generating CAD models and designs from a description.",
-      "format": "Breakdown"
+      "title": "What a model knows about itself",
+      "topic": "Introspection research: can models report their own internal states?",
+      "format": "Breakdown",
+      "tags": [
+        "Inside the black box"
+      ]
     },
     "2027-09-20": {
-      "title": "AI in the military",
-      "topic": "What's being used, and the ethical lines.",
-      "format": "Breakdown"
+      "title": "Background agents",
+      "topic": "AI that works on a schedule while you sleep.",
+      "format": "Breakdown",
+      "tags": [
+        "Agents"
+      ]
     },
     "2027-09-21": {
-      "title": "Drones and autonomy",
-      "topic": "How drones navigate and decide on their own.",
-      "format": "Breakdown"
+      "title": "How labs decide a model is safe to release",
+      "topic": "System cards and launch decisions, explained.",
+      "format": "Breakdown",
+      "tags": [
+        "Inside the black box"
+      ]
     },
     "2027-09-22": {
-      "title": "AI in space",
-      "topic": "From satellite imaging to Mars rovers.",
-      "format": "Breakdown"
+      "title": "Agent permissions and sandboxes",
+      "topic": "How to let an agent act without letting it break things.",
+      "format": "Breakdown",
+      "tags": [
+        "Agents"
+      ]
     },
     "2027-09-23": {
-      "title": "AI and the energy grid",
-      "topic": "Balancing supply and demand with AI.",
-      "format": "Breakdown"
+      "title": "What we still don't know about AI",
+      "topic": "The biggest open questions, in plain English.",
+      "format": "Breakdown",
+      "tags": [
+        "Inside the black box"
+      ]
     },
     "2027-09-24": {
       "title": "This week in AI",
       "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
-      "format": "News"
+      "format": "News",
+      "tags": [
+        "AI news"
+      ]
     },
     "2027-09-25": {
-      "title": "Brain-computer interfaces",
-      "topic": "How AI helps decode brain signals.",
-      "format": "Breakdown"
+      "title": "Humans in the loop",
+      "topic": "When agents should stop and ask.",
+      "format": "Breakdown",
+      "tags": [
+        "Agents"
+      ]
     },
     "2027-09-26": {
-      "title": "AI on your phone",
-      "topic": "On-device models: what runs locally and why.",
-      "format": "Breakdown"
+      "title": "Building a simple agent",
+      "topic": "The parts every agent needs, explained without code.",
+      "format": "Breakdown",
+      "tags": [
+        "Agents"
+      ]
     },
     "2027-09-27": {
-      "title": "AI glasses and wearables",
-      "topic": "Assistants that see what you see.",
-      "format": "Breakdown"
+      "title": "What an agent task really costs",
+      "topic": "Tokens, tools and time: the economics of agents.",
+      "format": "Breakdown",
+      "tags": [
+        "Agents"
+      ]
     },
     "2027-09-28": {
-      "title": "AI in your car",
-      "topic": "In-car assistants and driver monitoring.",
-      "format": "Breakdown"
+      "title": "Threat modelling an AI app",
+      "topic": "Thinking like an attacker before you build.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
     },
     "2027-09-29": {
-      "title": "AI in sport",
-      "topic": "Tracking, tactics and training.",
-      "format": "Breakdown"
+      "title": "Training an image model on a style",
+      "topic": "Fine-tuning image models on your own look.",
+      "format": "Breakdown",
+      "tags": [
+        "Generative media"
+      ]
     },
     "2027-09-30": {
-      "title": "The next physical AI breakthroughs",
-      "topic": "What's close, and what's still years away.",
-      "format": "Breakdown"
+      "title": "Structured outputs",
+      "topic": "Getting AI to return clean data instead of chat.",
+      "format": "Breakdown",
+      "tags": [
+        "Building with AI"
+      ]
     }
   }
 }
