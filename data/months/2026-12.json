@@ -2,7 +2,7 @@
   "month": "2026-12",
   "status": "researched",
   "days": {
-    "2026-12-07": {
+    "2026-12-08": {
       "title": "What ChatGPT actually is",
       "topic": "What \"large language model\" really means, and why it's a file of numbers rather than a database of answers.",
       "format": "Breakdown",
@@ -36,7 +36,7 @@
         }
       ]
     },
-    "2026-12-08": {
+    "2026-12-09": {
       "title": "ChatGPT vs Claude vs Gemini",
       "topic": "What's actually different between the big AI assistants, and what each is best at.",
       "format": "Breakdown",
@@ -70,7 +70,7 @@
         }
       ]
     },
-    "2026-12-09": {
+    "2026-12-10": {
       "title": "The one trick behind every chatbot",
       "topic": "Everything ChatGPT does comes from predicting the next word, over and over. Why that's enough.",
       "format": "Breakdown",
@@ -101,40 +101,6 @@
           "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
           "minutes": 30,
           "note": "The early section on how the model predicts tokens and generates text."
-        }
-      ]
-    },
-    "2026-12-10": {
-      "title": "Will AI take your job?",
-      "topic": "What the data actually says so far, not the headlines.",
-      "format": "Breakdown",
-      "tags": [
-        "AI and society"
-      ],
-      "learn": [
-        {
-          "type": "article",
-          "title": "New data show no AI jobs apocalypse, for now",
-          "source": "Brookings and Yale Budget Lab",
-          "url": "https://www.brookings.edu/articles/new-data-show-no-ai-jobs-apocalypse-for-now/",
-          "minutes": 15,
-          "note": "The case that the overall job market hasn't shifted much since ChatGPT."
-        },
-        {
-          "type": "article",
-          "title": "Canaries in the Coal Mine? Six facts about AI and jobs",
-          "source": "Stanford Digital Economy Lab",
-          "url": "https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/",
-          "minutes": 20,
-          "note": "The counterpoint: young workers in AI-exposed jobs are falling behind. Use both sides."
-        },
-        {
-          "type": "article",
-          "title": "Anthropic Economic Index report",
-          "source": "Anthropic",
-          "url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
-          "minutes": 15,
-          "note": "What people actually use AI for at work, from real usage data."
         }
       ]
     },
@@ -189,6 +155,40 @@
       ]
     },
     "2026-12-12": {
+      "title": "Will AI take your job?",
+      "topic": "What the data actually says so far, not the headlines.",
+      "format": "Breakdown",
+      "tags": [
+        "AI and society"
+      ],
+      "learn": [
+        {
+          "type": "article",
+          "title": "New data show no AI jobs apocalypse, for now",
+          "source": "Brookings and Yale Budget Lab",
+          "url": "https://www.brookings.edu/articles/new-data-show-no-ai-jobs-apocalypse-for-now/",
+          "minutes": 15,
+          "note": "The case that the overall job market hasn't shifted much since ChatGPT."
+        },
+        {
+          "type": "article",
+          "title": "Canaries in the Coal Mine? Six facts about AI and jobs",
+          "source": "Stanford Digital Economy Lab",
+          "url": "https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/",
+          "minutes": 20,
+          "note": "The counterpoint: young workers in AI-exposed jobs are falling behind. Use both sides."
+        },
+        {
+          "type": "article",
+          "title": "Anthropic Economic Index report",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
+          "minutes": 15,
+          "note": "What people actually use AI for at work, from real usage data."
+        }
+      ]
+    },
+    "2026-12-13": {
       "title": "AI vs machine learning vs deep learning",
       "topic": "The family tree: how these terms nest inside each other, and where LLMs sit.",
       "format": "Breakdown",
@@ -222,7 +222,7 @@
         }
       ]
     },
-    "2026-12-13": {
+    "2026-12-14": {
       "title": "AlphaFold",
       "topic": "How AI cracked protein folding and won a Nobel Prize.",
       "format": "Breakdown",
@@ -256,7 +256,7 @@
         }
       ]
     },
-    "2026-12-14": {
+    "2026-12-15": {
       "title": "What a neural network actually is",
       "topic": "Neurons, layers and weights, explained with a picture instead of maths.",
       "format": "Breakdown",
@@ -290,7 +290,7 @@
         }
       ]
     },
-    "2026-12-15": {
+    "2026-12-16": {
       "title": "How AI remembers you",
       "topic": "Memory features explained: what's saved, where it lives and how it gets back into the chat.",
       "format": "Breakdown",
@@ -324,7 +324,7 @@
         }
       ]
     },
-    "2026-12-16": {
+    "2026-12-17": {
       "title": "How a neural network learns",
       "topic": "Gradient descent: how millions of tiny nudges turn random numbers into something useful.",
       "format": "Breakdown",
@@ -355,40 +355,6 @@
           "url": "https://playground.tensorflow.org/",
           "minutes": 10,
           "note": "Press play and watch the loss go down. That's learning."
-        }
-      ]
-    },
-    "2026-12-17": {
-      "title": "Why AI models have such confusing names",
-      "topic": "What Opus, Sonnet, Haiku, mini, nano, pro and turbo actually mean: size, speed and price.",
-      "format": "Breakdown",
-      "tags": [
-        "AI explained"
-      ],
-      "learn": [
-        {
-          "type": "article",
-          "title": "Claude models explained",
-          "source": "Anthropic",
-          "url": "https://claude.com/blog/claude-models-explained-choosing-the-best-model-for-your-use-case",
-          "minutes": 10,
-          "note": "Fable, Opus, Sonnet and Haiku: each trades intelligence, speed and cost differently."
-        },
-        {
-          "type": "article",
-          "title": "Choosing the right Claude model",
-          "source": "Anthropic",
-          "url": "https://claude.com/resources/tutorials/choosing-the-right-claude-model",
-          "minutes": 5,
-          "note": "The plain-English version, including what each plan gets."
-        },
-        {
-          "type": "tool",
-          "title": "LLM leaderboard",
-          "source": "Artificial Analysis",
-          "url": "https://artificialanalysis.ai/leaderboards/models",
-          "minutes": 10,
-          "note": "Compare big, mini and nano versions side by side on price and speed. Shows the pattern across every lab."
         }
       ]
     },
@@ -443,6 +409,40 @@
       ]
     },
     "2026-12-19": {
+      "title": "Why AI models have such confusing names",
+      "topic": "What Opus, Sonnet, Haiku, mini, nano, pro and turbo actually mean: size, speed and price.",
+      "format": "Breakdown",
+      "tags": [
+        "AI explained"
+      ],
+      "learn": [
+        {
+          "type": "article",
+          "title": "Claude models explained",
+          "source": "Anthropic",
+          "url": "https://claude.com/blog/claude-models-explained-choosing-the-best-model-for-your-use-case",
+          "minutes": 10,
+          "note": "Fable, Opus, Sonnet and Haiku: each trades intelligence, speed and cost differently."
+        },
+        {
+          "type": "article",
+          "title": "Choosing the right Claude model",
+          "source": "Anthropic",
+          "url": "https://claude.com/resources/tutorials/choosing-the-right-claude-model",
+          "minutes": 5,
+          "note": "The plain-English version, including what each plan gets."
+        },
+        {
+          "type": "tool",
+          "title": "LLM leaderboard",
+          "source": "Artificial Analysis",
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "minutes": 10,
+          "note": "Compare big, mini and nano versions side by side on price and speed. Shows the pattern across every lab."
+        }
+      ]
+    },
+    "2026-12-20": {
       "title": "What \"a trillion parameters\" actually means",
       "topic": "Parameters are the dials a model learns. What they are, and why more of them matters.",
       "format": "Breakdown",
@@ -476,7 +476,7 @@
         }
       ]
     },
-    "2026-12-20": {
+    "2026-12-21": {
       "title": "Why nobody fully understands AI",
       "topic": "We built it, but we can't fully read it. Why that's true.",
       "format": "Breakdown",
@@ -510,7 +510,7 @@
         }
       ]
     },
-    "2026-12-21": {
+    "2026-12-22": {
       "title": "Where AI gets its knowledge",
       "topic": "Pretraining: how labs scrape, filter and clean a huge chunk of the internet.",
       "format": "Breakdown",
@@ -544,7 +544,7 @@
         }
       ]
     },
-    "2026-12-22": {
+    "2026-12-23": {
       "title": "What happens to your chats",
       "topic": "Where your conversations go, who can read them and what's used for training.",
       "format": "Breakdown",
@@ -578,7 +578,7 @@
         }
       ]
     },
-    "2026-12-23": {
+    "2026-12-24": {
       "title": "Tokens: how AI really reads text",
       "topic": "AI doesn't see words or letters. It sees chunks called tokens, and that explains a lot.",
       "format": "Breakdown",
@@ -609,40 +609,6 @@
           "url": "https://www.youtube.com/watch?v=zduSFxRajkE",
           "minutes": 15,
           "note": "Only the first 15 minutes. The rest is code."
-        }
-      ]
-    },
-    "2026-12-24": {
-      "title": "How AI music generators work",
-      "topic": "From text prompt to full song.",
-      "format": "Breakdown",
-      "tags": [
-        "Generative media"
-      ],
-      "learn": [
-        {
-          "type": "article",
-          "title": "How AI music works",
-          "source": "Sound On Sound",
-          "url": "https://www.soundonsound.com/techniques/how-ai-music-works",
-          "minutes": 20,
-          "note": "Clear explanation of audio tokens and the two main approaches."
-        },
-        {
-          "type": "article",
-          "title": "Making Transformers Sing: Suno's bet on audio tokens",
-          "source": "Latent Space",
-          "url": "https://latent.space/reading/suno-transformers-sing/",
-          "minutes": 15,
-          "note": "How Suno treats music like language: predicting the next sound token."
-        },
-        {
-          "type": "article",
-          "title": "What AI music generators can do and how they do it",
-          "source": "AssemblyAI",
-          "url": "https://www.assemblyai.com/blog/what-ai-music-generators-can-do-and-how-they-do-it",
-          "minutes": 15,
-          "note": "MusicLM, MusicGen and Stable Audio compared."
         }
       ]
     },
@@ -697,6 +663,40 @@
       ]
     },
     "2026-12-26": {
+      "title": "How AI music generators work",
+      "topic": "From text prompt to full song.",
+      "format": "Breakdown",
+      "tags": [
+        "Generative media"
+      ],
+      "learn": [
+        {
+          "type": "article",
+          "title": "How AI music works",
+          "source": "Sound On Sound",
+          "url": "https://www.soundonsound.com/techniques/how-ai-music-works",
+          "minutes": 20,
+          "note": "Clear explanation of audio tokens and the two main approaches."
+        },
+        {
+          "type": "article",
+          "title": "Making Transformers Sing: Suno's bet on audio tokens",
+          "source": "Latent Space",
+          "url": "https://latent.space/reading/suno-transformers-sing/",
+          "minutes": 15,
+          "note": "How Suno treats music like language: predicting the next sound token."
+        },
+        {
+          "type": "article",
+          "title": "What AI music generators can do and how they do it",
+          "source": "AssemblyAI",
+          "url": "https://www.assemblyai.com/blog/what-ai-music-generators-can-do-and-how-they-do-it",
+          "minutes": 15,
+          "note": "MusicLM, MusicGen and Stable Audio compared."
+        }
+      ]
+    },
+    "2026-12-27": {
       "title": "Why AI can't count the r's in strawberry",
       "topic": "The tokenizer strikes again: spelling, maths and other weird failures explained.",
       "format": "Breakdown",
@@ -730,7 +730,7 @@
         }
       ]
     },
-    "2026-12-27": {
+    "2026-12-28": {
       "title": "Why Nvidia became so valuable",
       "topic": "How a graphics card company ended up powering AI.",
       "format": "Breakdown",
@@ -764,7 +764,7 @@
         }
       ]
     },
-    "2026-12-28": {
+    "2026-12-29": {
       "title": "Embeddings: turning words into meaning",
       "topic": "How a word becomes a list of numbers, and why king minus man plus woman lands near queen.",
       "format": "Breakdown",
@@ -798,7 +798,7 @@
         }
       ]
     },
-    "2026-12-29": {
+    "2026-12-30": {
       "title": "Prompting principles that actually work",
       "topic": "Clear context beats magic words. What the labs recommend.",
       "format": "Breakdown",
@@ -832,7 +832,7 @@
         }
       ]
     },
-    "2026-12-30": {
+    "2026-12-31": {
       "title": "The 2017 paper that started it all",
       "topic": "\"Attention Is All You Need\": the Google paper behind ChatGPT, Claude and Gemini.",
       "format": "Breakdown",
@@ -863,40 +863,6 @@
           "url": "https://jalammar.github.io/illustrated-transformer/",
           "minutes": 30,
           "note": "The classic visual walkthrough of the paper."
-        }
-      ]
-    },
-    "2026-12-31": {
-      "title": "The model vs the app",
-      "topic": "The difference between a model and the app you use it in, and why it matters.",
-      "format": "Breakdown",
-      "tags": [
-        "AI explained"
-      ],
-      "learn": [
-        {
-          "type": "video",
-          "title": "How I use LLMs",
-          "source": "Andrej Karpathy",
-          "url": "https://www.youtube.com/watch?v=EWvNQjAaOHw",
-          "minutes": 15,
-          "note": "The 'I'm a 1TB zip file' framing, then how the app adds tools like search and code on top."
-        },
-        {
-          "type": "article",
-          "title": "Models overview",
-          "source": "Claude docs",
-          "url": "https://platform.claude.com/docs/en/models/overview",
-          "minutes": 5,
-          "note": "The raw model names developers use, versus what you see in the app."
-        },
-        {
-          "type": "video",
-          "title": "Intro to Large Language Models",
-          "source": "Andrej Karpathy",
-          "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
-          "minutes": 5,
-          "note": "The opening: a model is just two files."
         }
       ]
     }

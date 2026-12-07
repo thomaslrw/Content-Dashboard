@@ -25,8 +25,7 @@
             "The plan: one breakdown video every day until the end of 2027",
             "Why in public: explaining something is the fastest way to actually learn it",
             "Invite people to follow along and say what they want explained"
-          ],
-          "videos": ["2026-12-07", "2026-12-08"]
+          ]
         },
         {
           "type": "Insight",
@@ -37,8 +36,7 @@
             "What it actually is: a huge file of learned numbers plus a small program",
             "The one trick: predicting the next word, again and again",
             "Why that explains both how good it is and why it sometimes makes things up"
-          ],
-          "videos": ["2026-12-07", "2026-12-09"]
+          ]
         },
         {
           "type": "Weekly recap",
@@ -48,8 +46,7 @@
             "One line per video: the takeaway, not the topic",
             "The one that surprised you most, with a sentence on why",
             "A note on what's coming next week"
-          ],
-          "videos": ["2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13"]
+          ]
         }
       ]
     },
@@ -58,15 +55,14 @@
       "posts": [
         {
           "type": "Insight",
-          "hook": "The people building AI don't fully understand how it works.",
-          "angle": "Unpack why AI is 'grown, not built': nobody writes the rules, they emerge from training, which is why it's so hard to explain its decisions.",
+          "hook": "Your AI chatbot probably remembers more about you than you think.",
+          "angle": "From the memory video: how chatbots remember you between chats, and the simple trick behind it (saved notes added back into the conversation).",
           "outline": [
-            "Normal software: a person writes every rule",
-            "AI: training sets billions of numbers nobody chose by hand",
-            "What researchers are doing to look inside (interpretability)",
-            "Why this matters for trusting AI at work"
-          ],
-          "videos": ["2026-12-14", "2026-12-16", "2026-12-20"]
+            "The moment you notice it knows something you told it weeks ago",
+            "How memory actually works: saved notes and past chats get pulled back into the context",
+            "Where to see, edit and delete what it remembers",
+            "When it's useful at work, and when to use a temporary chat instead"
+          ]
         },
         {
           "type": "Journey",
@@ -77,8 +73,7 @@
             "The engineering parallel you know from real work",
             "Why coming at AI from outside software can be an advantage",
             "Ask: what other jobs have a parallel like this?"
-          ],
-          "videos": ["2026-12-14", "2026-12-16"]
+          ]
         },
         {
           "type": "Weekly recap",
@@ -88,8 +83,7 @@
             "The naming pattern: bigger and slower vs smaller, faster and cheaper",
             "One takeaway from each of the week's other videos",
             "A practical tip: which size to use for what"
-          ],
-          "videos": ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20"]
+          ]
         }
       ]
     },
@@ -105,8 +99,7 @@
             "The settings that control whether chats are used for training",
             "Temporary chats and deleting conversations",
             "A simple rule for what not to paste in"
-          ],
-          "videos": ["2026-12-22", "2026-12-21"]
+          ]
         },
         {
           "type": "Insight",
@@ -117,8 +110,7 @@
             "AI doesn't see letters, it sees tokens",
             "Show how 'strawberry' gets split",
             "What this means for spelling, maths and word counts at work"
-          ],
-          "videos": ["2026-12-23", "2026-12-26"]
+          ]
         },
         {
           "type": "Journey",
@@ -129,8 +121,7 @@
             "What's clicked so far, and what still hasn't",
             "One way you use AI differently now you know how it works",
             "Thank people following along"
-          ],
-          "videos": ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-26", "2026-12-27"]
+          ]
         }
       ]
     },
@@ -146,8 +137,7 @@
             "The idea in one line: let every word look at every other word",
             "Why it beat everything before it",
             "Where it shows up today"
-          ],
-          "videos": ["2026-12-30", "2027-01-02"]
+          ]
         },
         {
           "type": "Insight",
@@ -158,8 +148,7 @@
             "A before and after example",
             "Why it works, based on how models read context",
             "Ask: what's your best prompting tip?"
-          ],
-          "videos": ["2026-12-29", "2026-12-31"]
+          ]
         },
         {
           "type": "Weekly recap",
@@ -169,8 +158,7 @@
             "The 3 to 5 biggest ideas from the month",
             "The video people engaged with most, and your guess why",
             "What's coming next month"
-          ],
-          "videos": ["2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31"]
+          ]
         }
       ]
     }

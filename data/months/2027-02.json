@@ -3,6 +3,14 @@
   "status": "topics",
   "days": {
     "2027-02-01": {
+      "title": "How deepfakes are made",
+      "topic": "The technology behind face swaps and fake video, explained.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
+    },
+    "2027-02-02": {
       "title": "The creator economy and AI",
       "topic": "What changes for people who make content.",
       "format": "Breakdown",
@@ -10,7 +18,7 @@
         "Generative media"
       ]
     },
-    "2027-02-02": {
+    "2027-02-03": {
       "title": "AI and entry-level jobs",
       "topic": "Why graduates may feel AI first, and what that means.",
       "format": "Breakdown",
@@ -18,20 +26,12 @@
         "AI and society"
       ]
     },
-    "2027-02-03": {
+    "2027-02-04": {
       "title": "How self-driving cars see",
       "topic": "Cameras, lidar and the models behind them.",
       "format": "Breakdown",
       "tags": [
         "AI in the real world"
-      ]
-    },
-    "2027-02-04": {
-      "title": "How AI makes video",
-      "topic": "Video models: diffusion over time, and the hard problem of keeping things consistent.",
-      "format": "Breakdown",
-      "tags": [
-        "AI products"
       ]
     },
     "2027-02-05": {
@@ -43,6 +43,14 @@
       ]
     },
     "2027-02-06": {
+      "title": "How AI makes video",
+      "topic": "Video models: diffusion over time, and the hard problem of keeping things consistent.",
+      "format": "Breakdown",
+      "tags": [
+        "AI products"
+      ]
+    },
+    "2027-02-07": {
       "title": "Can AI be creative?",
       "topic": "What creativity means for a model, and where it falls short.",
       "format": "Breakdown",
@@ -50,7 +58,7 @@
         "Inside the black box"
       ]
     },
-    "2027-02-07": {
+    "2027-02-08": {
       "title": "Using AI tools safely",
       "topic": "A practical checklist for using AI at work and at home.",
       "format": "Breakdown",
@@ -58,7 +66,7 @@
         "AI security"
       ]
     },
-    "2027-02-08": {
+    "2027-02-09": {
       "title": "Who owns AI-generated content?",
       "topic": "Copyright rules for AI output in the UK, US and EU.",
       "format": "Breakdown",
@@ -66,7 +74,7 @@
         "AI and society"
       ]
     },
-    "2027-02-09": {
+    "2027-02-10": {
       "title": "Waymo vs Tesla",
       "topic": "Two very different bets on self-driving.",
       "format": "Breakdown",
@@ -74,20 +82,12 @@
         "AI in the real world"
       ]
     },
-    "2027-02-10": {
+    "2027-02-11": {
       "title": "How AI voices work",
       "topic": "Text-to-speech and voice cloning: how a few seconds of audio becomes a voice.",
       "format": "Breakdown",
       "tags": [
         "AI products"
-      ]
-    },
-    "2027-02-11": {
-      "title": "Does AI understand anything?",
-      "topic": "The big debate, with the best arguments from each side.",
-      "format": "Breakdown",
-      "tags": [
-        "Inside the black box"
       ]
     },
     "2027-02-12": {
@@ -99,6 +99,14 @@
       ]
     },
     "2027-02-13": {
+      "title": "Does AI understand anything?",
+      "topic": "The big debate, with the best arguments from each side.",
+      "format": "Breakdown",
+      "tags": [
+        "Inside the black box"
+      ]
+    },
+    "2027-02-14": {
       "title": "The big AI copyright lawsuits",
       "topic": "Authors, artists and newspapers vs AI companies: what's at stake.",
       "format": "Breakdown",
@@ -106,7 +114,7 @@
         "AI and society"
       ]
     },
-    "2027-02-14": {
+    "2027-02-15": {
       "title": "Why robots are harder than chatbots",
       "topic": "The data problem of the physical world.",
       "format": "Breakdown",
@@ -114,7 +122,7 @@
         "AI in the real world"
       ]
     },
-    "2027-02-15": {
+    "2027-02-16": {
       "title": "What an AI agent actually is",
       "topic": "A model in a loop with tools and a goal. What makes it different from a chatbot.",
       "format": "Breakdown",
@@ -122,7 +130,7 @@
         "AI products"
       ]
     },
-    "2027-02-16": {
+    "2027-02-17": {
       "title": "Could AI be conscious?",
       "topic": "What researchers think, and why some labs study model welfare.",
       "format": "Breakdown",
@@ -130,20 +138,12 @@
         "Inside the black box"
       ]
     },
-    "2027-02-17": {
+    "2027-02-18": {
       "title": "The EU AI Act explained",
       "topic": "The world's first big AI law: what it bans and who it affects.",
       "format": "Breakdown",
       "tags": [
         "AI and society"
-      ]
-    },
-    "2027-02-18": {
-      "title": "Humanoid robots",
-      "topic": "Why so many companies are building human-shaped robots.",
-      "format": "Breakdown",
-      "tags": [
-        "AI in the real world"
       ]
     },
     "2027-02-19": {
@@ -155,6 +155,14 @@
       ]
     },
     "2027-02-20": {
+      "title": "Humanoid robots",
+      "topic": "Why so many companies are building human-shaped robots.",
+      "format": "Breakdown",
+      "tags": [
+        "AI in the real world"
+      ]
+    },
+    "2027-02-21": {
       "title": "What's really happening when you vibe code",
       "topic": "What AI app builders generate, and what they don't tell you.",
       "format": "Breakdown",
@@ -162,7 +170,7 @@
         "AI products"
       ]
     },
-    "2027-02-21": {
+    "2027-02-22": {
       "title": "How AI models get their personality",
       "topic": "Character training and why Claude, ChatGPT and Gemini feel different.",
       "format": "Breakdown",
@@ -170,7 +178,7 @@
         "Inside the black box"
       ]
     },
-    "2027-02-22": {
+    "2027-02-23": {
       "title": "Where AI bias comes from",
       "topic": "How human data produces unfair outputs, and how labs try to fix it.",
       "format": "Breakdown",
@@ -178,7 +186,7 @@
         "AI and society"
       ]
     },
-    "2027-02-23": {
+    "2027-02-24": {
       "title": "AI in the military",
       "topic": "What's being used, and the ethical lines.",
       "format": "Breakdown",
@@ -186,20 +194,12 @@
         "AI in the real world"
       ]
     },
-    "2027-02-24": {
+    "2027-02-25": {
       "title": "AI and your privacy",
       "topic": "What AI companies collect, and the rights you have.",
       "format": "Breakdown",
       "tags": [
         "AI and society"
-      ]
-    },
-    "2027-02-25": {
-      "title": "AI on your phone",
-      "topic": "On-device models: what runs locally and why.",
-      "format": "Breakdown",
-      "tags": [
-        "AI in the real world"
       ]
     },
     "2027-02-26": {
@@ -211,19 +211,19 @@
       ]
     },
     "2027-02-27": {
+      "title": "AI on your phone",
+      "topic": "On-device models: what runs locally and why.",
+      "format": "Breakdown",
+      "tags": [
+        "AI in the real world"
+      ]
+    },
+    "2027-02-28": {
       "title": "How facial recognition works",
       "topic": "The tech, where it's used and why it's controversial.",
       "format": "Breakdown",
       "tags": [
         "AI and society"
-      ]
-    },
-    "2027-02-28": {
-      "title": "AI glasses and wearables",
-      "topic": "Assistants that see what you see.",
-      "format": "Breakdown",
-      "tags": [
-        "AI in the real world"
       ]
     }
   }

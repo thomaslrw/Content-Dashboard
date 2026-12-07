@@ -1,33 +1,33 @@
 {
   "title": "Content Dashboard",
-  "start": "2026-12-07",
+  "start": "2026-12-08",
   "end": "2027-12-31",
   "phases": [
     {
       "id": "s1",
       "name": "The big picture",
-      "from": "2026-12-07",
-      "to": "2027-03-11",
+      "from": "2026-12-08",
+      "to": "2027-03-13",
       "desc": "How AI works from the ground up, alongside the questions everyone is asking about AI right now."
     },
     {
       "id": "s2",
       "name": "How AI is built and used",
-      "from": "2027-03-12",
-      "to": "2027-06-29",
+      "from": "2027-03-14",
+      "to": "2027-06-30",
       "desc": "The tech behind the products people use, the companies making it, and the risks that affect everyone."
     },
     {
       "id": "s3",
       "name": "Going deeper",
-      "from": "2027-06-30",
-      "to": "2027-09-27",
+      "from": "2027-07-01",
+      "to": "2027-09-28",
       "desc": "Security, agents, the inside of the black box and the business details, for people hooked on the topic."
     },
     {
       "id": "s4",
       "name": "Specialist",
-      "from": "2027-09-28",
+      "from": "2027-09-29",
       "to": "2027-11-30",
       "desc": "Builder skills, advanced security and the research frontier, for the most engaged part of the audience."
     },
