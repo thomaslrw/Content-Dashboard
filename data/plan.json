@@ -1,0 +1,36 @@
+{
+  "title": "Content Dashboard",
+  "start": "2026-12-07",
+  "end": "2027-12-31",
+  "phases": [
+    {
+      "id": "p1",
+      "name": "How AI actually works",
+      "from": "2026-12-07",
+      "to": "2027-01-05",
+      "desc": "The foundations, broken down simply: what LLMs are, how they're trained, tokens, next-word prediction, neural networks, transformers, fine-tuning, hallucinations, context windows and reasoning models."
+    },
+    {
+      "id": "p2",
+      "name": "How AI systems are built",
+      "from": "2027-01-06",
+      "to": "2027-02-04",
+      "desc": "From the model to the product: diffusion, RAG, tool use, agents, APIs and MCP, open vs closed models, running AI locally and multimodal AI."
+    },
+    {
+      "id": "p3",
+      "name": "AI security",
+      "from": "2027-02-05",
+      "to": "2027-03-06",
+      "desc": "Prompt injection, jailbreaks, data poisoning, why AI-built apps ship with holes, and what happens to your data."
+    },
+    {
+      "id": "p4",
+      "name": "Rest of 2027",
+      "from": "2027-03-07",
+      "to": "2027-12-31",
+      "desc": "To be planned after the first 90 days, shaped by what the audience responds to most."
+    }
+  ],
+  "months": []
+}
