@@ -1,0 +1,146 @@
+{
+  "month": "2027-02",
+  "status": "topics",
+  "days": {
+    "2027-02-01": {
+      "title": "Why AI security is different",
+      "topic": "Normal software follows rules. AI follows instructions, and anyone can write instructions.",
+      "format": "Breakdown"
+    },
+    "2027-02-02": {
+      "title": "Prompt injection",
+      "topic": "The biggest unsolved problem in AI: when text in the input takes control of the model.",
+      "format": "Breakdown"
+    },
+    "2027-02-03": {
+      "title": "Hidden instructions in websites and emails",
+      "topic": "Indirect prompt injection: attacks your AI reads without you seeing them.",
+      "format": "Breakdown"
+    },
+    "2027-02-04": {
+      "title": "Jailbreaks",
+      "topic": "How people trick AI into ignoring its rules, from role-play to weird encodings.",
+      "format": "Breakdown"
+    },
+    "2027-02-05": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News"
+    },
+    "2027-02-06": {
+      "title": "Why jailbreaks are so hard to stop",
+      "topic": "Why every patch gets bypassed, and what labs try instead.",
+      "format": "Breakdown"
+    },
+    "2027-02-07": {
+      "title": "The lethal trifecta",
+      "topic": "Private data, untrusted content and a way to send data out: the combination that makes agents dangerous.",
+      "format": "Breakdown"
+    },
+    "2027-02-08": {
+      "title": "Data poisoning",
+      "topic": "Corrupting an AI by planting bad data in what it learns from.",
+      "format": "Breakdown"
+    },
+    "2027-02-09": {
+      "title": "How little poison it takes",
+      "topic": "Research showing a small, fixed number of bad documents can backdoor a model.",
+      "format": "Breakdown"
+    },
+    "2027-02-10": {
+      "title": "Sleeper agents",
+      "topic": "Hidden backdoors in models, and whether safety training removes them.",
+      "format": "Breakdown"
+    },
+    "2027-02-11": {
+      "title": "What happens to your chats",
+      "topic": "Where your conversations go, who can read them and what's used for training.",
+      "format": "Breakdown"
+    },
+    "2027-02-12": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News"
+    },
+    "2027-02-13": {
+      "title": "Can AI leak its training data?",
+      "topic": "Memorisation: when models repeat private text word for word.",
+      "format": "Breakdown"
+    },
+    "2027-02-14": {
+      "title": "System prompt leaks",
+      "topic": "How people extract the hidden instructions from AI apps, and why that matters.",
+      "format": "Breakdown"
+    },
+    "2027-02-15": {
+      "title": "Why AI-built apps ship with holes",
+      "topic": "What AI app builders get wrong about security by default.",
+      "format": "Breakdown"
+    },
+    "2027-02-16": {
+      "title": "The most common holes in vibe-coded apps",
+      "topic": "Exposed keys, missing logins and open databases, with real patterns.",
+      "format": "Breakdown"
+    },
+    "2027-02-17": {
+      "title": "Why your database might be public",
+      "topic": "Row level security explained, and why so many Supabase apps get it wrong.",
+      "format": "Breakdown"
+    },
+    "2027-02-18": {
+      "title": "Leaked API keys",
+      "topic": "How bots find keys on GitHub within minutes, and what they do with them.",
+      "format": "Breakdown"
+    },
+    "2027-02-19": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News"
+    },
+    "2027-02-20": {
+      "title": "Slopsquatting",
+      "topic": "AI invents software packages that don't exist, and attackers register them.",
+      "format": "Breakdown"
+    },
+    "2027-02-21": {
+      "title": "AI-powered scams",
+      "topic": "Phishing and voice-clone fraud: how AI made scams cheaper and more convincing.",
+      "format": "Breakdown"
+    },
+    "2027-02-22": {
+      "title": "How deepfakes are made",
+      "topic": "The technology behind face swaps and fake video, explained.",
+      "format": "Breakdown"
+    },
+    "2027-02-23": {
+      "title": "How AI labs red-team their models",
+      "topic": "Paid attackers trying to break models before release.",
+      "format": "Breakdown"
+    },
+    "2027-02-24": {
+      "title": "The OWASP Top 10 for AI apps",
+      "topic": "The industry's list of the biggest AI app risks, in plain English.",
+      "format": "Breakdown"
+    },
+    "2027-02-25": {
+      "title": "Guardrails",
+      "topic": "How AI apps filter what goes in and what comes out, and where that fails.",
+      "format": "Breakdown"
+    },
+    "2027-02-26": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News"
+    },
+    "2027-02-27": {
+      "title": "AI agents with your passwords",
+      "topic": "The risks of AI browsers and agents that log in as you.",
+      "format": "Breakdown"
+    },
+    "2027-02-28": {
+      "title": "Using AI tools safely",
+      "topic": "A practical checklist for using AI at work and at home.",
+      "format": "Breakdown"
+    }
+  }
+}

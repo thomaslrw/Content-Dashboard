@@ -1,0 +1,829 @@
+{
+  "month": "2026-12",
+  "status": "researched",
+  "days": {
+    "2026-12-07": {
+      "title": "What ChatGPT actually is",
+      "topic": "What \"large language model\" really means, and why it's a file of numbers rather than a database of answers.",
+      "format": "Breakdown",
+      "learn": [
+        {
+          "type": "video",
+          "title": "Large Language Models explained briefly",
+          "source": "3Blue1Brown",
+          "url": "https://www.youtube.com/watch?v=LPZh9BOjkQs",
+          "minutes": 8,
+          "note": "Start here. The best short overview there is."
+        },
+        {
+          "type": "video",
+          "title": "Intro to Large Language Models",
+          "source": "Andrej Karpathy",
+          "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+          "minutes": 60,
+          "note": "The first 20 minutes cover what an LLM is: two files, parameters and code."
+        },
+        {
+          "type": "article",
+          "title": "Large language models, explained with a minimum of math and jargon",
+          "source": "Tim Lee and Sean Trott",
+          "url": "https://seantrott.substack.com/p/large-language-models-explained",
+          "minutes": 30,
+          "note": "Read the intro and first section for the big picture."
+        }
+      ]
+    },
+    "2026-12-08": {
+      "title": "The one trick behind every chatbot",
+      "topic": "Everything ChatGPT does comes from predicting the next word, over and over. Why that's enough.",
+      "format": "Breakdown",
+      "learn": [
+        {
+          "type": "article",
+          "title": "What Is ChatGPT Doing... and Why Does It Work?",
+          "source": "Stephen Wolfram",
+          "url": "https://writings.stephenwolfram.com/2023/02/what-is-chatgpt-doing-and-why-does-it-work/",
+          "minutes": 30,
+          "note": "Read the first few sections on adding one word at a time."
+        },
+        {
+          "type": "tool",
+          "title": "Transformer Explainer",
+          "source": "Georgia Tech",
+          "url": "https://poloclub.github.io/transformer-explainer/",
+          "minutes": 15,
+          "note": "Type a sentence and watch the probabilities for the next word. Great screen recording for the video."
+        },
+        {
+          "type": "video",
+          "title": "Deep Dive into LLMs like ChatGPT",
+          "source": "Andrej Karpathy",
+          "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+          "minutes": 30,
+          "note": "The early section on how the model predicts tokens and generates text."
+        }
+      ]
+    },
+    "2026-12-09": {
+      "title": "AI vs machine learning vs deep learning",
+      "topic": "The family tree: how these terms nest inside each other, and where LLMs sit.",
+      "format": "Breakdown",
+      "learn": [
+        {
+          "type": "article",
+          "title": "Elements of AI (free course)",
+          "source": "University of Helsinki",
+          "url": "https://www.elementsofai.com/",
+          "minutes": 30,
+          "note": "Chapter 1 defines AI and how machine learning fits inside it."
+        },
+        {
+          "type": "article",
+          "title": "Software 2.0",
+          "source": "Andrej Karpathy",
+          "url": "https://karpathy.medium.com/software-2-0-a64152b37c35",
+          "minutes": 10,
+          "note": "Why learned software is different from written software. Great angle for the video."
+        },
+        {
+          "type": "video",
+          "title": "Large Language Models explained briefly",
+          "source": "3Blue1Brown",
+          "url": "https://www.youtube.com/watch?v=LPZh9BOjkQs",
+          "minutes": 8,
+          "note": "Rewatch the part on how models are trained rather than programmed."
+        }
+      ]
+    },
+    "2026-12-10": {
+      "title": "What a neural network actually is",
+      "topic": "Neurons, layers and weights, explained with a picture instead of maths.",
+      "format": "Breakdown",
+      "learn": [
+        {
+          "type": "video",
+          "title": "But what is a neural network?",
+          "source": "3Blue1Brown",
+          "url": "https://www.youtube.com/watch?v=aircAruvnKk",
+          "minutes": 19,
+          "note": "The classic explainer. Watch all of it."
+        },
+        {
+          "type": "tool",
+          "title": "TensorFlow Playground",
+          "source": "Google",
+          "url": "https://playground.tensorflow.org/",
+          "minutes": 15,
+          "note": "Train a tiny neural network in your browser. Good visual for the video."
+        },
+        {
+          "type": "article",
+          "title": "Large language models, explained with a minimum of math and jargon",
+          "source": "Tim Lee and Sean Trott",
+          "url": "https://seantrott.substack.com/p/large-language-models-explained",
+          "minutes": 15,
+          "note": "The section on neural networks and how they're trained."
+        }
+      ]
+    },
+    "2026-12-11": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News",
+      "learn": [
+        {
+          "type": "article",
+          "title": "Simon Willison's Weblog",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/",
+          "minutes": 15,
+          "note": "Daily, practical and honest. Best single source."
+        },
+        {
+          "type": "article",
+          "title": "The Batch",
+          "source": "DeepLearning.AI",
+          "url": "https://www.deeplearning.ai/the-batch/",
+          "minutes": 10,
+          "note": "Weekly roundup with clear explanations."
+        },
+        {
+          "type": "article",
+          "title": "Import AI",
+          "source": "Jack Clark",
+          "url": "https://importai.substack.com/",
+          "minutes": 10,
+          "note": "Weekly research and policy news."
+        },
+        {
+          "type": "article",
+          "title": "AI coverage",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/topic/artificial-intelligence/",
+          "minutes": 10,
+          "note": "Good for the 'what this means' angle."
+        },
+        {
+          "type": "article",
+          "title": "AI coverage",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/ai/",
+          "minutes": 10,
+          "note": "Strong on security incidents and lawsuits."
+        }
+      ]
+    },
+    "2026-12-12": {
+      "title": "How a neural network learns",
+      "topic": "Gradient descent: how millions of tiny nudges turn random numbers into something useful.",
+      "format": "Breakdown",
+      "learn": [
+        {
+          "type": "video",
+          "title": "Gradient descent, how neural networks learn",
+          "source": "3Blue1Brown",
+          "url": "https://www.youtube.com/watch?v=IHZwWFHWa-w",
+          "minutes": 21,
+          "note": "The core idea: rolling downhill to reduce error."
+        },
+        {
+          "type": "video",
+          "title": "Backpropagation, intuitively",
+          "source": "3Blue1Brown",
+          "url": "https://www.youtube.com/watch?v=Ilg3gGewQ5U",
+          "minutes": 13,
+          "note": "How each weight finds out which way to move. Skip the calculus follow-up."
+        },
+        {
+          "type": "tool",
+          "title": "TensorFlow Playground",
+          "source": "Google",
+          "url": "https://playground.tensorflow.org/",
+          "minutes": 10,
+          "note": "Press play and watch the loss go down. That's learning."
+        }
+      ]
+    },
+    "2026-12-13": {
+      "title": "What \"a trillion parameters\" actually means",
+      "topic": "Parameters are the dials a model learns. What they are, and why more of them matters.",
+      "format": "Breakdown",
+      "learn": [
+        {
+          "type": "video",
+          "title": "Intro to Large Language Models",
+          "source": "Andrej Karpathy",
+          "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+          "minutes": 15,
+          "note": "The opening on Llama 2 70B: a parameters file plus a few hundred lines of code."
+        },
+        {
+          "type": "tool",
+          "title": "LLM Visualization",
+          "source": "Brendan Bycroft",
+          "url": "https://bbycroft.net/llm",
+          "minutes": 20,
+          "note": "A 3D walk through every weight in a small GPT. Shows what parameters physically are."
+        },
+        {
+          "type": "video",
+          "title": "How might LLMs store facts",
+          "source": "3Blue1Brown",
+          "url": "https://www.youtube.com/watch?v=9-Jl0dxWQs8",
+          "minutes": 23,
+          "note": "Where most parameters live and what they might be doing."
+        }
+      ]
+    },
+    "2026-12-14": {
+      "title": "Where AI gets its knowledge",
+      "topic": "Pretraining: how labs scrape, filter and clean a huge chunk of the internet.",
+      "format": "Breakdown",
+      "learn": [
+        {
+          "type": "article",
+          "title": "FineWeb: decanting the web for the finest text data at scale",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/spaces/HuggingFaceFW/blogpost-fineweb-v1",
+          "minutes": 25,
+          "note": "How a real training dataset is filtered and cleaned. Skim the pipeline section."
+        },
+        {
+          "type": "video",
+          "title": "Deep Dive into LLMs like ChatGPT",
+          "source": "Andrej Karpathy",
+          "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+          "minutes": 15,
+          "note": "The opening section on pretraining data and FineWeb."
+        },
+        {
+          "type": "article",
+          "title": "Common Crawl",
+          "source": "Common Crawl",
+          "url": "https://commoncrawl.org/",
+          "minutes": 5,
+          "note": "The free archive of the web that most training data starts from."
+        }
+      ]
+    },
+    "2026-12-15": {
+      "title": "Tokens: how AI really reads text",
+      "topic": "AI doesn't see words or letters. It sees chunks called tokens, and that explains a lot.",
+      "format": "Breakdown",
+      "learn": [
+        {
+          "type": "tool",
+          "title": "Tiktokenizer",
+          "source": "Tiktokenizer",
+          "url": "https://tiktokenizer.vercel.app",
+          "minutes": 10,
+          "note": "Paste text and see it split into tokens. Record your screen for the video."
+        },
+        {
+          "type": "tool",
+          "title": "OpenAI Tokenizer",
+          "source": "OpenAI",
+          "url": "https://platform.openai.com/tokenizer",
+          "minutes": 5,
+          "note": "Another way to see tokens and token counts."
+        },
+        {
+          "type": "video",
+          "title": "Let's build the GPT Tokenizer",
+          "source": "Andrej Karpathy",
+          "url": "https://www.youtube.com/watch?v=zduSFxRajkE",
+          "minutes": 15,
+          "note": "Only the first 15 minutes. The rest is code."
+        }
+      ]
+    },
+    "2026-12-16": {
+      "title": "Why AI can't count the r's in strawberry",
+      "topic": "The tokenizer strikes again: spelling, maths and other weird failures explained.",
+      "format": "Breakdown",
+      "learn": [
+        {
+          "type": "video",
+          "title": "Let's build the GPT Tokenizer",
+          "source": "Andrej Karpathy",
+          "url": "https://www.youtube.com/watch?v=zduSFxRajkE",
+          "minutes": 10,
+          "note": "The intro lists the weird failures that trace back to tokenization."
+        },
+        {
+          "type": "article",
+          "title": "Let's Build the GPT Tokenizer (text version)",
+          "source": "fast.ai",
+          "url": "https://fast.ai/posts/2025-10-16-karpathy-tokenizers",
+          "minutes": 15,
+          "note": "Read the motivation section on why tokenization causes problems."
+        },
+        {
+          "type": "tool",
+          "title": "Tiktokenizer",
+          "source": "Tiktokenizer",
+          "url": "https://tiktokenizer.vercel.app",
+          "minutes": 5,
+          "note": "Type 'strawberry' and show how it really gets split."
+        }
+      ]
+    },
+    "2026-12-17": {
+      "title": "Embeddings: turning words into meaning",
+      "topic": "How a word becomes a list of numbers, and why king minus man plus woman lands near queen.",
+      "format": "Breakdown",
+      "learn": [
+        {
+          "type": "article",
+          "title": "The Illustrated Word2vec",
+          "source": "Jay Alammar",
+          "url": "https://jalammar.github.io/illustrated-word2vec/",
+          "minutes": 25,
+          "note": "The famous personality-vector analogy is perfect for the video."
+        },
+        {
+          "type": "video",
+          "title": "Transformers, the tech behind LLMs",
+          "source": "3Blue1Brown",
+          "url": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+          "minutes": 15,
+          "note": "The embeddings section, including king minus man plus woman."
+        },
+        {
+          "type": "article",
+          "title": "Large language models, explained with a minimum of math and jargon",
+          "source": "Tim Lee and Sean Trott",
+          "url": "https://seantrott.substack.com/p/large-language-models-explained",
+          "minutes": 15,
+          "note": "The word vectors section."
+        }
+      ]
+    },
+    "2026-12-18": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News",
+      "learn": [
+        {
+          "type": "article",
+          "title": "Simon Willison's Weblog",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/",
+          "minutes": 15,
+          "note": "Daily, practical and honest. Best single source."
+        },
+        {
+          "type": "article",
+          "title": "The Batch",
+          "source": "DeepLearning.AI",
+          "url": "https://www.deeplearning.ai/the-batch/",
+          "minutes": 10,
+          "note": "Weekly roundup with clear explanations."
+        },
+        {
+          "type": "article",
+          "title": "Import AI",
+          "source": "Jack Clark",
+          "url": "https://importai.substack.com/",
+          "minutes": 10,
+          "note": "Weekly research and policy news."
+        },
+        {
+          "type": "article",
+          "title": "AI coverage",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/topic/artificial-intelligence/",
+          "minutes": 10,
+          "note": "Good for the 'what this means' angle."
+        },
+        {
+          "type": "article",
+          "title": "AI coverage",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/ai/",
+          "minutes": 10,
+          "note": "Strong on security incidents and lawsuits."
+        }
+      ]
+    },
+    "2026-12-19": {
+      "title": "The 2017 paper that started it all",
+      "topic": "\"Attention Is All You Need\": the Google paper behind ChatGPT, Claude and Gemini.",
+      "format": "Breakdown",
+      "learn": [
+        {
+          "type": "article",
+          "title": "Generative AI exists because of the transformer",
+          "source": "Financial Times",
+          "url": "https://ig.ft.com/generative-ai/",
+          "minutes": 15,
+          "note": "A beautiful visual story, free to read."
+        },
+        {
+          "type": "paper",
+          "title": "Attention Is All You Need",
+          "source": "Vaswani et al. (Google)",
+          "url": "https://arxiv.org/abs/1706.03762",
+          "minutes": 15,
+          "note": "Read the abstract and look at figure 1. That's enough for the story."
+        },
+        {
+          "type": "article",
+          "title": "The Illustrated Transformer",
+          "source": "Jay Alammar",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "minutes": 30,
+          "note": "The classic visual walkthrough of the paper."
+        }
+      ]
+    },
+    "2026-12-20": {
+      "title": "Attention, explained simply",
+      "topic": "How each word looks at the other words to work out what it means in context.",
+      "format": "Breakdown",
+      "learn": [
+        {
+          "type": "video",
+          "title": "Attention in transformers, step-by-step",
+          "source": "3Blue1Brown",
+          "url": "https://www.youtube.com/watch?v=eMlx5fFNoYc",
+          "minutes": 26,
+          "note": "The clearest visual explanation of attention."
+        },
+        {
+          "type": "tool",
+          "title": "Transformer Explainer",
+          "source": "Georgia Tech",
+          "url": "https://poloclub.github.io/transformer-explainer/",
+          "minutes": 15,
+          "note": "Click into the attention block and hover over words to see what they attend to."
+        },
+        {
+          "type": "article",
+          "title": "The Illustrated Transformer",
+          "source": "Jay Alammar",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "minutes": 15,
+          "note": "The self-attention section."
+        }
+      ]
+    },
+    "2026-12-21": {
+      "title": "Inside a transformer",
+      "topic": "The full journey of your sentence through the model, step by step.",
+      "format": "Breakdown",
+      "learn": [
+        {
+          "type": "video",
+          "title": "Transformers, the tech behind LLMs",
+          "source": "3Blue1Brown",
+          "url": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+          "minutes": 27,
+          "note": "The whole video: the full path from text to next word."
+        },
+        {
+          "type": "tool",
+          "title": "LLM Visualization",
+          "source": "Brendan Bycroft",
+          "url": "https://bbycroft.net/llm",
+          "minutes": 20,
+          "note": "Step through a whole GPT one stage at a time."
+        },
+        {
+          "type": "article",
+          "title": "The Illustrated GPT-2",
+          "source": "Jay Alammar",
+          "url": "https://jalammar.github.io/illustrated-gpt2/",
+          "minutes": 25,
+          "note": "How a GPT-style model generates text, visually."
+        }
+      ]
+    },
+    "2026-12-22": {
+      "title": "Base models: AI before it learns to chat",
+      "topic": "What a raw model is like straight after pretraining: an internet document completer.",
+      "format": "Breakdown",
+      "learn": [
+        {
+          "type": "video",
+          "title": "Deep Dive into LLMs like ChatGPT",
+          "source": "Andrej Karpathy",
+          "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+          "minutes": 25,
+          "note": "The base model section: what it does when you talk to it, and why it's an internet document simulator."
+        },
+        {
+          "type": "video",
+          "title": "Intro to Large Language Models",
+          "source": "Andrej Karpathy",
+          "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+          "minutes": 10,
+          "note": "The part on the model 'dreaming' internet documents."
+        },
+        {
+          "type": "article",
+          "title": "Aligning language models to follow instructions",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/instruction-following/",
+          "minutes": 10,
+          "note": "Shows base GPT-3 vs the instruction-tuned version side by side."
+        }
+      ]
+    },
+    "2026-12-23": {
+      "title": "How a raw model becomes ChatGPT",
+      "topic": "Fine-tuning on example conversations: how labs teach a model to be an assistant.",
+      "format": "Breakdown",
+      "learn": [
+        {
+          "type": "video",
+          "title": "Deep Dive into LLMs like ChatGPT",
+          "source": "Andrej Karpathy",
+          "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+          "minutes": 30,
+          "note": "The post-training section on conversation datasets and human labellers."
+        },
+        {
+          "type": "paper",
+          "title": "Training language models to follow instructions with human feedback (InstructGPT)",
+          "source": "OpenAI",
+          "url": "https://arxiv.org/abs/2203.02155",
+          "minutes": 15,
+          "note": "Read the abstract and look at figure 2, the three training steps."
+        },
+        {
+          "type": "article",
+          "title": "Aligning language models to follow instructions",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/instruction-following/",
+          "minutes": 10,
+          "note": "The plain-English version of the paper."
+        }
+      ]
+    },
+    "2026-12-24": {
+      "title": "RLHF: how humans taught AI to be helpful",
+      "topic": "People rate answers, a reward model learns their taste, and the AI is trained to please it.",
+      "format": "Breakdown",
+      "learn": [
+        {
+          "type": "article",
+          "title": "Illustrating Reinforcement Learning from Human Feedback",
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/blog/rlhf",
+          "minutes": 20,
+          "note": "The three steps with clear diagrams."
+        },
+        {
+          "type": "article",
+          "title": "RLHF: Reinforcement Learning from Human Feedback",
+          "source": "Chip Huyen",
+          "url": "https://huyenchip.com/2023/05/02/rlhf.html",
+          "minutes": 30,
+          "note": "Deeper, with a great explanation of the reward model."
+        },
+        {
+          "type": "article",
+          "title": "Reinforcement Learning from Human Feedback (free book)",
+          "source": "Nathan Lambert",
+          "url": "https://rlhfbook.com",
+          "minutes": 15,
+          "note": "Skim the introduction for how the field sees it now."
+        }
+      ]
+    },
+    "2026-12-25": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News",
+      "learn": [
+        {
+          "type": "article",
+          "title": "Simon Willison's Weblog",
+          "source": "Simon Willison",
+          "url": "https://simonwillison.net/",
+          "minutes": 15,
+          "note": "Daily, practical and honest. Best single source."
+        },
+        {
+          "type": "article",
+          "title": "The Batch",
+          "source": "DeepLearning.AI",
+          "url": "https://www.deeplearning.ai/the-batch/",
+          "minutes": 10,
+          "note": "Weekly roundup with clear explanations."
+        },
+        {
+          "type": "article",
+          "title": "Import AI",
+          "source": "Jack Clark",
+          "url": "https://importai.substack.com/",
+          "minutes": 10,
+          "note": "Weekly research and policy news."
+        },
+        {
+          "type": "article",
+          "title": "AI coverage",
+          "source": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/topic/artificial-intelligence/",
+          "minutes": 10,
+          "note": "Good for the 'what this means' angle."
+        },
+        {
+          "type": "article",
+          "title": "AI coverage",
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/ai/",
+          "minutes": 10,
+          "note": "Strong on security incidents and lawsuits."
+        }
+      ]
+    },
+    "2026-12-26": {
+      "title": "Why AI makes things up",
+      "topic": "Hallucinations explained by how models are trained, and why guessing gets rewarded.",
+      "format": "Breakdown",
+      "learn": [
+        {
+          "type": "article",
+          "title": "Why language models hallucinate",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/why-language-models-hallucinate/",
+          "minutes": 15,
+          "note": "The multiple-choice exam analogy is a great hook."
+        },
+        {
+          "type": "article",
+          "title": "Tracing the thoughts of a large language model",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
+          "minutes": 15,
+          "note": "The section on hallucinations and 'known entities'."
+        },
+        {
+          "type": "video",
+          "title": "Deep Dive into LLMs like ChatGPT",
+          "source": "Andrej Karpathy",
+          "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+          "minutes": 20,
+          "note": "The section on hallucinations and how labs reduce them."
+        }
+      ]
+    },
+    "2026-12-27": {
+      "title": "Why AI gives a different answer every time",
+      "topic": "Temperature and sampling: the dice roll at the end of every word.",
+      "format": "Breakdown",
+      "learn": [
+        {
+          "type": "article",
+          "title": "Generation configurations: temperature, top-k, top-p, and test time compute",
+          "source": "Chip Huyen",
+          "url": "https://huyenchip.com/2024/01/16/sampling",
+          "minutes": 20,
+          "note": "The sampling and temperature sections."
+        },
+        {
+          "type": "tool",
+          "title": "Transformer Explainer",
+          "source": "Georgia Tech",
+          "url": "https://poloclub.github.io/transformer-explainer/",
+          "minutes": 10,
+          "note": "Move the temperature slider and watch the probabilities change. Perfect screen recording."
+        },
+        {
+          "type": "article",
+          "title": "What Is ChatGPT Doing... and Why Does It Work?",
+          "source": "Stephen Wolfram",
+          "url": "https://writings.stephenwolfram.com/2023/02/what-is-chatgpt-doing-and-why-does-it-work/",
+          "minutes": 10,
+          "note": "The part on why always picking the top word gives flat, boring text."
+        }
+      ]
+    },
+    "2026-12-28": {
+      "title": "Context windows: AI's short-term memory",
+      "topic": "What fits in the window, what falls out, and why long chats get worse.",
+      "format": "Breakdown",
+      "learn": [
+        {
+          "type": "article",
+          "title": "Context Rot: How Increasing Input Tokens Impacts LLM Performance",
+          "source": "Chroma",
+          "url": "https://research.trychroma.com/context-rot",
+          "minutes": 20,
+          "note": "The evidence that long chats really do get worse."
+        },
+        {
+          "type": "article",
+          "title": "Effective context engineering for AI agents",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+          "minutes": 15,
+          "note": "Why context is a limited budget."
+        },
+        {
+          "type": "video",
+          "title": "Intro to Large Language Models",
+          "source": "Andrej Karpathy",
+          "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+          "minutes": 5,
+          "note": "The 'LLM OS' section: the context window as working memory."
+        }
+      ]
+    },
+    "2026-12-29": {
+      "title": "Reasoning models: how AI thinks before answering",
+      "topic": "Chain of thought and reinforcement learning: what o1, R1 and friends do differently.",
+      "format": "Breakdown",
+      "learn": [
+        {
+          "type": "article",
+          "title": "Learning to reason with LLMs",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/learning-to-reason-with-llms/",
+          "minutes": 15,
+          "note": "The o1 announcement. Look at the example chains of thought."
+        },
+        {
+          "type": "video",
+          "title": "Deep Dive into LLMs like ChatGPT",
+          "source": "Andrej Karpathy",
+          "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+          "minutes": 30,
+          "note": "The reinforcement learning section, including DeepSeek-R1 and 'thinking'."
+        },
+        {
+          "type": "paper",
+          "title": "DeepSeek-R1",
+          "source": "DeepSeek",
+          "url": "https://arxiv.org/abs/2501.12948",
+          "minutes": 15,
+          "note": "Read the abstract and the 'aha moment' example."
+        }
+      ]
+    },
+    "2026-12-30": {
+      "title": "Why bigger models got smarter",
+      "topic": "Scaling laws: the discovery that more data and compute reliably buys more intelligence.",
+      "format": "Breakdown",
+      "learn": [
+        {
+          "type": "paper",
+          "title": "Scaling Laws for Neural Language Models",
+          "source": "Kaplan et al. (OpenAI)",
+          "url": "https://arxiv.org/abs/2001.08361",
+          "minutes": 10,
+          "note": "Just the abstract and figure 1."
+        },
+        {
+          "type": "paper",
+          "title": "Training Compute-Optimal Large Language Models (Chinchilla)",
+          "source": "Hoffmann et al. (DeepMind)",
+          "url": "https://arxiv.org/abs/2203.15556",
+          "minutes": 10,
+          "note": "Abstract only: models had been too big for their data."
+        },
+        {
+          "type": "tool",
+          "title": "Trends in AI",
+          "source": "Epoch AI",
+          "url": "https://epoch.ai/trends",
+          "minutes": 15,
+          "note": "Charts of compute, data and costs over time. Great visuals."
+        }
+      ]
+    },
+    "2026-12-31": {
+      "title": "Why AI runs on GPUs",
+      "topic": "Why graphics chips became the engine of AI, and why training costs millions.",
+      "format": "Breakdown",
+      "learn": [
+        {
+          "type": "article",
+          "title": "Why GPUs Are Great for AI",
+          "source": "NVIDIA",
+          "url": "https://blogs.nvidia.com/blog/why-gpus-are-great-for-ai/",
+          "minutes": 10,
+          "note": "The three technical reasons, from the company that makes them."
+        },
+        {
+          "type": "tool",
+          "title": "Trends in AI",
+          "source": "Epoch AI",
+          "url": "https://epoch.ai/trends",
+          "minutes": 15,
+          "note": "Training compute and cost charts for the 'costs millions' part."
+        },
+        {
+          "type": "video",
+          "title": "Intro to Large Language Models",
+          "source": "Andrej Karpathy",
+          "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+          "minutes": 5,
+          "note": "The part on training Llama 2: 6,000 GPUs, 12 days, about $2 million."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "month": "2027-11",
+  "status": "topics",
+  "days": {
+    "2027-11-01": {
+      "title": "Test-time compute",
+      "topic": "Making models smarter by letting them think longer.",
+      "format": "Breakdown"
+    },
+    "2027-11-02": {
+      "title": "Learning from verifiable rewards",
+      "topic": "Training on problems with checkable answers.",
+      "format": "Breakdown"
+    },
+    "2027-11-03": {
+      "title": "RL environments",
+      "topic": "Why simulated tasks are becoming the new training data.",
+      "format": "Breakdown"
+    },
+    "2027-11-04": {
+      "title": "Synthetic data",
+      "topic": "Models trained on data made by other models.",
+      "format": "Breakdown"
+    },
+    "2027-11-05": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News"
+    },
+    "2027-11-06": {
+      "title": "Are we running out of data?",
+      "topic": "The data wall and how labs are getting around it.",
+      "format": "Breakdown"
+    },
+    "2027-11-07": {
+      "title": "Long context",
+      "topic": "How models handle millions of tokens, and what still breaks.",
+      "format": "Breakdown"
+    },
+    "2027-11-08": {
+      "title": "Continual learning",
+      "topic": "Why models can't learn after training, and attempts to fix it.",
+      "format": "Breakdown"
+    },
+    "2027-11-09": {
+      "title": "Small models getting smarter",
+      "topic": "How tiny models now beat yesterday's giants.",
+      "format": "Breakdown"
+    },
+    "2027-11-10": {
+      "title": "State space models",
+      "topic": "Mamba and the alternatives to the transformer.",
+      "format": "Breakdown"
+    },
+    "2027-11-11": {
+      "title": "Diffusion language models",
+      "topic": "Generating text all at once instead of word by word.",
+      "format": "Breakdown"
+    },
+    "2027-11-12": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News"
+    },
+    "2027-11-13": {
+      "title": "Sparse models",
+      "topic": "Mixture of experts in more depth, and where it's going.",
+      "format": "Breakdown"
+    },
+    "2027-11-14": {
+      "title": "Natively multimodal models",
+      "topic": "Models trained on text, images and audio from day one.",
+      "format": "Breakdown"
+    },
+    "2027-11-15": {
+      "title": "Self-improving AI",
+      "topic": "Models that help train better versions of themselves.",
+      "format": "Breakdown"
+    },
+    "2027-11-16": {
+      "title": "AI doing AI research",
+      "topic": "Automating the work of AI researchers.",
+      "format": "Breakdown"
+    },
+    "2027-11-17": {
+      "title": "The intelligence explosion debate",
+      "topic": "Could self-improvement run away? The arguments.",
+      "format": "Breakdown"
+    },
+    "2027-11-18": {
+      "title": "Scaling laws in 2027",
+      "topic": "What still scales, and what's hitting limits.",
+      "format": "Breakdown"
+    },
+    "2027-11-19": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News"
+    },
+    "2027-11-20": {
+      "title": "Benchmarks that aren't solved yet",
+      "topic": "ARC-AGI, Humanity's Last Exam and the hardest tests.",
+      "format": "Breakdown"
+    },
+    "2027-11-21": {
+      "title": "Memory architectures",
+      "topic": "Giving models a real long-term memory.",
+      "format": "Breakdown"
+    },
+    "2027-11-22": {
+      "title": "World models, revisited",
+      "topic": "Why many researchers think they're the next big step.",
+      "format": "Breakdown"
+    },
+    "2027-11-23": {
+      "title": "New AI hardware",
+      "topic": "Neuromorphic and other new chip designs.",
+      "format": "Breakdown"
+    },
+    "2027-11-24": {
+      "title": "Computing with light",
+      "topic": "Photonic chips for AI.",
+      "format": "Breakdown"
+    },
+    "2027-11-25": {
+      "title": "Quantum computing and AI",
+      "topic": "What's real, what's hype and when it might matter.",
+      "format": "Breakdown"
+    },
+    "2027-11-26": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News"
+    },
+    "2027-11-27": {
+      "title": "Energy-efficient AI",
+      "topic": "Doing more with less power.",
+      "format": "Breakdown"
+    },
+    "2027-11-28": {
+      "title": "Open vs closed research",
+      "topic": "Why labs stopped publishing, and who still does.",
+      "format": "Breakdown"
+    },
+    "2027-11-29": {
+      "title": "How to read an AI paper",
+      "topic": "A simple method for getting the point of any paper.",
+      "format": "Breakdown"
+    },
+    "2027-11-30": {
+      "title": "The biggest open problems in AI",
+      "topic": "What researchers most want to solve next.",
+      "format": "Breakdown"
+    }
+  }
+}

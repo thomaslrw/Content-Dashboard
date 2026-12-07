@@ -230,7 +230,7 @@ function renderDay(k) {
 
     <article class="card">
       <div class="pills">
-        ${ph ? `<span class="pill phase">${esc(ph.name)}</span>` : ""}
+        ${ph ? `<span class="pill ph">${esc(ph.name)}</span>` : ""}
         ${d.format ? `<span class="pill">${esc(d.format)}</span>` : ""}
         ${(d.tags || []).map((t) => `<span class="pill">${esc(t)}</span>`).join("")}
       </div>

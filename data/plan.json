@@ -4,33 +4,110 @@
   "end": "2027-12-31",
   "phases": [
     {
-      "id": "p1",
+      "id": "2026-12",
       "name": "How AI actually works",
       "from": "2026-12-07",
-      "to": "2027-01-05",
-      "desc": "The foundations, broken down simply: what LLMs are, how they're trained, tokens, next-word prediction, neural networks, transformers, fine-tuning, hallucinations, context windows and reasoning models."
+      "to": "2026-12-31",
+      "desc": "The foundations, broad enough for anyone: what LLMs are, how they learn, how they read, how they became chatbots, and why they behave the way they do."
     },
     {
-      "id": "p2",
-      "name": "How AI systems are built",
-      "from": "2027-01-06",
-      "to": "2027-02-04",
-      "desc": "From the model to the product: diffusion, RAG, tool use, agents, APIs and MCP, open vs closed models, running AI locally and multimodal AI."
+      "id": "2027-01",
+      "name": "How AI products are built",
+      "from": "2027-01-01",
+      "to": "2027-01-31",
+      "desc": "From the model to the apps people use: system prompts, memory, images, voice, search, tools, agents and the open-source world."
     },
     {
-      "id": "p3",
+      "id": "2027-02",
       "name": "AI security",
-      "from": "2027-02-05",
-      "to": "2027-03-06",
-      "desc": "Prompt injection, jailbreaks, data poisoning, why AI-built apps ship with holes, and what happens to your data."
+      "from": "2027-02-01",
+      "to": "2027-02-28",
+      "desc": "Prompt injection, jailbreaks, poisoning, data leaks and why AI-built apps ship with holes. Fed by the AI security community."
     },
     {
-      "id": "p4",
-      "name": "Rest of 2027",
-      "from": "2027-03-07",
+      "id": "2027-03",
+      "name": "AI and society",
+      "from": "2027-03-01",
+      "to": "2027-03-31",
+      "desc": "The questions everyone is asking: jobs, copyright, regulation, bias, privacy, power and where it's all heading."
+    },
+    {
+      "id": "2027-04",
+      "name": "The AI industry",
+      "from": "2027-04-01",
+      "to": "2027-04-30",
+      "desc": "Chips, data centres, power and money: how the AI business actually works and who wins."
+    },
+    {
+      "id": "2027-05",
+      "name": "Inside the black box",
+      "from": "2027-05-01",
+      "to": "2027-05-31",
+      "desc": "Interpretability, alignment and safety: what's really going on inside models, and the hard open questions."
+    },
+    {
+      "id": "2027-06",
+      "name": "Agents up close",
+      "from": "2027-06-01",
+      "to": "2027-06-30",
+      "desc": "How AI went from answering to doing: computer use, coding agents, memory, multi-agent systems and their limits."
+    },
+    {
+      "id": "2027-07",
+      "name": "Building with AI",
+      "from": "2027-07-01",
+      "to": "2027-07-31",
+      "desc": "The builder's toolkit: prompting, structured output, RAG, fine-tuning, evals, cost and shipping safely."
+    },
+    {
+      "id": "2027-08",
+      "name": "Generative media",
+      "from": "2027-08-01",
+      "to": "2027-08-31",
+      "desc": "Images, video, voice, music and 3D: how generative media works under the hood, and what it's changing."
+    },
+    {
+      "id": "2027-09",
+      "name": "AI in the real world",
+      "from": "2027-09-01",
+      "to": "2027-09-30",
+      "desc": "Science, medicine, robots, cars and devices: AI leaving the chat window."
+    },
+    {
+      "id": "2027-10",
+      "name": "Advanced AI security",
+      "from": "2027-10-01",
+      "to": "2027-10-31",
+      "desc": "The deep end of AI security: defences, supply chains, offensive AI and securing real apps."
+    },
+    {
+      "id": "2027-11",
+      "name": "The research frontier",
+      "from": "2027-11-01",
+      "to": "2027-11-30",
+      "desc": "The ideas shaping the next generation of AI, and how to read the research yourself."
+    },
+    {
+      "id": "2027-12",
+      "name": "The year in AI",
+      "from": "2027-12-01",
       "to": "2027-12-31",
-      "desc": "To be planned after the first 90 days, shaped by what the audience responds to most."
+      "desc": "A year of daily breakdowns: looking back, looking forward and what you've learned."
     }
   ],
-  "months": []
+  "months": [
+    "2026-12",
+    "2027-01",
+    "2027-02",
+    "2027-03",
+    "2027-04",
+    "2027-05",
+    "2027-06",
+    "2027-07",
+    "2027-08",
+    "2027-09",
+    "2027-10",
+    "2027-11",
+    "2027-12"
+  ]
 }

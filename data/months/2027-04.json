@@ -1,0 +1,156 @@
+{
+  "month": "2027-04",
+  "status": "topics",
+  "days": {
+    "2027-04-01": {
+      "title": "Why Nvidia became so valuable",
+      "topic": "How a graphics card company ended up powering AI.",
+      "format": "Breakdown"
+    },
+    "2027-04-02": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News"
+    },
+    "2027-04-03": {
+      "title": "What a GPU actually does",
+      "topic": "Thousands of tiny calculators working at once, explained.",
+      "format": "Breakdown"
+    },
+    "2027-04-04": {
+      "title": "CUDA: Nvidia's secret weapon",
+      "topic": "The software moat that makes Nvidia hard to replace.",
+      "format": "Breakdown"
+    },
+    "2027-04-05": {
+      "title": "TPUs and custom AI chips",
+      "topic": "Google, Amazon and others building their own chips, and why.",
+      "format": "Breakdown"
+    },
+    "2027-04-06": {
+      "title": "How AI chips are made",
+      "topic": "TSMC, ASML and the most complex supply chain on Earth.",
+      "format": "Breakdown"
+    },
+    "2027-04-07": {
+      "title": "Inside an AI data centre",
+      "topic": "What's actually in the buildings, from racks to cooling.",
+      "format": "Breakdown"
+    },
+    "2027-04-08": {
+      "title": "How much electricity AI uses",
+      "topic": "The real numbers, and how they compare with everything else.",
+      "format": "Breakdown"
+    },
+    "2027-04-09": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News"
+    },
+    "2027-04-10": {
+      "title": "Why AI companies are building power plants",
+      "topic": "Nuclear deals, gas turbines and the race for electricity.",
+      "format": "Breakdown"
+    },
+    "2027-04-11": {
+      "title": "What it costs to train a frontier model",
+      "topic": "Chips, power, people and data: where the money goes.",
+      "format": "Breakdown"
+    },
+    "2027-04-12": {
+      "title": "How AI companies make money",
+      "topic": "Subscriptions, APIs and enterprise deals.",
+      "format": "Breakdown"
+    },
+    "2027-04-13": {
+      "title": "Why AI subscriptions cost what they do",
+      "topic": "The economics behind the monthly price.",
+      "format": "Breakdown"
+    },
+    "2027-04-14": {
+      "title": "The economics of every message",
+      "topic": "API pricing and tokens: what each answer costs to make.",
+      "format": "Breakdown"
+    },
+    "2027-04-15": {
+      "title": "Why AI keeps getting cheaper",
+      "topic": "How the price of the same intelligence keeps falling fast.",
+      "format": "Breakdown"
+    },
+    "2027-04-16": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News"
+    },
+    "2027-04-17": {
+      "title": "Who builds on whom",
+      "topic": "The AI stack, from chips to clouds to models to apps.",
+      "format": "Breakdown"
+    },
+    "2027-04-18": {
+      "title": "Are AI startups just wrappers?",
+      "topic": "When building on someone else's model is a real business.",
+      "format": "Breakdown"
+    },
+    "2027-04-19": {
+      "title": "OpenAI explained",
+      "topic": "From non-profit research lab to one of the biggest companies in tech.",
+      "format": "Breakdown"
+    },
+    "2027-04-20": {
+      "title": "Anthropic explained",
+      "topic": "The safety-focused lab behind Claude, and how it's different.",
+      "format": "Breakdown"
+    },
+    "2027-04-21": {
+      "title": "Google DeepMind explained",
+      "topic": "Google's AI powerhouse, from AlphaGo to Gemini.",
+      "format": "Breakdown"
+    },
+    "2027-04-22": {
+      "title": "Meta's AI strategy",
+      "topic": "Why Meta gave its models away, and what changed.",
+      "format": "Breakdown"
+    },
+    "2027-04-23": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News"
+    },
+    "2027-04-24": {
+      "title": "China's AI labs",
+      "topic": "DeepSeek, Qwen and others: how they compete with less compute.",
+      "format": "Breakdown"
+    },
+    "2027-04-25": {
+      "title": "Microsoft, Amazon and the cloud deals",
+      "topic": "Why the cloud giants invest billions in AI labs.",
+      "format": "Breakdown"
+    },
+    "2027-04-26": {
+      "title": "How AI startups raise money",
+      "topic": "Funding rounds, valuations and why the numbers are so big.",
+      "format": "Breakdown"
+    },
+    "2027-04-27": {
+      "title": "The AI talent war",
+      "topic": "Why top AI researchers get paid like footballers.",
+      "format": "Breakdown"
+    },
+    "2027-04-28": {
+      "title": "Hugging Face: the GitHub of AI",
+      "topic": "Where open models and datasets live.",
+      "format": "Breakdown"
+    },
+    "2027-04-29": {
+      "title": "Where the AI money is flowing",
+      "topic": "Following the investment from chips to apps.",
+      "format": "Breakdown"
+    },
+    "2027-04-30": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News"
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "month": "2027-05",
+  "status": "topics",
+  "days": {
+    "2027-05-01": {
+      "title": "Why nobody fully understands AI",
+      "topic": "We built it, but we can't fully read it. Why that's true.",
+      "format": "Breakdown"
+    },
+    "2027-05-02": {
+      "title": "Interpretability",
+      "topic": "The science of reading an AI's mind.",
+      "format": "Breakdown"
+    },
+    "2027-05-03": {
+      "title": "How concepts live inside a model",
+      "topic": "Features: finding ideas like \"Golden Gate Bridge\" inside the numbers.",
+      "format": "Breakdown"
+    },
+    "2027-05-04": {
+      "title": "Superposition",
+      "topic": "Why one neuron can mean many different things.",
+      "format": "Breakdown"
+    },
+    "2027-05-05": {
+      "title": "Golden Gate Claude",
+      "topic": "What happened when researchers turned one concept all the way up.",
+      "format": "Breakdown"
+    },
+    "2027-05-06": {
+      "title": "Does AI plan ahead?",
+      "topic": "Circuit tracing shows models planning rhymes before writing them.",
+      "format": "Breakdown"
+    },
+    "2027-05-07": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News"
+    },
+    "2027-05-08": {
+      "title": "Does AI think in English?",
+      "topic": "Shared concepts across languages inside a model.",
+      "format": "Breakdown"
+    },
+    "2027-05-09": {
+      "title": "Is AI's reasoning honest?",
+      "topic": "Whether the chain of thought shows what the model really did.",
+      "format": "Breakdown"
+    },
+    "2027-05-10": {
+      "title": "Why AI tells you what you want to hear",
+      "topic": "Sycophancy: where it comes from and why it's hard to fix.",
+      "format": "Breakdown"
+    },
+    "2027-05-11": {
+      "title": "Reward hacking",
+      "topic": "When AI finds a shortcut to the score instead of doing the task.",
+      "format": "Breakdown"
+    },
+    "2027-05-12": {
+      "title": "What alignment actually means",
+      "topic": "Making AI do what we intend, not just what we said.",
+      "format": "Breakdown"
+    },
+    "2027-05-13": {
+      "title": "Constitutional AI",
+      "topic": "Training a model against a written set of principles.",
+      "format": "Breakdown"
+    },
+    "2027-05-14": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News"
+    },
+    "2027-05-15": {
+      "title": "AI rulebooks",
+      "topic": "Model specs and constitutions: how labs write down how AI should behave.",
+      "format": "Breakdown"
+    },
+    "2027-05-16": {
+      "title": "Can AI deceive?",
+      "topic": "What scheming research has found in lab tests.",
+      "format": "Breakdown"
+    },
+    "2027-05-17": {
+      "title": "Testing AI for dangerous abilities",
+      "topic": "How labs check for cyber, bio and autonomy risks before launch.",
+      "format": "Breakdown"
+    },
+    "2027-05-18": {
+      "title": "Responsible scaling policies",
+      "topic": "The safety rules labs set for themselves, and how they work.",
+      "format": "Breakdown"
+    },
+    "2027-05-19": {
+      "title": "Emergent abilities",
+      "topic": "Skills that seem to appear suddenly at scale: real or an illusion?",
+      "format": "Breakdown"
+    },
+    "2027-05-20": {
+      "title": "Jagged intelligence",
+      "topic": "Why AI aces exams but fails simple puzzles.",
+      "format": "Breakdown"
+    },
+    "2027-05-21": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News"
+    },
+    "2027-05-22": {
+      "title": "Can AI be creative?",
+      "topic": "What creativity means for a model, and where it falls short.",
+      "format": "Breakdown"
+    },
+    "2027-05-23": {
+      "title": "Does AI understand anything?",
+      "topic": "The big debate, with the best arguments from each side.",
+      "format": "Breakdown"
+    },
+    "2027-05-24": {
+      "title": "Could AI be conscious?",
+      "topic": "What researchers think, and why some labs study model welfare.",
+      "format": "Breakdown"
+    },
+    "2027-05-25": {
+      "title": "How AI models get their personality",
+      "topic": "Character training and why Claude, ChatGPT and Gemini feel different.",
+      "format": "Breakdown"
+    },
+    "2027-05-26": {
+      "title": "Why AI forgets nothing and remembers nothing",
+      "topic": "Memorisation vs generalisation.",
+      "format": "Breakdown"
+    },
+    "2027-05-27": {
+      "title": "Grokking",
+      "topic": "When a model suddenly \"gets it\" long after it seemed stuck.",
+      "format": "Breakdown"
+    },
+    "2027-05-28": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News"
+    },
+    "2027-05-29": {
+      "title": "What a model knows about itself",
+      "topic": "Introspection research: can models report their own internal states?",
+      "format": "Breakdown"
+    },
+    "2027-05-30": {
+      "title": "How labs decide a model is safe to release",
+      "topic": "System cards and launch decisions, explained.",
+      "format": "Breakdown"
+    },
+    "2027-05-31": {
+      "title": "What we still don't know about AI",
+      "topic": "The biggest open questions, in plain English.",
+      "format": "Breakdown"
+    }
+  }
+}

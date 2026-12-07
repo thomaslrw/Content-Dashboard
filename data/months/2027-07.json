@@ -1,0 +1,161 @@
+{
+  "month": "2027-07",
+  "status": "topics",
+  "days": {
+    "2027-07-01": {
+      "title": "Prompting principles that actually work",
+      "topic": "Clear context beats magic words. What the labs recommend.",
+      "format": "Breakdown"
+    },
+    "2027-07-02": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News"
+    },
+    "2027-07-03": {
+      "title": "Why examples beat instructions",
+      "topic": "Few-shot prompting: showing the model what you want.",
+      "format": "Breakdown"
+    },
+    "2027-07-04": {
+      "title": "Structured outputs",
+      "topic": "Getting AI to return clean data instead of chat.",
+      "format": "Breakdown"
+    },
+    "2027-07-05": {
+      "title": "Function calling",
+      "topic": "How apps let AI trigger real actions safely.",
+      "format": "Breakdown"
+    },
+    "2027-07-06": {
+      "title": "Semantic search for builders",
+      "topic": "Using embeddings to search by meaning.",
+      "format": "Breakdown"
+    },
+    "2027-07-07": {
+      "title": "Building RAG: chunking",
+      "topic": "Splitting documents so the right piece gets found.",
+      "format": "Breakdown"
+    },
+    "2027-07-08": {
+      "title": "Re-ranking and hybrid search",
+      "topic": "Combining keyword and meaning search for better results.",
+      "format": "Breakdown"
+    },
+    "2027-07-09": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News"
+    },
+    "2027-07-10": {
+      "title": "Fine-tuning: when and when not",
+      "topic": "What fine-tuning fixes, and what prompting fixes cheaper.",
+      "format": "Breakdown"
+    },
+    "2027-07-11": {
+      "title": "LoRA",
+      "topic": "Fine-tuning a model on a budget.",
+      "format": "Breakdown"
+    },
+    "2027-07-12": {
+      "title": "Evals",
+      "topic": "How to test an AI product before your users do.",
+      "format": "Breakdown"
+    },
+    "2027-07-13": {
+      "title": "LLM-as-a-judge",
+      "topic": "Using AI to grade AI, and where it goes wrong.",
+      "format": "Breakdown"
+    },
+    "2027-07-14": {
+      "title": "Why AI apps feel slow",
+      "topic": "Latency explained, and how to speed things up.",
+      "format": "Breakdown"
+    },
+    "2027-07-15": {
+      "title": "Prompt caching",
+      "topic": "Reusing work to make AI cheaper and faster.",
+      "format": "Breakdown"
+    },
+    "2027-07-16": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News"
+    },
+    "2027-07-17": {
+      "title": "Picking the right model",
+      "topic": "Big vs small, fast vs smart: matching model to task.",
+      "format": "Breakdown"
+    },
+    "2027-07-18": {
+      "title": "Model routing",
+      "topic": "Sending each request to the cheapest model that can handle it.",
+      "format": "Breakdown"
+    },
+    "2027-07-19": {
+      "title": "Controlling AI costs",
+      "topic": "Where the money goes in an AI app.",
+      "format": "Breakdown"
+    },
+    "2027-07-20": {
+      "title": "Streaming",
+      "topic": "Why answers appear word by word, and how it's built.",
+      "format": "Breakdown"
+    },
+    "2027-07-21": {
+      "title": "Handling hallucinations in products",
+      "topic": "Designing apps that catch AI mistakes.",
+      "format": "Breakdown"
+    },
+    "2027-07-22": {
+      "title": "Guardrails for builders",
+      "topic": "Input and output checks you can actually add.",
+      "format": "Breakdown"
+    },
+    "2027-07-23": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News"
+    },
+    "2027-07-24": {
+      "title": "Observability",
+      "topic": "Logging and tracing AI apps to see what went wrong.",
+      "format": "Breakdown"
+    },
+    "2027-07-25": {
+      "title": "Synthetic data",
+      "topic": "Using AI to create training and test data.",
+      "format": "Breakdown"
+    },
+    "2027-07-26": {
+      "title": "The open-source stack",
+      "topic": "Ollama, llama.cpp and vLLM explained.",
+      "format": "Breakdown"
+    },
+    "2027-07-27": {
+      "title": "How inference servers work",
+      "topic": "Batching, memory and serving models at scale.",
+      "format": "Breakdown"
+    },
+    "2027-07-28": {
+      "title": "AI product design patterns",
+      "topic": "Copilots, agents and assistants: which pattern fits.",
+      "format": "Breakdown"
+    },
+    "2027-07-29": {
+      "title": "From prototype to real product",
+      "topic": "What changes between a vibe-coded demo and something people pay for.",
+      "format": "Breakdown"
+    },
+    "2027-07-30": {
+      "title": "This week in AI",
+      "topic": "The 3 to 5 stories this week that actually change something for your audience, each with a 'so what'. Collect them as the week goes and pick on Thursday. Skip pure feature launches.",
+      "format": "News"
+    },
+    "2027-07-31": {
+      "title": "A builder's security checklist",
+      "topic": "The security basics every AI app needs before launch.",
+      "format": "Breakdown"
+    }
+  }
+}
