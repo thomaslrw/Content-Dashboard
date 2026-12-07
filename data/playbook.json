@@ -1,0 +1,62 @@
+{
+  "researched": "2026-12-07",
+  "basis": "Hooks from around 30 transcripts of the most-viewed AI explainer, tips and news videos on TikTok and Instagram in 2026 (searched with ScrapeCreators).",
+  "formats": [
+    {
+      "name": "You're using it wrong",
+      "pattern": "Most people use [tool] wrong. Here's [the fix].",
+      "why": "Calls out the viewer directly and promises a quick upgrade. The most common hook among the big tips videos.",
+      "example": "Most people use ChatGPT wrong. Here's the one habit that fixes it."
+    },
+    {
+      "name": "Personal story",
+      "pattern": "When I [did something relatable], [unexpected thing happened].",
+      "why": "The single most-viewed video in the research opened on a first-person school story, not a claim. Fits your learning-in-public angle.",
+      "example": "I've used ChatGPT almost every day and had no idea what it actually is."
+    },
+    {
+      "name": "Shocking claim or number",
+      "pattern": "[Surprising fact or number] about something they use every day.",
+      "why": "Pattern-interrupts the scroll. Energy, privacy and 'AI agrees with you' stats all pulled millions of views. Only use numbers you can source.",
+      "example": "AI learns by being wrong millions of times."
+    },
+    {
+      "name": "Hidden levels",
+      "pattern": "There are [N] levels to [topic], and most people only know the first one.",
+      "why": "Opens a curiosity gap and promises a ladder to climb, so people stay to the end.",
+      "example": "There are three layers to AI, and most people only know the top one."
+    },
+    {
+      "name": "Everyone's switching",
+      "pattern": "Everyone is [doing a trend], but [most don't know X].",
+      "why": "Rides a trend people are already curious about. 'Switching from ChatGPT to Claude' videos did especially well.",
+      "example": "Everyone's switching between ChatGPT, Claude and Gemini. Here's what's actually different."
+    },
+    {
+      "name": "What happens when",
+      "pattern": "What happens when you [ask AI to do something bold]?",
+      "why": "An experiment people want to see the result of. Works best when you show it on screen.",
+      "example": "Ask an AI to count letters and watch what happens."
+    },
+    {
+      "name": "Rapid ranking",
+      "pattern": "For [task], this is bad. This is good. This one's great.",
+      "why": "Fast rhythm, instant payoff and very high saves. Good for comparison videos.",
+      "example": "For writing, research and coding: which AI should you actually use?"
+    },
+    {
+      "name": "Plain-English news",
+      "pattern": "If you've seen people talking about [news] this week, here's what actually happened, in plain English.",
+      "why": "Turns a confusing headline into something anyone can follow. The best format for Friday news videos.",
+      "example": "If you've seen people panicking about an AI hacking story this week, here's what actually happened."
+    }
+  ],
+  "rules": [
+    "The hook is the first sentence, said within the first 2 seconds. No intro, no 'hey guys'.",
+    "Name who it's for or what they use: 'if you use ChatGPT' beats 'AI'.",
+    "Deliver the first payoff fast, then go deeper.",
+    "Numbered lists and rankings get the most saves. Say 'save this' on list videos.",
+    "Most winners were 20 to 70 seconds. Longer videos only worked on big, high-stakes topics.",
+    "End on a question people can answer in a few words, to drive comments."
+  ]
+}
