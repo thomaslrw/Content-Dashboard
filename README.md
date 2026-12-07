@@ -9,6 +9,7 @@ It's a static site hosted free on GitHub Pages. Progress syncs through Supabase'
 - **Today:** the day's title, topic, phase and format, the articles and videos to learn from (with tick boxes), a "Mark as posted" tick and notes. Prev and Next move between days.
 - **Month:** every day of a month with its title and progress, and whether that month's research is ready.
 - **Year:** a calendar for every month, styled like a GitHub contribution graph, with posted days in green and planned topics marked.
+- **LinkedIn:** a ghostwriter. Three post ideas a week (an insight, a journey post and a weekly recap) built from that week's videos. "Copy writing prompt" copies a prompt with the idea, your voice rules, the week's topics and your notes, ready to paste into Claude. Ideas live in `data/linkedin.json` and arrive with each month's research.
 - **Roadmap:** the phases of the plan, with progress through each.
 
 ## How the content works

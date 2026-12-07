@@ -5,6 +5,7 @@
 // stage is kept in storage for compatibility: 4 means posted, anything else means not posted.
 const isPosted = (k) => entry(k).stage === 4;
 const LOCAL_KEY = "content-dashboard-progress-v1";
+const LI_KEY = "content-dashboard-linkedin-v1";
 const SUPABASE_ESM = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/+esm";
 
 const $ = (s) => document.querySelector(s);
@@ -30,6 +31,8 @@ const state = {
   allDays: [],
   months: [],
   viewMonth: null,
+  linkedin: null,
+  liDone: {},
   sb: null,
   user: null,
 };
@@ -158,6 +161,11 @@ async function loadData() {
     state.monthStatus[f.month] = f.status === "researched" ? "researched" : "topics";
     for (const [k, d] of Object.entries(f.days || {})) state.days[k] = d;
   }
+  try {
+    const r = await fetch("data/linkedin.json", { cache: "no-cache" });
+    if (r.ok) state.linkedin = await r.json();
+  } catch { /* LinkedIn ideas are optional */ }
+  try { state.liDone = JSON.parse(localStorage.getItem(LI_KEY)) || {}; } catch { state.liDone = {}; }
 }
 
 const phaseOf = (k) => (state.plan.phases || []).find((p) => k >= p.from && k <= p.to);
@@ -379,6 +387,112 @@ function renderRoadmap() {
     <p class="muted small" style="margin-top:16px">${total} days in the plan. Phases are edited in data/plan.json.</p>`;
 }
 
+// ---------- LinkedIn ghostwriter ----------
+function buildPrompt(post, week) {
+  const v = state.linkedin.voice || {};
+  const end = addDays(week.start, 6);
+  const weekDays = state.allDays.filter((k) => k >= week.start && k <= end);
+  const learned = weekDays.map((k) => {
+    const d = state.days[k] || {};
+    const note = entry(k).notes?.trim();
+    return `- ${fmt(k, { weekday: "short", day: "numeric", month: "short" })}: ${d.title || "No topic"}${isPosted(k) ? " (posted)" : ""}${note ? `\n  My notes: ${note.replace(/\n+/g, " ")}` : ""}`;
+  }).join("\n");
+  return [
+    "You're my LinkedIn ghostwriter. Write in my voice, as me.",
+    "",
+    "About me:",
+    v.about || "",
+    "",
+    "Style rules:",
+    ...(v.style || []).map((r) => `- ${r}`),
+    "",
+    "The post idea:",
+    `Type: ${post.type}`,
+    `Hook: ${post.hook}`,
+    `Angle: ${post.angle}`,
+    "Outline:",
+    ...(post.outline || []).map((o) => `- ${o}`),
+    "",
+    "What I've been learning and posting this week (use my notes for real detail and my own observations, don't invent experiences I haven't had):",
+    learned,
+    "",
+    "Give me two versions: a short one (under 150 words) and a longer one (up to 250 words). Then give me 3 alternative hooks.",
+  ].join("\n");
+}
+
+function saveLiDone() { try { localStorage.setItem(LI_KEY, JSON.stringify(state.liDone)); } catch { /* storage unavailable */ } }
+
+function renderLinkedIn() {
+  const el = $("#view-linkedin");
+  const li = state.linkedin;
+  if (!li || !Array.isArray(li.weeks) || !li.weeks.length) {
+    el.innerHTML = `<div class="blankslate"><h2>No LinkedIn ideas yet</h2><p class="muted">They arrive with each month's research drop.</p></div>`;
+    return;
+  }
+  const t = todayKey();
+  const weeks = [...li.weeks].sort((a, b) => a.start.localeCompare(b.start));
+  const cur = weeks.findIndex((w) => t >= w.start && t <= addDays(w.start, 6));
+  el.innerHTML = `
+    <div class="li-head">
+      <div>
+        <h2>LinkedIn ghostwriter</h2>
+        <p class="muted">Three post ideas a week, built from what you're learning. Copy a prompt into Claude and it drafts the post in your voice, using that week's topics and your notes.</p>
+      </div>
+    </div>
+    ${weeks.map((w, wi) => {
+      const end = addDays(w.start, 6);
+      const vids = state.allDays.filter((k) => k >= w.start && k <= end);
+      return `<section class="li-week ${wi === cur ? "now" : ""}" id="week-${esc(w.start)}">
+        <div class="li-week-head">
+          <h3>${esc(fmt(w.start, { day: "numeric", month: "short" }))} to ${esc(fmt(end, { day: "numeric", month: "short", year: "numeric" }))}${wi === cur ? ` <span class="pill ph">This week</span>` : ""}</h3>
+          <div class="li-vids">${vids.map((k) => `<a class="pill" href="#day-${k}" title="${esc(state.days[k]?.title || "")}">${esc(fmt(k, { weekday: "short" }))}${isPosted(k) ? " ✓" : ""}</a>`).join("")}</div>
+        </div>
+        <ol class="li-posts">
+          ${(w.posts || []).map((p, pi) => {
+            const id = `${w.start}-${pi}`;
+            const done = !!state.liDone[id];
+            return `<li class="li-post ${done ? "done" : ""}">
+              <div class="li-meta"><span class="pill">${esc(p.type)}</span>${done ? `<span class="pill ok">Written</span>` : ""}</div>
+              <p class="li-hook">${esc(p.hook)}</p>
+              <p class="li-angle">${esc(p.angle)}</p>
+              <ul class="li-outline">${(p.outline || []).map((o) => `<li>${esc(o)}</li>`).join("")}</ul>
+              <div class="li-actions">
+                <button class="btn primary" data-copy="${wi}:${pi}">Copy writing prompt</button>
+                <button class="btn" data-done="${esc(id)}">${done ? "Mark as not written" : "Mark as written"}</button>
+                <span class="small muted" role="status" data-msg="${wi}:${pi}"></span>
+              </div>
+              <textarea class="li-fallback" data-fallback="${wi}:${pi}" readonly hidden></textarea>
+            </li>`;
+          }).join("")}
+        </ol>
+      </section>`;
+    }).join("")}`;
+
+  el.querySelectorAll("[data-copy]").forEach((b) => b.addEventListener("click", async () => {
+    const [wi, pi] = b.dataset.copy.split(":").map(Number);
+    const text = buildPrompt(weeks[wi].posts[pi], weeks[wi]);
+    const msg = el.querySelector(`[data-msg="${b.dataset.copy}"]`);
+    try {
+      await navigator.clipboard.writeText(text);
+      msg.textContent = "Copied. Paste it into Claude.";
+    } catch {
+      const ta = el.querySelector(`[data-fallback="${b.dataset.copy}"]`);
+      ta.hidden = false; ta.value = text; ta.focus(); ta.select();
+      msg.textContent = "Select all and copy the text below.";
+    }
+  }));
+  el.querySelectorAll("[data-done]").forEach((b) => b.addEventListener("click", () => {
+    const id = b.dataset.done;
+    if (state.liDone[id]) delete state.liDone[id]; else state.liDone[id] = true;
+    saveLiDone();
+    renderLinkedIn();
+  }));
+  if (cur >= 0 && !renderLinkedIn.scrolled) {
+    renderLinkedIn.scrolled = true;
+    document.getElementById(`week-${weeks[cur].start}`)?.scrollIntoView({ block: "start" });
+  }
+}
+
 // ---------- routing ----------
 function render() {
   if (!state.plan) return;
@@ -390,7 +504,7 @@ function render() {
   if (view === "today") { view = "day"; day = clampDay(todayKey()); }
   if (view === "day" && !(day && inRange(day))) { view = "day"; day = clampDay(todayKey()); }
 
-  for (const v of ["day", "month", "year", "roadmap"]) $("#view-" + v).hidden = v !== view;
+  for (const v of ["day", "month", "year", "linkedin", "roadmap"]) $("#view-" + v).hidden = v !== view;
   document.querySelectorAll(".tabs a").forEach((a) => {
     const on = a.dataset.view === view || (a.dataset.view === "today" && view === "day");
     a.classList.toggle("on", on);
@@ -402,6 +516,7 @@ function render() {
     if (!state.viewMonth) state.viewMonth = monthOf(clampDay(todayKey()));
     renderMonth(state.viewMonth);
   } else if (view === "year") renderYear();
+  else if (view === "linkedin") renderLinkedIn();
   else if (view === "roadmap") renderRoadmap();
 }
 
