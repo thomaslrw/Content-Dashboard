@@ -6,7 +6,6 @@
 const isPosted = (k) => entry(k).stage === 4;
 const LOCAL_KEY = "content-dashboard-progress-v1";
 const LI_KEY = "content-dashboard-linkedin-v1";
-const SUPABASE_ESM = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
 
 const $ = (s) => document.querySelector(s);
 const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -95,15 +94,16 @@ function setSync(text, ok) {
 async function initSupabase() {
   const cfg = window.DASHBOARD_CONFIG || {};
   if (!cfg.supabaseUrl || !cfg.supabaseAnonKey) { setSync("Saved on this device", false); return; }
-  try {
-    const { createClient } = await import(SUPABASE_ESM);
-    state.sb = createClient(cfg.supabaseUrl, cfg.supabaseAnonKey);
-  } catch {
-    setSync("Saved on this device", false);
-    return;
-  }
   const btn = $("#sync-btn");
   btn.hidden = false;
+  // supabase-js is bundled in vendor/ so ad blockers and CDNs can't stop it loading.
+  const lib = window.supabase;
+  if (!lib || typeof lib.createClient !== "function") {
+    setSync("Sync unavailable, saved here", false);
+    btn.disabled = true;
+    return;
+  }
+  state.sb = lib.createClient(cfg.supabaseUrl, cfg.supabaseAnonKey);
   const { data } = await state.sb.auth.getSession();
   await onAuth(data.session);
   state.sb.auth.onAuthStateChange((_e, session) => { if ((session?.user?.id || null) !== (state.user?.id || null)) onAuth(session); });
