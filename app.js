@@ -36,6 +36,10 @@ const state = {
   liDone: {},
   sb: null,
   user: null,
+  jobs: [],
+  jobsCloud: null,
+  jobFilter: null,
+  jobEdit: null,
 };
 
 // ---------- storage ----------
@@ -121,6 +125,7 @@ async function onAuth(session) {
     btn.textContent = "Sign out";
     setSync("Syncing", false);
     await loadCloud();
+    await loadJobsCloud();
   } else {
     btn.textContent = "Sign in to sync";
     setSync("Saved on this device", false);
@@ -749,11 +754,227 @@ async function renderFridayNews(k) {
   bindStories(box, items, k, () => render());
 }
 
+// ---------- Jobs: application tracker ----------
+// Saved on this device, and synced to the Supabase "applications" table when signed in.
+const JOBS_KEY = "content-dashboard-jobs-v1";
+const JOB_STATUSES = ["To apply", "Applied", "Interview", "Offer", "Rejected"];
+const JOB_KINDS = ["Startup", "Apprenticeship", "Internship", "Job"];
+const FOLLOW_UP_DAYS = 7;
+const SUGGESTED_JOBS = [
+  { company: "Amazon", role: "Digital and Technology Solutions degree apprenticeship (Level 6)", kind: "Apprenticeship",
+    url: "https://www.findapprenticeship.service.gov.uk/apprenticeships?searchTerm=amazon", deadline: "2027-02-01",
+    notes: "London. Starts 6 Sept 2027. Check the entry requirements on the listing." },
+  { company: "Thales UK", role: "Cyber Security Technologist apprenticeship (Level 4)", kind: "Apprenticeship",
+    url: "https://www.findapprenticeship.service.gov.uk/apprenticeships?searchTerm=cyber", deadline: "2027-02-17",
+    notes: "Crawley. £24,000 a year. Starts 6 Sept 2027." },
+];
+
+function loadJobs() {
+  try { const j = JSON.parse(localStorage.getItem(JOBS_KEY)); return Array.isArray(j) ? j : []; } catch { return []; }
+}
+function saveJobsLocal() {
+  try { localStorage.setItem(JOBS_KEY, JSON.stringify(state.jobs)); } catch { /* storage unavailable */ }
+}
+const newId = () => (crypto.randomUUID ? crypto.randomUUID() : String(Date.now()) + Math.random().toString(16).slice(2));
+
+async function pushJob(job) {
+  if (!state.sb || !state.user || state.jobsCloud === false) return;
+  const { error } = await state.sb.from("applications").upsert(
+    { id: job.id, user_id: state.user.id, data: job, updated_at: new Date().toISOString() }, { onConflict: "id" });
+  setSync(error ? "Sync failed, saved here" : "Synced", !error);
+}
+async function dropJob(id) {
+  if (!state.sb || !state.user || state.jobsCloud === false) return;
+  const { error } = await state.sb.from("applications").delete().eq("id", id);
+  setSync(error ? "Sync failed, saved here" : "Synced", !error);
+}
+
+async function loadJobsCloud() {
+  const { data, error } = await state.sb.from("applications").select("id, data");
+  if (error) { state.jobsCloud = false; return; } // table not created yet: keep working on this device
+  state.jobsCloud = true;
+  const byId = new Map(data.map((r) => [r.id, r.data]));
+  const toPush = [];
+  for (const j of state.jobs) {
+    const c = byId.get(j.id);
+    if (!c || (j.updated || "") > (c.updated || "")) { byId.set(j.id, j); toPush.push(j); }
+  }
+  state.jobs = [...byId.values()];
+  saveJobsLocal();
+  for (const j of toPush) await pushJob(j);
+}
+
+function upsertJob(job) {
+  job.updated = new Date().toISOString();
+  const i = state.jobs.findIndex((j) => j.id === job.id);
+  if (i >= 0) state.jobs[i] = job; else state.jobs.push(job);
+  saveJobsLocal();
+  pushJob(job);
+}
+function removeJob(id) {
+  state.jobs = state.jobs.filter((j) => j.id !== id);
+  saveJobsLocal();
+  dropJob(id);
+}
+function setStatus(job, status) {
+  job.status = status;
+  if (status === "Applied" && !job.applied) {
+    job.applied = todayKey();
+    if (!job.followUp) job.followUp = addDays(job.applied, FOLLOW_UP_DAYS);
+  }
+  upsertJob(job);
+}
+
+const dShort = (k) => (k ? fmt(k, { day: "numeric", month: "short" }) : "");
+const daysTo = (k) => Math.round((parse(k) - parse(todayKey())) / 86400000);
+
+function attentionItems() {
+  const out = [];
+  for (const j of state.jobs) {
+    if (j.status === "To apply" && j.deadline && daysTo(j.deadline) <= 21 && daysTo(j.deadline) >= 0)
+      out.push({ j, when: j.deadline, text: `Apply by ${dShort(j.deadline)} (${daysTo(j.deadline)} days)` });
+    if (j.status === "Applied" && j.followUp && daysTo(j.followUp) <= 0)
+      out.push({ j, when: j.followUp, text: `Follow up (due ${dShort(j.followUp)})` });
+    if (j.status === "Interview" && j.interview && daysTo(j.interview) >= 0 && daysTo(j.interview) <= 7)
+      out.push({ j, when: j.interview, text: `Interview ${dShort(j.interview)}` });
+  }
+  return out.sort((a, b) => a.when.localeCompare(b.when));
+}
+
+function jobForm(j) {
+  const v = (f) => esc(j?.[f] || "");
+  const opts = (list, cur) => list.map((o) => `<option ${o === cur ? "selected" : ""}>${esc(o)}</option>`).join("");
+  return `<form class="card job-form" id="job-form">
+    <h3>${j ? "Edit application" : "Add application"}</h3>
+    <div class="jf-grid">
+      <label>Company<input name="company" required value="${v("company")}"></label>
+      <label>Role<input name="role" required value="${v("role")}"></label>
+      <label>Type<select name="kind">${opts(JOB_KINDS, j?.kind || "Startup")}</select></label>
+      <label>Status<select name="status">${opts(JOB_STATUSES, j?.status || "To apply")}</select></label>
+      <label class="wide">Link<input name="url" type="url" placeholder="https://" value="${v("url")}"></label>
+      <label>Deadline<input name="deadline" type="date" value="${v("deadline")}"></label>
+      <label>Applied on<input name="applied" type="date" value="${v("applied")}"></label>
+      <label>Follow up on<input name="followUp" type="date" value="${v("followUp")}"></label>
+      <label>Interview on<input name="interview" type="date" value="${v("interview")}"></label>
+      <label>Salary<input name="salary" placeholder="e.g. £28k" value="${v("salary")}"></label>
+      <label>Contact<input name="contact" placeholder="Name or email" value="${v("contact")}"></label>
+      <label class="wide">Notes<textarea name="notes" rows="3">${v("notes")}</textarea></label>
+    </div>
+    <div class="row">
+      <button type="button" class="btn ghost" id="job-cancel">Cancel</button>
+      <button type="submit" class="btn primary">${j ? "Save" : "Add"}</button>
+    </div>
+  </form>`;
+}
+
+function jobRow(j) {
+  const url = safeUrl(j.url);
+  const dates = [
+    j.deadline && j.status === "To apply" ? `Deadline ${dShort(j.deadline)}` : "",
+    j.applied ? `Applied ${dShort(j.applied)}` : "",
+    j.followUp && j.status === "Applied" ? `Follow up ${dShort(j.followUp)}` : "",
+    j.interview ? `Interview ${dShort(j.interview)}` : "",
+    j.salary ? esc(j.salary) : "",
+  ].filter(Boolean).join(" · ");
+  return `<li class="job" data-id="${esc(j.id)}">
+    <div class="job-main">
+      <div class="job-t">${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(j.company)}</a>` : esc(j.company)} <span class="pill">${esc(j.kind)}</span></div>
+      <div class="job-r">${esc(j.role)}</div>
+      ${dates ? `<div class="small muted">${dates}</div>` : ""}
+      ${j.contact ? `<div class="small muted">Contact: ${esc(j.contact)}</div>` : ""}
+      ${j.notes ? `<div class="small job-n">${esc(j.notes)}</div>` : ""}
+    </div>
+    <div class="job-side">
+      <select class="job-status st-${esc(j.status.replace(/\s/g, "-").toLowerCase())}" data-status aria-label="Status">${JOB_STATUSES.map((s) => `<option ${s === j.status ? "selected" : ""}>${s}</option>`).join("")}</select>
+      <div class="job-btns"><button class="btn btn-sm" data-edit>Edit</button><button class="btn btn-sm danger" data-del>Delete</button></div>
+    </div>
+  </li>`;
+}
+
+function renderJobs() {
+  const el = $("#view-jobs");
+  const filter = state.jobFilter || "Active";
+  const count = (s) => state.jobs.filter((j) => j.status === s).length;
+  const active = (j) => j.status !== "Rejected";
+  const shown = state.jobs
+    .filter((j) => filter === "All" ? true : filter === "Active" ? active(j) : j.status === filter)
+    .sort((a, b) => JOB_STATUSES.indexOf(a.status) - JOB_STATUSES.indexOf(b.status) || (b.updated || "").localeCompare(a.updated || ""));
+  const attn = attentionItems();
+  const editing = state.jobEdit === "new" ? null : state.jobs.find((j) => j.id === state.jobEdit);
+  el.innerHTML = `
+    <div class="li-head news-head">
+      <div><h2>Job applications</h2><p class="muted">Every role you're going for, what's due, and who to chase.</p></div>
+      <button class="btn primary" id="job-add">Add application</button>
+    </div>
+    ${state.jobsCloud === false && state.user ? `<p class="notice">Applications are only saved on this device until the jobs table is added in Supabase. Run <code>supabase/applications.sql</code> once to sync them.</p>` : ""}
+    <div class="stats job-stats">
+      <div class="stat"><span class="stat-n">${count("To apply")}</span><span class="stat-l">To apply</span></div>
+      <div class="stat"><span class="stat-n">${count("Applied")}</span><span class="stat-l">Applied</span></div>
+      <div class="stat"><span class="stat-n">${count("Interview")}</span><span class="stat-l">Interviews</span></div>
+      <div class="stat"><span class="stat-n">${count("Offer")}</span><span class="stat-l">Offers</span></div>
+    </div>
+    ${state.jobEdit ? jobForm(editing) : ""}
+    ${attn.length ? `<div class="card attn"><h3>Needs attention</h3><ul>${attn.map((a) => `<li><strong>${esc(a.j.company)}</strong> <span class="muted">${esc(a.j.role)}</span><br><span class="small">${esc(a.text)}</span></li>`).join("")}</ul></div>` : ""}
+    <div class="pager job-filter">${["Active", ...JOB_STATUSES, "All"].map((f) => `<button class="btn btn-sm ${f === filter ? "sel" : ""}" data-filter="${f}">${f}</button>`).join("")}</div>
+    ${shown.length ? `<ul class="jobs">${shown.map(jobRow).join("")}</ul>` : `<div class="blankslate">
+      <h3>${state.jobs.length ? "Nothing here" : "No applications yet"}</h3>
+      <p class="muted">${state.jobs.length ? "Try another filter." : "Add your first one, or start with the two London-area apprenticeships we looked at."}</p>
+      ${state.jobs.length ? "" : `<button class="btn" id="job-suggest">Add Amazon and Thales apprenticeships</button>`}
+    </div>`}`;
+
+  $("#job-add").addEventListener("click", () => { state.jobEdit = "new"; renderJobs(); $("#job-form input")?.focus(); });
+  el.querySelectorAll("[data-filter]").forEach((b) => b.addEventListener("click", () => { state.jobFilter = b.dataset.filter; renderJobs(); }));
+  $("#job-suggest")?.addEventListener("click", () => {
+    for (const s of SUGGESTED_JOBS) upsertJob({ id: newId(), status: "To apply", ...s });
+    renderJobs();
+  });
+  const form = $("#job-form");
+  if (form) {
+    $("#job-cancel").addEventListener("click", () => { state.jobEdit = null; renderJobs(); });
+    form.addEventListener("submit", (ev) => {
+      ev.preventDefault();
+      const f = Object.fromEntries(new FormData(form).entries());
+      for (const k of Object.keys(f)) f[k] = f[k].trim();
+      const job = { ...(editing || { id: newId() }), ...f };
+      if (job.status === "Applied" && !job.applied) job.applied = todayKey();
+      if (job.applied && !job.followUp && job.status === "Applied") job.followUp = addDays(job.applied, FOLLOW_UP_DAYS);
+      upsertJob(job);
+      state.jobEdit = null;
+      renderJobs();
+    });
+  }
+  el.querySelectorAll(".job").forEach((li) => {
+    const job = state.jobs.find((j) => j.id === li.dataset.id);
+    li.querySelector("[data-status]").addEventListener("change", (e) => { setStatus(job, e.target.value); renderJobs(); });
+    li.querySelector("[data-edit]").addEventListener("click", () => { state.jobEdit = job.id; renderJobs(); window.scrollTo(0, 0); });
+    li.querySelector("[data-del]").addEventListener("click", (e) => {
+      const b = e.currentTarget;
+      if (b.dataset.confirm) { removeJob(job.id); renderJobs(); return; }
+      b.dataset.confirm = "1"; b.textContent = "Confirm delete";
+      setTimeout(() => { if (b.isConnected) { delete b.dataset.confirm; b.textContent = "Delete"; } }, 3000);
+    });
+  });
+}
+
 // ---------- routing ----------
 function render() {
+  const h = location.hash.slice(1) || "today";
+  const jobs = h === "jobs";
+  $("#content-head").hidden = jobs;
+  document.querySelectorAll(".apps a").forEach((a) => {
+    const on = (a.dataset.app === "jobs") === jobs;
+    a.classList.toggle("on", on);
+    if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+  });
+  if (jobs) {
+    for (const v of ["day", "month", "year", "news", "linkedin", "roadmap"]) $("#view-" + v).hidden = true;
+    $("#view-jobs").hidden = false;
+    renderJobs();
+    return;
+  }
+  $("#view-jobs").hidden = true;
   if (!state.plan) return;
   renderStats();
-  const h = location.hash.slice(1) || "today";
   let view = h;
   let day = null;
   if (h.startsWith("day-")) { day = h.slice(4); view = "day"; }
@@ -782,6 +1003,7 @@ function render() {
 // ---------- start ----------
 (async () => {
   state.progress = loadLocal();
+  state.jobs = loadJobs();
   bindLogin();
   try {
     await loadData();

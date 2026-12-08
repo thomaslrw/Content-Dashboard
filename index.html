@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Content Dashboard</title>
+  <title>Dashboard</title>
   <link rel="icon" type="image/png" href="img/favicon.png?v=__V__">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=__V__">
   <meta name="robots" content="noindex">
@@ -12,32 +12,41 @@
 </head>
 <body>
   <header class="top">
-    <div class="wrap top-row">
-      <div class="brand">
-        <p id="range" class="muted">One video a day</p>
-      </div>
+    <div class="wrap appnav">
+      <nav class="apps" aria-label="Sections">
+        <a href="#today" data-app="content">Content</a>
+        <a href="#jobs" data-app="jobs">Jobs</a>
+      </nav>
       <div class="sync">
         <span id="sync-status" class="chip">Loading</span>
         <button id="sync-btn" class="btn ghost" hidden>Sign in to sync</button>
       </div>
     </div>
 
-    <div class="wrap stats" id="stats">
-      <div class="stat"><span class="stat-n" id="s-day">-</span><span class="stat-l" id="s-day-l">Day</span></div>
-      <div class="stat"><span class="stat-n" id="s-posted">0</span><span class="stat-l">Videos posted</span></div>
-      <div class="stat"><span class="stat-n" id="s-streak">0</span><span class="stat-l">Day streak</span></div>
-      <div class="stat"><span class="stat-n" id="s-pct">0%</span><span class="stat-l">Year complete</span></div>
-    </div>
-    <div class="wrap"><div class="yearbar" aria-hidden="true"><i id="yearbar-fill"></i></div></div>
+    <div id="content-head">
+      <div class="wrap top-row">
+        <div class="brand">
+          <p id="range" class="muted">One video a day</p>
+        </div>
+      </div>
 
-    <nav class="wrap tabs" aria-label="Views">
-      <a href="#today" data-view="today">Today</a>
-      <a href="#month" data-view="month">Month</a>
-      <a href="#year" data-view="year">Year</a>
-      <a href="#news" data-view="news">News</a>
-      <a href="#linkedin" data-view="linkedin">LinkedIn</a>
-      <a href="#roadmap" data-view="roadmap">Roadmap</a>
-    </nav>
+      <div class="wrap stats" id="stats">
+        <div class="stat"><span class="stat-n" id="s-day">-</span><span class="stat-l" id="s-day-l">Day</span></div>
+        <div class="stat"><span class="stat-n" id="s-posted">0</span><span class="stat-l">Videos posted</span></div>
+        <div class="stat"><span class="stat-n" id="s-streak">0</span><span class="stat-l">Day streak</span></div>
+        <div class="stat"><span class="stat-n" id="s-pct">0%</span><span class="stat-l">Year complete</span></div>
+      </div>
+      <div class="wrap"><div class="yearbar" aria-hidden="true"><i id="yearbar-fill"></i></div></div>
+
+      <nav class="wrap tabs" aria-label="Views">
+        <a href="#today" data-view="today">Today</a>
+        <a href="#month" data-view="month">Month</a>
+        <a href="#year" data-view="year">Year</a>
+        <a href="#news" data-view="news">News</a>
+        <a href="#linkedin" data-view="linkedin">LinkedIn</a>
+        <a href="#roadmap" data-view="roadmap">Roadmap</a>
+      </nav>
+    </div>
   </header>
 
   <main class="wrap">
@@ -47,6 +56,7 @@
     <section id="view-news" class="view" hidden></section>
     <section id="view-linkedin" class="view" hidden></section>
     <section id="view-roadmap" class="view" hidden></section>
+    <section id="view-jobs" class="view" hidden></section>
     <p id="load-error" class="notice" hidden></p>
   </main>
 
