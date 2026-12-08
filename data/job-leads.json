@@ -1,136 +1,15 @@
 {
   "updated": "2026-12-08",
-  "filters": "Entry routes into tech and AI: startup roles open to ambitious people without a degree, apprenticeships (Level 3 to 6) and internships. London, Thames Valley or remote UK.",
+  "filters": "Entry routes into tech and AI where the entry requirements have been read and checked: startup roles open without a degree, and apprenticeships that ask for GCSEs only. London, Thames Valley or remote UK.",
   "leads": [
-    {
-      "company": "Mace",
-      "role": "2027 Artificial Intelligence (AI) Solutions Apprenticeship",
-      "kind": "Apprenticeship",
-      "location": "London (Moorgate)",
-      "pay": "",
-      "deadline": "2026-12-24",
-      "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066702",
-      "why": "Hands-on AI, automation and low-code work with responsible AI training. The closest apprenticeship to the AI implementation route."
-    },
-    {
-      "company": "PA Consulting",
-      "role": "2027 Apprentice, Digital (Software Development)",
-      "kind": "Apprenticeship",
-      "location": "London (Victoria)",
-      "pay": "£30,130",
-      "deadline": "2026-12-21",
-      "url": "https://www.paconsulting.com/jobs/2027-apprentice-digital-software-development-london-744000159900154",
-      "why": "Level 6 degree apprenticeship building software for real clients. Starts September 2027. Closes soon."
-    },
-    {
-      "company": "Amazon",
-      "role": "Digital and Technology Solutions degree apprenticeship (Level 6)",
-      "kind": "Apprenticeship",
-      "location": "London",
-      "pay": "",
-      "deadline": "2027-02-01",
-      "url": "https://www.findapprenticeship.service.gov.uk/apprenticeships?searchTerm=amazon%20digital%20and%20technology",
-      "why": "A full degree paid for by Amazon while you work. Starts September 2027."
-    },
-    {
-      "company": "Thales UK",
-      "role": "Cyber Security Technologist apprenticeship (Level 4)",
-      "kind": "Apprenticeship",
-      "location": "Crawley",
-      "pay": "£24,000",
-      "deadline": "2027-02-17",
-      "url": "https://www.findapprenticeship.service.gov.uk/apprenticeships?searchTerm=thales%20cyber",
-      "why": "The cyber route. BreachFlag gives you a real security project to talk about."
-    },
-    {
-      "company": "Pfizer (via Cogent)",
-      "role": "AI and Creative Technology Developer Apprentice",
-      "kind": "Apprenticeship",
-      "location": "Tadworth, Surrey",
-      "pay": "£19,280",
-      "deadline": "2027-03-26",
-      "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066745",
-      "why": "A pod of four apprentices building apps, bots and agents with AI tools. Very close to what you already do."
-    },
-    {
-      "company": "Omnea",
-      "role": "AI Solutions Associate",
-      "kind": "Startup",
-      "location": "London, hybrid",
-      "pay": "£35k to £55k + equity",
-      "deadline": "",
-      "url": "https://jobs.ashbyhq.com/Omnea/d32cb49c-6dfe-4d61-992e-c6304a3e9750",
-      "why": "Exactly the AI implementation route, with a path into solutions roles."
-    },
-    {
-      "company": "Omnea",
-      "role": "Security Associate",
-      "kind": "Startup",
-      "location": "London",
-      "pay": "",
-      "deadline": "",
-      "url": "https://jobs.ashbyhq.com/Omnea/e51f64a9-ef65-4d76-ae9e-5105ce4ee103",
-      "why": "An entry security role at an AI startup. BreachFlag is a strong talking point here."
-    },
-    {
-      "company": "Omnea",
-      "role": "Account Management Associate",
-      "kind": "Startup",
-      "location": "London, hybrid",
-      "pay": "",
-      "deadline": "",
-      "url": "https://jobs.ashbyhq.com/Omnea/29741625-d9c5-45bb-9aa6-3eeb2d116ba1",
-      "why": "Customer-facing associate role, posted 1 December. A common route into solutions work."
-    },
-    {
-      "company": "Planlab",
-      "role": "Customer Success Associate",
-      "kind": "Startup",
-      "location": "London",
-      "pay": "£30k to £50k + equity",
-      "deadline": "",
-      "url": "https://www.planlab.ai/jobs/customer-success-associate",
-      "why": "Early-career role at an 8-person, AI-first seed startup. Hungry generalists wanted."
-    },
-    {
-      "company": "Juicebox",
-      "role": "Product Specialist",
-      "kind": "Startup",
-      "location": "London",
-      "pay": "",
-      "deadline": "",
-      "url": "https://jobs.ashbyhq.com/Juicebox/43694e73-8f15-4343-8dd4-5b0b2ee0a2ac",
-      "why": "AI recruiting startup. Product specialists demo and set up the product for customers."
-    },
-    {
-      "company": "Attio",
-      "role": "Sales Development Representative",
-      "kind": "Startup",
-      "location": "London",
-      "pay": "",
-      "deadline": "",
-      "url": "https://jobs.ashbyhq.com/attio/feec1ac7-9d6d-4925-91cc-7b9b8ce01e58",
-      "why": "Posted 7 December. Sales development is a fast way into a top AI-native startup if you're open to sales."
-    },
-    {
-      "company": "Granola",
-      "role": "Sales Development Representative",
-      "kind": "Startup",
-      "location": "London",
-      "pay": "",
-      "deadline": "",
-      "url": "https://jobs.ashbyhq.com/granola/c22d79fa-718f-46d5-8492-ce210e77b497",
-      "why": "Fast-growing AI notetaker. Same sales route into an AI company."
-    },
-    {
-      "company": "Juicebox",
-      "role": "Sales Development Representative",
-      "kind": "Startup",
-      "location": "London",
-      "pay": "",
-      "deadline": "",
-      "url": "https://jobs.ashbyhq.com/Juicebox/9d7111d6-a010-424e-b5b6-c4bf154576d9",
-      "why": "Posted 20 November. Entry sales role at an AI startup."
-    }
+    { "company": "Medtronic", "role": "Data Technician Apprenticeship (Level 3)", "kind": "Apprenticeship", "location": "Watford (WD18)", "pay": "£27,690", "deadline": "2026-12-10", "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063583", "why": "Best-paid one here and a real data role. Closes in 2 days, and Watford is a long commute.", "checked": "Asks for GCSE English and Maths at 4+, plus Excel, Word and Outlook. No A levels needed." },
+    { "company": "TDM Group", "role": "IT Support Apprentice (Level 3)", "kind": "Apprenticeship", "location": "Hounslow (near Heathrow)", "pay": "£22,000", "deadline": "2026-12-18", "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064819", "why": "A solid first technical role. IT support is a common step into cyber and systems work.", "checked": "Asks for GCSE English and Maths at 4+ only." },
+    { "company": "BlueKong Networks", "role": "Service Delivery Analyst Apprentice (Level 3)", "kind": "Apprenticeship", "location": "Reading (RG7), office only", "pay": "£16,000", "deadline": "2026-12-21", "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064964", "why": "A network engineering company close to home. Lower pay, but a foot in the door.", "checked": "Asks for GCSE English and Maths at 4+. Driving to the office is preferred, not required." },
+    { "company": "Luminor 3", "role": "Level 4 AI and Automation Apprentice", "kind": "Apprenticeship", "location": "Hungerford (RG17)", "pay": "£18,000", "deadline": "2026-12-30", "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000059380", "why": "AI and automation, 10 minutes from Newbury. The closest match to where you want to go.", "checked": "Asks for GCSE English, Maths and 3 more subjects at 4+." },
+    { "company": "Haringey Sixth Form College", "role": "IT Support Apprentice (Level 3)", "kind": "Apprenticeship", "location": "London (N17)", "pay": "£20,189", "deadline": "2027-01-02", "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066905", "why": "A London IT role that builds the basics behind cyber and infrastructure.", "checked": "Asks for GCSE English and Maths at 4+, plus a DBS check and references." },
+    { "company": "Omnea", "role": "Security Associate", "kind": "Startup", "location": "London", "pay": "", "deadline": "", "url": "https://jobs.ashbyhq.com/Omnea/e51f64a9-ef65-4d76-ae9e-5105ce4ee103", "why": "An entry security role at an AI startup, with a path into platform engineering. BreachFlag is a strong talking point.", "checked": "No degree required. Open to people moving into tech from a technical or operational role." },
+    { "company": "Omnea", "role": "Account Management Associate", "kind": "Startup", "location": "London, hybrid", "pay": "", "deadline": "", "url": "https://jobs.ashbyhq.com/Omnea/29741625-d9c5-45bb-9aa6-3eeb2d116ba1", "why": "A customer-facing associate role and a common route into solutions work.", "checked": "Says you don't need sales experience, a technical background or procurement knowledge. No degree required." },
+    { "company": "Attio", "role": "Sales Development Representative", "kind": "Startup", "location": "London, 3+ days in office", "pay": "", "deadline": "", "url": "https://jobs.ashbyhq.com/attio/feec1ac7-9d6d-4925-91cc-7b9b8ce01e58", "why": "Entry into a fast-growing AI-native CRM company, if you're open to a sales start.", "checked": "No degree or years of experience listed. They want ownership, communication and acting on feedback." },
+    { "company": "Omnea", "role": "AI Solutions Associate (stretch)", "kind": "Startup", "location": "London, hybrid", "pay": "£35k to £55k + equity", "deadline": "", "url": "https://jobs.ashbyhq.com/Omnea/d32cb49c-6dfe-4d61-992e-c6304a3e9750", "why": "Exactly the AI implementation route.", "checked": "Stretch: written for graduates and people with up to 3 years post-uni experience, but a degree is not stated as required." }
   ]
 }
