@@ -844,23 +844,32 @@ async function loadLeads() {
 const norm = (u) => (u || "").replace(/[?#].*$/, "").replace(/\/$/, "").toLowerCase();
 const tracked = (l) => state.jobs.some((j) => norm(j.url) === norm(l.url) || (j.company === l.company && j.role === l.role));
 
+const openLeads = () => (state.leads?.leads || []).filter((l) => (!l.deadline || daysTo(l.deadline) >= 0) && !tracked(l) && !(state.hiddenLeads || []).includes(norm(l.url)));
+const comingLeads = () => (state.leads?.coming || []).filter((l) => !tracked(l) && !(state.hiddenLeads || []).includes(norm(l.url)));
+
 function leadsPanel() {
   const all = (state.leads?.leads || []).filter((l) => !l.deadline || daysTo(l.deadline) >= 0);
-  if (!all.length) return "";
-  const fresh = all.filter((l) => !tracked(l) && !(state.hiddenLeads || []).includes(norm(l.url)));
-  const rows = fresh.map((l, i) => `<li class="lead">
+  const soon = state.leads?.coming || [];
+  if (!all.length && !soon.length) return "";
+  const tab = state.leadsTab === "coming" ? "coming" : "open";
+  const fresh = openLeads();
+  const later = comingLeads();
+  const item = (l, i, key) => `<li class="lead">
     <div class="job-main">
       <div class="job-t"><a href="${esc(safeUrl(l.url) || "#")}" target="_blank" rel="noopener">${esc(l.company)}</a> <span class="pill">${esc(l.kind)}</span></div>
       <div class="job-r">${esc(l.role)}</div>
-      <div class="small muted">${[l.location, l.pay, l.deadline ? `Closes ${dShort(l.deadline)} (${daysTo(l.deadline)} days)` : ""].filter(Boolean).map(esc).join(" · ")}</div>
+      <div class="small muted">${[l.location, l.pay, l.opens ? `Opens ${l.opens}` : "", l.deadline ? `Closes ${dShort(l.deadline)} (${daysTo(l.deadline)} days)` : ""].filter(Boolean).map(esc).join(" · ")}</div>
       ${l.why ? `<div class="small job-n">${esc(l.why)}</div>` : ""}
       ${l.checked ? `<div class="small lead-check">${CHECK} ${esc(l.checked)}</div>` : ""}
     </div>
-    <div class="job-side"><button class="btn btn-sm primary" data-lead="${i}">Add to tracker</button><button class="btn btn-sm" data-hide="${i}">Not for me</button></div>
-  </li>`).join("");
+    <div class="job-side"><button class="btn btn-sm primary" data-${key}="${i}">${key === "soon" ? "Track it" : "Add to tracker"}</button><button class="btn btn-sm" data-hide-${key}="${i}">Not for me</button></div>
+  </li>`;
+  const list = tab === "open" ? fresh : later;
+  const empty = tab === "open" ? "You've added or hidden every lead. New ones arrive twice a week." : "Nothing coming up right now. The refresh adds schemes here before they open.";
   return `<details class="card leads" ${state.leadsOpen === false ? "" : "open"}>
-    <summary><strong>Job leads</strong> <span class="muted small">${fresh.length} new · updated ${esc(state.leads.updated ? dShort(state.leads.updated) : "")}</span></summary>
-    ${fresh.length ? `<ul class="jobs">${rows}</ul>` : `<p class="muted small">You've added or hidden every lead. New ones arrive twice a week.</p>`}
+    <summary><strong>Job leads</strong> <span class="muted small">${fresh.length} open · ${later.length} coming up · updated ${esc(state.leads.updated ? dShort(state.leads.updated) : "")}</span></summary>
+    <div class="pager lead-tabs"><button class="btn btn-sm ${tab === "open" ? "sel" : ""}" data-ltab="open">Open now (${fresh.length})</button><button class="btn btn-sm ${tab === "coming" ? "sel" : ""}" data-ltab="coming">Coming up (${later.length})</button></div>
+    ${list.length ? `<ul class="jobs">${list.map((l, i) => item(l, i, tab === "open" ? "lead" : "soon")).join("")}</ul>` : `<p class="muted small">${empty}</p>`}
   </details>`;
 }
 
@@ -945,18 +954,23 @@ function renderJobs() {
       <p class="muted">${state.jobs.length ? "Try another filter." : "Add one yourself, or add a job lead above."}</p>
     </div>`}`;
 
-  const fresh = (state.leads?.leads || []).filter((l) => (!l.deadline || daysTo(l.deadline) >= 0) && !tracked(l) && !(state.hiddenLeads || []).includes(norm(l.url)));
-  el.querySelector(".leads")?.addEventListener("toggle", (e) => { state.leadsOpen = e.target.open; });
-  el.querySelectorAll("[data-lead]").forEach((b) => b.addEventListener("click", () => {
-    const l = fresh[Number(b.dataset.lead)];
-    upsertJob({ id: newId(), status: "To apply", company: l.company, role: l.role, kind: JOB_KINDS.includes(l.kind) ? l.kind : "Job", url: l.url, deadline: l.deadline || "", salary: l.pay || "", notes: [l.location, l.why, l.checked].filter(Boolean).join(". ") });
-    renderJobs();
-  }));
-  el.querySelectorAll("[data-hide]").forEach((b) => b.addEventListener("click", () => {
-    state.hiddenLeads = [...(state.hiddenLeads || []), norm(fresh[Number(b.dataset.hide)].url)];
+  const fresh = openLeads();
+  const later = comingLeads();
+  const hide = (l) => {
+    state.hiddenLeads = [...(state.hiddenLeads || []), norm(l.url)];
     try { localStorage.setItem("content-dashboard-hidden-leads-v1", JSON.stringify(state.hiddenLeads)); } catch { /* storage unavailable */ }
     renderJobs();
-  }));
+  };
+  const track = (l) => {
+    upsertJob({ id: newId(), status: "To apply", company: l.company, role: l.role, kind: JOB_KINDS.includes(l.kind) ? l.kind : "Job", url: l.url, deadline: l.deadline || "", salary: l.pay || "", notes: [l.opens ? `Opens ${l.opens}` : "", l.location, l.why, l.checked].filter(Boolean).join(". ") });
+    renderJobs();
+  };
+  el.querySelector(".leads")?.addEventListener("toggle", (e) => { state.leadsOpen = e.target.open; });
+  el.querySelectorAll("[data-ltab]").forEach((b) => b.addEventListener("click", (e) => { e.preventDefault(); state.leadsTab = b.dataset.ltab; renderJobs(); }));
+  el.querySelectorAll("[data-lead]").forEach((b) => b.addEventListener("click", () => track(fresh[Number(b.dataset.lead)])));
+  el.querySelectorAll("[data-soon]").forEach((b) => b.addEventListener("click", () => track(later[Number(b.dataset.soon)])));
+  el.querySelectorAll("[data-hide-lead]").forEach((b) => b.addEventListener("click", () => hide(fresh[Number(b.dataset.hideLead)])));
+  el.querySelectorAll("[data-hide-soon]").forEach((b) => b.addEventListener("click", () => hide(later[Number(b.dataset.hideSoon)])));
   $("#job-add").addEventListener("click", () => { state.jobEdit = "new"; renderJobs(); $("#job-form input")?.focus(); });
   el.querySelectorAll("[data-filter]").forEach((b) => b.addEventListener("click", () => { state.jobFilter = b.dataset.filter; renderJobs(); }));
   const form = $("#job-form");

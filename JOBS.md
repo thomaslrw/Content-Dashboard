@@ -36,3 +36,7 @@ Skip anything that asks for 2+ years' experience, a degree, high UCAS points or 
 - **Order:** soonest deadline first, then best fit.
 - **Date:** set `updated` to today.
 - **Copy:** no em dashes.
+
+## Coming up
+
+Schemes that are not open yet but fit go in the `coming` array of data/job-leads.json, with an `opens` field (for example "January 2027") instead of a deadline. Requirements must still be checked and written in `checked`. When a scheme opens, move it into `leads` with its real advert link and deadline. Remove it if it opens with requirements the candidate does not meet.

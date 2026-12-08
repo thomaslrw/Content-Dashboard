@@ -14,17 +14,6 @@
    "checked": "Asks for 3 GCSEs at 4+ and Maths and English at 3+. You clear both. No A levels needed."
   },
   {
-   "company": "Reed (for a London law firm)",
-   "role": "ICT Support Technician Apprentice (Level 3 ICT)",
-   "kind": "Apprenticeship",
-   "location": "London (EC1M)",
-   "pay": "£23,000 to £25,000",
-   "deadline": "2026-12-30",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063708",
-   "why": "Good apprentice pay for London, starts 5 January, first-line IT support inside a firm's IT team.",
-   "checked": "Asks for GCSE English and Maths at 4+ only. No A levels needed."
-  },
-  {
    "company": "Medtronic",
    "role": "Data Technician Apprenticeship (Level 3)",
    "kind": "Apprenticeship",
@@ -34,6 +23,17 @@
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063583",
    "why": "Best-paid one here and a real data role. Closes in 2 days, and Watford is a long commute.",
    "checked": "Asks for GCSE English and Maths at 4+, plus Excel, Word and Outlook. No A levels needed."
+  },
+  {
+   "company": "Adams-Morey",
+   "role": "IT Support Apprentice (Level 3 ICT)",
+   "kind": "Apprenticeship",
+   "location": "Southampton (SO16)",
+   "pay": "£16,640 first year",
+   "deadline": "2026-12-11",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064900",
+   "why": "Real IT support role, but Southampton is a long train commute from Newbury. Closes in 3 days.",
+   "checked": "Asks for GCSE English and Maths at 4 only. No A levels needed."
   },
   {
    "company": "TDM Group",
@@ -56,6 +56,28 @@
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064964",
    "why": "A network engineering company close to home. Lower pay, but a foot in the door.",
    "checked": "Asks for GCSE English and Maths at 4+. Driving to the office is preferred, not required."
+  },
+  {
+   "company": "European Electronique",
+   "role": "IT Support Apprentice (Level 3 ICT)",
+   "kind": "Apprenticeship",
+   "location": "Eynsham, Oxfordshire (OX29)",
+   "pay": "£18,000",
+   "deadline": "2026-12-22",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000065636",
+   "why": "IT services company that supplies schools and businesses. Reachable by train to Oxford then bus, roughly 75 to 90 minutes each way without a car.",
+   "checked": "Asks for any 3 GCSEs at 4+ and Maths and English at 3+. No A levels needed."
+  },
+  {
+   "company": "Reed (for a London law firm)",
+   "role": "ICT Support Technician Apprentice (Level 3 ICT)",
+   "kind": "Apprenticeship",
+   "location": "London (EC1M)",
+   "pay": "£23,000 to £25,000",
+   "deadline": "2026-12-30",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063708",
+   "why": "Good apprentice pay for London, starts 5 January, first-line IT support inside a firm's IT team.",
+   "checked": "Asks for GCSE English and Maths at 4+ only. No A levels needed."
   },
   {
    "company": "Luminor 3",
@@ -212,5 +234,27 @@
    "checked": "Stretch: no degree or years listed, but it is extremely competitive. Clearance or the ability to get it is preferred, and coding is a plus."
   }
  ],
- "coming": []
+ "coming": [
+  {
+   "company": "BAE Systems",
+   "role": "Advanced Apprenticeship: Cyber Security or Information Management and Technology (Level 3)",
+   "kind": "Apprenticeship",
+   "opens": "January 2027",
+   "location": "Locations not announced yet",
+   "url": "https://www.baesystems.com/careers/locations/uk/apprentices/advanced.html",
+   "why": "Defence cyber and IT on the tech side. Applications open in January and run to the end of February; apply early. The last cyber intake was in Barrow-in-Furness, so check for a southern site when it opens. Needs security clearance, which usually asks for years of UK residency.",
+   "checked": "Asks for 5 GCSEs at 9-4 including Maths and English, plus a science or technical subject for technical roles. You meet this."
+  },
+  {
+   "company": "Thales",
+   "role": "End User Support Apprentice (Level 3 ICT)",
+   "kind": "Apprenticeship",
+   "opens": "Watch for a southern intake",
+   "location": "Open now in Glasgow and Doncaster only",
+   "pay": "£24,000",
+   "url": "https://www.thalesgroup.com/en/countries/europe/united-kingdom/careers/early-careers",
+   "why": "IT support for a defence company. The 2026 intake ran in Crawley, so a southern intake may open later.",
+   "checked": "Asks for 5 GCSEs at 9-4 including English and Maths. You meet this."
+  }
+ ]
 }
