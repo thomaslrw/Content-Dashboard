@@ -44,3 +44,7 @@ Schemes that are not open yet but fit go in the `coming` array of data/job-leads
 ## Companies to watch
 
 The `watch` array lists employers with no open advert that regularly hire people without a degree into tech roles (big apprenticeship employers, free train-and-place programmes). Each entry has `when` (when they usually hire) and `checked` (the requirements from their last advert). When one of them posts an advert the candidate qualifies for, add it to `leads` and keep the company on the watch list.
+
+## Chance and fit scores
+
+Every lead, coming-up scheme and watch-list company carries `chance` and `fit`, each 1 to 5. `chance` is an honest estimate of the candidate's odds: requirements met comfortably, how competitive the employer is (big brands lower), and whether it is marked stretch. `fit` is how close the role sits to tech, data, AI and cyber (5) versus unrelated office work (1). Never write the candidate's actual grades into any field, since this repo is public.

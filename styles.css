@@ -354,3 +354,8 @@ a.pill:hover { color: var(--accent); text-decoration: none; border-color: var(--
 .ik-interview, .ik-offer { background: #dcfce7; color: #166534; }
 .ik-assessment, .ik-reply { background: #dbeafe; color: #1e40af; }
 .ik-rejection { background: #fee2e2; color: #991b1b; }
+
+.lead-controls { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin: 8px 0 4px; }
+.lead-controls select { margin-left: 4px; font: inherit; padding: 3px 6px; border-radius: 6px; }
+.lead-score { display: flex; gap: 14px; margin: 2px 0; color: var(--muted, #666); }
+.lead-score b { font-weight: 400; letter-spacing: 1px; color: var(--accent, #2563eb); }
