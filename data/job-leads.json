@@ -507,6 +507,32 @@
    "checked": "Degree or equivalent experience. Asks for front desk, scheduling, admin or hospitality experience; lean on your café and showroom work.",
    "chance": 2,
    "fit": 4
+  },
+  {
+   "company": "Sparta Global",
+   "role": "Junior Data Consultant (paid training, then data engineering on client projects)",
+   "kind": "Job",
+   "location": "London (training), then client sites across the UK",
+   "pay": "£25,000 to £26,000",
+   "deadline": null,
+   "url": "https://jobs.ashbyhq.com/sparta-global/80c7b3e9-2e59-4681-877c-cceff1fe4691",
+   "why": "Paid from day one while their academy trains you, then you work as a data engineer or analyst for their clients. The closest thing to the Generation course, but with a salary. Before signing, ask how long the contract is and whether you repay training if you leave early.",
+   "checked": "No degree or A levels asked for. They want some ability in Python and willingness to relocate after training. You meet this once you've done some Python.",
+   "chance": 2,
+   "fit": 5
+  },
+  {
+   "company": "Sparta Global",
+   "role": "Junior DevOps Engineer (paid training)",
+   "kind": "Job",
+   "location": "London (training), then client sites across the UK",
+   "pay": "£25,000 to £26,000",
+   "deadline": null,
+   "url": "https://jobs.ashbyhq.com/sparta-global/13b87153-e352-4f8c-a0b3-e7d5e75b0e3b",
+   "why": "Same paid-academy setup, training you to automate deployments and look after cloud systems. A good backup if the data role fills. You can only really go for one, so pick the data role first.",
+   "checked": "No degree or A levels asked for. Python or similar and willingness to relocate. You meet this once you've done some Python.",
+   "chance": 2,
+   "fit": 4
   }
  ],
  "coming": [
