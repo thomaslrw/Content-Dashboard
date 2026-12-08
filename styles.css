@@ -365,3 +365,12 @@ li.lead + li.lead { border-top: 1px solid var(--border-muted); }
 
 @media (max-width: 560px) { li.lead { flex-direction: column; flex-wrap: nowrap; } li.lead .job-main { flex: none; width: 100%; } li.lead .job-side { width: 100%; justify-content: flex-start; gap: 8px; } .lead-controls label { width: 100%; } .lead-controls select { flex: 1; } }
 li.lead .job-side .btn { min-width: 112px; justify-content: center; }
+
+.switch { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; margin: 0 0 0 auto; font-weight: 400; user-select: none; }
+.switch input { position: absolute; opacity: 0; width: 0; height: 0; }
+.switch-track { display: inline-block; margin-right: 8px; vertical-align: middle; width: 34px; height: 20px; border-radius: 10px; background: var(--border); position: relative; transition: background .15s; flex: none; }
+.switch-track::after { content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,.25); transition: transform .15s; }
+.switch input:checked + .switch-track { background: var(--success, #1a7f37); }
+.switch input:checked + .switch-track::after { transform: translateX(14px); }
+.switch input:focus-visible + .switch-track { outline: 2px solid var(--accent, #2563eb); outline-offset: 2px; }
+@media (max-width: 560px) { .switch { margin-left: 0; width: 100%; } }

@@ -808,6 +808,9 @@ function inboxRow(i) {
     </div>
   </li>`;
 }
+// Generic emails: application received, talent sign-up confirmed, and anything else that needs nothing from you.
+const isGenericInbox = (i) => ["Confirmation", "Registration"].includes(i.kind) || (!INBOX_KINDS.includes(i.kind) || i.kind === "Other") && !i.action;
+const INBOX_HIDE_KEY = "content-dashboard-inbox-hide-generic-v1";
 async function renderInbox() {
   const el = $("#view-inbox");
   if (!state.sb || !state.user) {
@@ -817,7 +820,10 @@ async function renderInbox() {
   }
   if (state.inbox == null) { el.innerHTML = `<p class="muted">Loading your inbox...</p>`; await loadInbox(); }
   const filter = state.inboxFilter || "New";
-  const items = state.inbox || [];
+  if (state.inboxHideGeneric == null) { try { state.inboxHideGeneric = localStorage.getItem(INBOX_HIDE_KEY) === "1"; } catch { state.inboxHideGeneric = false; } }
+  const all = state.inbox || [];
+  const hiddenCount = all.filter((i) => isGenericInbox(i) && !i.done).length;
+  const items = state.inboxHideGeneric ? all.filter((i) => !isGenericInbox(i)) : all;
   const shown = items.filter((i) => filter === "All" ? true : filter === "New" ? !i.done : !i.done && i.action);
   const toAct = items.filter((i) => !i.done && i.action).length;
   el.innerHTML = `
@@ -826,13 +832,15 @@ async function renderInbox() {
       <button class="btn" id="inbox-refresh">Refresh</button>
     </div>
     ${state.inboxMissing ? `<p class="notice">The inbox table isn't set up yet. Run <code>supabase/inbox.sql</code> in Supabase once, plus the private setup line.</p>` : ""}
-    <div class="pager job-filter">${["New", "To do", "All"].map((f) => `<button class="btn btn-sm ${f === filter ? "sel" : ""}" data-ifilter="${f}">${f}${f === "To do" ? ` (${toAct})` : f === "New" ? ` (${items.filter((i) => !i.done).length})` : ""}</button>`).join("")}</div>
+    <div class="pager job-filter">${["New", "To do", "All"].map((f) => `<button class="btn btn-sm ${f === filter ? "sel" : ""}" data-ifilter="${f}">${f}${f === "To do" ? ` (${toAct})` : f === "New" ? ` (${items.filter((i) => !i.done).length})` : ""}</button>`).join("")}
+      <label class="switch small"><input type="checkbox" id="inbox-hide-generic" ${state.inboxHideGeneric ? "checked" : ""}><span class="switch-track"></span>Hide confirmations and sign-ups${state.inboxHideGeneric && hiddenCount ? ` (${hiddenCount} hidden)` : ""}</label></div>
     ${shown.length ? `<ul class="jobs">${shown.map(inboxRow).join("")}</ul>` : `<div class="blankslate"><h3>${items.length ? "All caught up" : "Nothing here yet"}</h3><p class="muted">${items.length ? "New job emails will show up here." : "Job emails appear after the next Gmail check."}</p></div>`}`;
   el.querySelectorAll("[data-ifilter]").forEach((b) => b.addEventListener("click", () => { state.inboxFilter = b.dataset.ifilter; renderInbox(); }));
   el.querySelectorAll("[data-done]").forEach((b) => b.addEventListener("click", () => {
     const it = items.find((i) => i.id === b.dataset.done);
     if (it) setInboxDone(it, !it.done);
   }));
+  $("#inbox-hide-generic").addEventListener("change", (e) => { state.inboxHideGeneric = e.target.checked; try { localStorage.setItem(INBOX_HIDE_KEY, e.target.checked ? "1" : "0"); } catch { /* storage unavailable */ } renderInbox(); });
   $("#inbox-refresh").addEventListener("click", async () => { state.inbox = null; renderInbox(); });
 }
 
