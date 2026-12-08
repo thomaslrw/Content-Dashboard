@@ -11,7 +11,9 @@
    "deadline": "2026-12-09",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000059200",
    "why": "First-line cloud and customer support at a tech firm. Closes tomorrow, so apply today if you want it.",
-   "checked": "Asks for 3 GCSEs at 4+ and Maths and English at 3+. You clear both. No A levels needed."
+   "checked": "Asks for 3 GCSEs at 4+ and Maths and English at 3+. You clear both. No A levels needed.",
+   "chance": 4,
+   "fit": 4
   },
   {
    "company": "Medtronic",
@@ -22,7 +24,9 @@
    "deadline": "2026-12-10",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063583",
    "why": "Best-paid one here and a real data role. Closes in 2 days, and Watford is a long commute.",
-   "checked": "Asks for GCSE English and Maths at 4+, plus Excel, Word and Outlook. No A levels needed."
+   "checked": "Asks for GCSE English and Maths at 4+, plus Excel, Word and Outlook. No A levels needed.",
+   "chance": 3,
+   "fit": 4
   },
   {
    "company": "Adams-Morey",
@@ -33,7 +37,9 @@
    "deadline": "2026-12-11",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064900",
    "why": "Real IT support role, but Southampton is a long train commute from Newbury. Closes in 3 days.",
-   "checked": "Asks for GCSE English and Maths at 4 only. No A levels needed."
+   "checked": "Asks for GCSE English and Maths at 4 only. No A levels needed.",
+   "chance": 4,
+   "fit": 3
   },
   {
    "company": "Arcadis",
@@ -44,7 +50,9 @@
    "deadline": "2026-12-11",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064616",
    "why": "Consulting at a global design and consultancy firm, well paid for an apprenticeship. Closes Friday.",
-   "checked": "Asks for GCSE English and Maths at 4+. You meet this."
+   "checked": "Asks for GCSE English and Maths at 4+. You meet this.",
+   "chance": 2,
+   "fit": 2
   },
   {
    "company": "Arcadis",
@@ -55,7 +63,9 @@
    "deadline": "2026-12-11",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064643",
    "why": "A free degree in project management while you work. Rare for one to need GCSEs only. Closes Friday.",
-   "checked": "Asks for GCSE English and Maths at 4+. You meet this."
+   "checked": "Asks for GCSE English and Maths at 4+. You meet this.",
+   "chance": 2,
+   "fit": 2
   },
   {
    "company": "Disconsulting IT",
@@ -66,7 +76,9 @@
    "deadline": "2026-12-14",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000059905",
    "why": "First and second line support for an IT services firm, plus client meetings. Starts 21 December. Train via Reading then a bus out to Chineham.",
-   "checked": "Asks for 3 GCSEs at 4+, Maths and English at 3+, and a full UK driving licence. You meet all of it."
+   "checked": "Asks for 3 GCSEs at 4+, Maths and English at 3+, and a full UK driving licence. You meet all of it.",
+   "chance": 4,
+   "fit": 3
   },
   {
    "company": "Allianz",
@@ -77,7 +89,9 @@
    "deadline": "2026-12-14",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067317",
    "why": "Insurance underwriting at a global insurer: lots of data, risk and analysis.",
-   "checked": "Asks for GCSE English and Maths at grade 6. You meet both."
+   "checked": "Asks for GCSE English and Maths at grade 6. You meet both.",
+   "chance": 2,
+   "fit": 2
   },
   {
    "company": "TDM Group",
@@ -88,7 +102,9 @@
    "deadline": "2026-12-18",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064819",
    "why": "A solid first technical role. IT support is a common step into cyber and systems work.",
-   "checked": "Asks for GCSE English and Maths at 4+ only."
+   "checked": "Asks for GCSE English and Maths at 4+ only.",
+   "chance": 4,
+   "fit": 3
   },
   {
    "company": "Thalamos",
@@ -99,7 +115,9 @@
    "deadline": "2026-12-18",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066009",
    "why": "Real software product work at a mental health tech company: writing tickets, testing features, running sprints and talking to users. Starts 25 January. One of the best fits on the list.",
-   "checked": "No qualifications listed at all. Only asks for in-person work at least 3 days a week and fit with company values."
+   "checked": "No qualifications listed at all. Only asks for in-person work at least 3 days a week and fit with company values.",
+   "chance": 3,
+   "fit": 5
   },
   {
    "company": "Ofcom",
@@ -110,7 +128,9 @@
    "deadline": "2026-12-18",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063235",
    "why": "HR at the UK regulator for tech, telecoms and online safety.",
-   "checked": "Asks for GCSE English and Maths at 4+. You meet this."
+   "checked": "Asks for GCSE English and Maths at 4+. You meet this.",
+   "chance": 3,
+   "fit": 1
   },
   {
    "company": "BlueKong Networks",
@@ -121,7 +141,9 @@
    "deadline": "2026-12-21",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064964",
    "why": "A network engineering company close to home. Lower pay, but a foot in the door.",
-   "checked": "Asks for GCSE English and Maths at 4+. Driving to the office is preferred, not required."
+   "checked": "Asks for GCSE English and Maths at 4+. Driving to the office is preferred, not required.",
+   "chance": 4,
+   "fit": 3
   },
   {
    "company": "European Electronique",
@@ -132,7 +154,9 @@
    "deadline": "2026-12-22",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000065636",
    "why": "IT services company that supplies schools and businesses. Reachable by train to Oxford then bus, roughly 75 to 90 minutes each way without a car.",
-   "checked": "Asks for any 3 GCSEs at 4+ and Maths and English at 3+. No A levels needed."
+   "checked": "Asks for any 3 GCSEs at 4+ and Maths and English at 3+. No A levels needed.",
+   "chance": 4,
+   "fit": 3
   },
   {
    "company": "Gowling WLG",
@@ -143,7 +167,9 @@
    "deadline": "2026-12-28",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000065341",
    "why": "Research and information work at an international law firm, a good fit for someone who likes digging into things.",
-   "checked": "Asks for GCSE Maths and English at 4+ and a basic DBS check. You meet both."
+   "checked": "Asks for GCSE Maths and English at 4+ and a basic DBS check. You meet both.",
+   "chance": 3,
+   "fit": 2
   },
   {
    "company": "Reed (for a London law firm)",
@@ -154,7 +180,9 @@
    "deadline": "2026-12-30",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063708",
    "why": "Good apprentice pay for London, starts 5 January, first-line IT support inside a firm's IT team.",
-   "checked": "Asks for GCSE English and Maths at 4+ only. No A levels needed."
+   "checked": "Asks for GCSE English and Maths at 4+ only. No A levels needed.",
+   "chance": 3,
+   "fit": 4
   },
   {
    "company": "Luminor 3",
@@ -165,7 +193,9 @@
    "deadline": "2026-12-30",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000059380",
    "why": "AI and automation, 10 minutes from Newbury. The closest match to where you want to go.",
-   "checked": "Asks for GCSE English, Maths and 3 more subjects at 4+."
+   "checked": "Asks for GCSE English, Maths and 3 more subjects at 4+.",
+   "chance": 4,
+   "fit": 5
   },
   {
    "company": "Three Crowns",
@@ -176,7 +206,9 @@
    "deadline": "2026-12-30",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066137",
    "why": "The best-paid apprenticeship on the list, at an international law firm.",
-   "checked": "Asks for GCSE English and Maths at 4+. You meet this."
+   "checked": "Asks for GCSE English and Maths at 4+. You meet this.",
+   "chance": 2,
+   "fit": 1
   },
   {
    "company": "Haringey Sixth Form College",
@@ -187,7 +219,9 @@
    "deadline": "2027-01-02",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066905",
    "why": "A London IT role that builds the basics behind cyber and infrastructure.",
-   "checked": "Asks for GCSE English and Maths at 4+, plus a DBS check and references."
+   "checked": "Asks for GCSE English and Maths at 4+, plus a DBS check and references.",
+   "chance": 4,
+   "fit": 3
   },
   {
    "company": "The Good Shepherd Trust",
@@ -198,7 +232,9 @@
    "deadline": "2027-01-04",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066750",
    "why": "IT support across a group of schools. A long commute, so only worth it if the closer ones don't come off.",
-   "checked": "Asks for GCSE English at 5 and Maths at 4. You meet both."
+   "checked": "Asks for GCSE English at 5 and Maths at 4. You meet both.",
+   "chance": 4,
+   "fit": 3
   },
   {
    "company": "Amazon",
@@ -209,7 +245,9 @@
    "deadline": "2027-02-01",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063269",
    "why": "Marketing inside Amazon's London corporate office. Closes early once filled, so apply soon.",
-   "checked": "Asks for 5 GCSEs at 4+ including Maths and English. You meet this."
+   "checked": "Asks for 5 GCSEs at 4+ including Maths and English. You meet this.",
+   "chance": 2,
+   "fit": 3
   },
   {
    "company": "Amazon",
@@ -220,7 +258,9 @@
    "deadline": "2027-02-01",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063289",
    "why": "Recruiting for one of the biggest tech companies. Closes early once filled.",
-   "checked": "Asks for 5 GCSEs at 4+ including Maths and English. You meet this."
+   "checked": "Asks for 5 GCSEs at 4+ including Maths and English. You meet this.",
+   "chance": 2,
+   "fit": 2
   },
   {
    "company": "Amazon",
@@ -231,7 +271,9 @@
    "deadline": "2027-02-01",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063758",
    "why": "Retail buying and data on the commercial side of Amazon. Closes early once filled.",
-   "checked": "Asks for 5 GCSEs at 4+ including Maths and English. You meet this."
+   "checked": "Asks for 5 GCSEs at 4+ including Maths and English. You meet this.",
+   "chance": 2,
+   "fit": 2
   },
   {
    "company": "Omnea",
@@ -242,7 +284,9 @@
    "deadline": "",
    "url": "https://jobs.ashbyhq.com/Omnea/e51f64a9-ef65-4d76-ae9e-5105ce4ee103",
    "why": "An entry security role at an AI startup, with a path into platform engineering. BreachFlag is a strong talking point.",
-   "checked": "No degree required. Open to people moving into tech from a technical or operational role."
+   "checked": "No degree required. Open to people moving into tech from a technical or operational role.",
+   "chance": 2,
+   "fit": 4
   },
   {
    "company": "Omnea",
@@ -253,7 +297,9 @@
    "deadline": "",
    "url": "https://jobs.ashbyhq.com/Omnea/29741625-d9c5-45bb-9aa6-3eeb2d116ba1",
    "why": "A customer-facing associate role and a common route into solutions work.",
-   "checked": "Says you don't need sales experience, a technical background or procurement knowledge. No degree required."
+   "checked": "Says you don't need sales experience, a technical background or procurement knowledge. No degree required.",
+   "chance": 2,
+   "fit": 3
   },
   {
    "company": "Attio",
@@ -264,7 +310,9 @@
    "deadline": "",
    "url": "https://jobs.ashbyhq.com/attio/feec1ac7-9d6d-4925-91cc-7b9b8ce01e58",
    "why": "Entry into a fast-growing AI-native CRM company, if you're open to a sales start.",
-   "checked": "No degree or years of experience listed. They want ownership, communication and acting on feedback."
+   "checked": "No degree or years of experience listed. They want ownership, communication and acting on feedback.",
+   "chance": 2,
+   "fit": 3
   },
   {
    "company": "AlphaSense",
@@ -275,7 +323,9 @@
    "deadline": "",
    "url": "https://job-boards.greenhouse.io/alphasense/jobs/8961992002",
    "why": "AI market-intelligence platform with full training. A common way in for career changers.",
-   "checked": "Open to people with sales experience or moving from another career or industry. No degree or years required."
+   "checked": "Open to people with sales experience or moving from another career or industry. No degree or years required.",
+   "chance": 3,
+   "fit": 3
   },
   {
    "company": "Pleo",
@@ -286,7 +336,9 @@
    "deadline": "",
    "url": "https://jobs.ashbyhq.com/pleo/53e879fd-10b0-42cf-9647-d623427c9b7a",
    "why": "Fast-growing spend management startup with hybrid and remote options.",
-   "checked": "Asks for previous professional experience in a customer-facing or sales role. No degree required."
+   "checked": "Asks for previous professional experience in a customer-facing or sales role. No degree required.",
+   "chance": 2,
+   "fit": 3
   },
   {
    "company": "Oyster",
@@ -297,7 +349,9 @@
    "deadline": "",
    "url": "https://jobs.ashbyhq.com/oyster/e6ff4ecf-cb05-4ce6-88b5-aee2a98dd449",
    "why": "Fully remote HR-tech startup, so no commute from Newbury.",
-   "checked": "Asks for drive, ownership and a growth mindset. No degree or years of experience listed."
+   "checked": "Asks for drive, ownership and a growth mindset. No degree or years of experience listed.",
+   "chance": 2,
+   "fit": 3
   },
   {
    "company": "Moneybox",
@@ -308,7 +362,9 @@
    "deadline": "",
    "url": "https://jobs.ashbyhq.com/moneybox/c5f478b0-b764-4e70-b047-6a695d0394c7",
    "why": "Customer support at a fast-growing fintech app, remote or 2 days in London.",
-   "checked": "Asks for a driven, personable communicator. No degree or years of experience listed."
+   "checked": "Asks for a driven, personable communicator. No degree or years of experience listed.",
+   "chance": 3,
+   "fit": 3
   },
   {
    "company": "Omnea",
@@ -319,7 +375,9 @@
    "deadline": "",
    "url": "https://jobs.ashbyhq.com/Omnea/d32cb49c-6dfe-4d61-992e-c6304a3e9750",
    "why": "Exactly the AI implementation route.",
-   "checked": "Stretch: written for graduates and people with up to 3 years post-uni experience, but a degree is not stated as required."
+   "checked": "Stretch: written for graduates and people with up to 3 years post-uni experience, but a degree is not stated as required.",
+   "chance": 1,
+   "fit": 5
   },
   {
    "company": "Snyk",
@@ -330,7 +388,9 @@
    "deadline": "",
    "url": "https://jobs.ashbyhq.com/Snyk/852c2e7e-e28b-4ed2-86c5-698bc5829e15",
    "why": "Developer security platform. Implementation plus security is a direct match for BreachFlag.",
-   "checked": "Stretch: asks for 1+ years in a customer-facing technical role, or equivalent hands-on experience. A CS degree is only a nice-to-have."
+   "checked": "Stretch: asks for 1+ years in a customer-facing technical role, or equivalent hands-on experience. A CS degree is only a nice-to-have.",
+   "chance": 1,
+   "fit": 5
   },
   {
    "company": "Ramp",
@@ -341,7 +401,9 @@
    "deadline": "",
    "url": "https://jobs.ashbyhq.com/ramp/0d731586-3626-48fb-9dc5-3061ae5fd240",
    "why": "Well-paid support role at a top fintech, where you build AI tools into the support work.",
-   "checked": "Stretch: no degree required, but they want a track record of hitting support metrics. Shifts include a weekend day."
+   "checked": "Stretch: no degree required, but they want a track record of hitting support metrics. Shifts include a weekend day.",
+   "chance": 1,
+   "fit": 4
   },
   {
    "company": "PostHog",
@@ -352,7 +414,9 @@
    "deadline": "",
    "url": "https://jobs.ashbyhq.com/PostHog/db808740-242e-4a40-ad43-d41f26c049d7",
    "why": "Remote support role where you also ship fixes to the code. Says people came from various backgrounds.",
-   "checked": "Stretch: no degree or years listed, but they want an engineer who happens to do support."
+   "checked": "Stretch: no degree or years listed, but they want an engineer who happens to do support.",
+   "chance": 1,
+   "fit": 5
   },
   {
    "company": "Palantir",
@@ -363,7 +427,9 @@
    "deadline": "",
    "url": "https://jobs.lever.co/palantir/2f3a0a57-8f77-44d2-99c3-18aef115374f",
    "why": "The original AI deployment role, working with government and defence customers.",
-   "checked": "Stretch: no degree or years listed, but it is extremely competitive. Clearance or the ability to get it is preferred, and coding is a plus."
+   "checked": "Stretch: no degree or years listed, but it is extremely competitive. Clearance or the ability to get it is preferred, and coding is a plus.",
+   "chance": 1,
+   "fit": 5
   },
   {
    "company": "Lovable",
@@ -372,7 +438,9 @@
    "location": "London",
    "url": "https://jobs.ashbyhq.com/lovable/cf5c382b-95a1-4c94-b3f4-f1181126bb2b",
    "why": "The AI app builder. They want proof you can find customers, and say a founder or someone who built something that found users counts. BreachFlag and your content are exactly that.",
-   "checked": "No degree or set years asked for. Wants evidence of generating pipeline (founder counts), hands-on AI and automation use, and something you've built."
+   "checked": "No degree or set years asked for. Wants evidence of generating pipeline (founder counts), hands-on AI and automation use, and something you've built.",
+   "chance": 2,
+   "fit": 5
   },
   {
    "company": "Teya",
@@ -381,7 +449,9 @@
    "location": "London, office 4 days a week after training",
    "url": "https://jobs.ashbyhq.com/teya/1afa8e2e-cb66-4b5b-9b73-46cfeb307085",
    "why": "Fintech (card payments for small businesses). Onboarding and supporting merchants, a common first step into tech companies.",
-   "checked": "No degree or set years. Asks for customer-facing experience including phone support; point to your customer-facing jobs."
+   "checked": "No degree or set years. Asks for customer-facing experience including phone support; point to your customer-facing jobs.",
+   "chance": 3,
+   "fit": 3
   },
   {
    "company": "Blockchain.com",
@@ -390,7 +460,9 @@
    "location": "Central London office, 4 days a week",
    "url": "https://job-boards.greenhouse.io/blockchain/jobs/8303692",
    "why": "Working next to the CEO and Chief of Staff at a big crypto company. A front-row seat to how a tech company is run.",
-   "checked": "Says early career is fine and no assistant experience is needed; hospitality or customer service experience is welcome."
+   "checked": "Says early career is fine and no assistant experience is needed; hospitality or customer service experience is welcome.",
+   "chance": 3,
+   "fit": 3
   },
   {
    "company": "Teya",
@@ -399,7 +471,9 @@
    "location": "Central London office, on site",
    "url": "https://jobs.ashbyhq.com/teya/944abc0d-b7bc-4595-b4ea-76e3ee8e1a1c",
    "why": "Supporting the exec team at a fintech, with a path into executive support.",
-   "checked": "No degree or set years. Guest-facing experience is desirable, which you have."
+   "checked": "No degree or set years. Guest-facing experience is desirable, which you have.",
+   "chance": 3,
+   "fit": 2
   },
   {
    "company": "Thought Machine",
@@ -408,7 +482,9 @@
    "location": "Central London office",
    "url": "https://jobs.ashbyhq.com/thought-machine/760f624a-bc02-4cbb-be17-fc925914a3c4",
    "why": "Front of house at a fast-growing banking software company. Includes barista duties.",
-   "checked": "No degree or set years. Asks for great customer service and a strong work ethic."
+   "checked": "No degree or set years. Asks for great customer service and a strong work ethic.",
+   "chance": 4,
+   "fit": 2
   },
   {
    "company": "Palantir",
@@ -417,7 +493,9 @@
    "location": "Central London office, 2 to 3 days a week",
    "url": "https://jobs.lever.co/palantir/a114f925-b5cb-4076-bf68-c77310754aec",
    "why": "Running interviews and candidate experience at Palantir.",
-   "checked": "Asks for 1 year in an admin, operations or support role; point to your showroom office admin work."
+   "checked": "Asks for 1 year in an admin, operations or support role; point to your showroom office admin work.",
+   "chance": 2,
+   "fit": 2
   },
   {
    "company": "Anthropic",
@@ -426,7 +504,9 @@
    "location": "Central London office, full time on site",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498173008",
    "why": "Running the front desk and office day at the company that makes Claude.",
-   "checked": "Degree or equivalent experience. Asks for front desk, scheduling, admin or hospitality experience; lean on your café and showroom work."
+   "checked": "Degree or equivalent experience. Asks for front desk, scheduling, admin or hospitality experience; lean on your café and showroom work.",
+   "chance": 2,
+   "fit": 4
   }
  ],
  "coming": [
@@ -438,7 +518,9 @@
    "location": "Locations not announced yet",
    "url": "https://www.baesystems.com/careers/locations/uk/apprentices/advanced.html",
    "why": "Defence cyber and IT on the tech side. Applications open in January and run to the end of February; apply early. The last cyber intake was in Barrow-in-Furness, so check for a southern site when it opens. Needs security clearance, which usually asks for years of UK residency.",
-   "checked": "Asks for 5 GCSEs at 9-4 including Maths and English, plus a science or technical subject for technical roles. You meet this."
+   "checked": "Asks for 5 GCSEs at 9-4 including Maths and English, plus a science or technical subject for technical roles. You meet this.",
+   "chance": 3,
+   "fit": 4
   },
   {
    "company": "Thales",
@@ -449,7 +531,9 @@
    "pay": "£24,000",
    "url": "https://www.thalesgroup.com/en/countries/europe/united-kingdom/careers/early-careers",
    "why": "IT support for a defence company. The 2026 intake ran in Crawley, so a southern intake may open later.",
-   "checked": "Asks for 5 GCSEs at 9-4 including English and Maths. You meet this."
+   "checked": "Asks for 5 GCSEs at 9-4 including English and Maths. You meet this.",
+   "chance": 3,
+   "fit": 4
   }
  ],
  "watch": [
@@ -461,7 +545,9 @@
    "when": "Adverts went up January to April last year and closed in March and April",
    "url": "https://careers.vodafone.com/uk/apprenticeships/",
    "why": "Its UK headquarters is in Newbury. The Level 4 Network Engineering role sits in a team doing secure networks for government and defence customers.",
-   "checked": "Last Level 4 Network Engineering advert asked for 5 GCSEs including English and Maths at 4+. You meet this. Their Level 6 schemes ask for A levels, so skip those."
+   "checked": "Last Level 4 Network Engineering advert asked for 5 GCSEs including English and Maths at 4+. You meet this. Their Level 6 schemes ask for A levels, so skip those.",
+   "chance": 3,
+   "fit": 4
   },
   {
    "company": "Sky",
@@ -472,7 +558,9 @@
    "when": "Usually opens in late autumn and closes December to January",
    "url": "https://careers.sky.com/earlycareers/apprenticeships",
    "why": "Big tech apprenticeship programme in London. Register interest so you're told the moment 2027 opens.",
-   "checked": "Last adverts asked for 5 GCSEs at 9-4 including English and Maths. You meet this."
+   "checked": "Last adverts asked for 5 GCSEs at 9-4 including English and Maths. You meet this.",
+   "chance": 2,
+   "fit": 4
   },
   {
    "company": "IBM",
@@ -483,7 +571,9 @@
    "when": "Rolling; last intake closed March and April",
    "url": "https://www.ibm.com/uk-en/careers/apprenticeships",
    "why": "Consulting on tech projects for public sector and health clients, 4 days work, 1 day study.",
-   "checked": "Asks for GCSE Maths and English at 4+, completed sixth form, and eligibility for security clearance. You meet the grades. Their degree apprenticeships need 120 UCAS, so skip those."
+   "checked": "Asks for GCSE Maths and English at 4+, completed sixth form, and eligibility for security clearance. You meet the grades. Their degree apprenticeships need 120 UCAS, so skip those.",
+   "chance": 2,
+   "fit": 3
   },
   {
    "company": "BT Group",
@@ -493,7 +583,9 @@
    "when": "Usually opens October to March",
    "url": "https://jobs.bt.com/content/Apprenticeships---BT-Group/",
    "why": "Lots of entry-level tech intakes each year.",
-   "checked": "Varies by role. Past adverts asked for 3 to 5 GCSEs at 4+; the Software Tester role also asked for 2 A levels at C, which you have. Check each advert."
+   "checked": "Varies by role. Past adverts asked for 3 to 5 GCSEs at 4+; the Software Tester role also asked for 2 A levels at C, which you have. Check each advert.",
+   "chance": 3,
+   "fit": 4
   },
   {
    "company": "Microsoft UK",
@@ -503,7 +595,9 @@
    "when": "Usually opens in the autumn for a September start",
    "url": "https://careers.microsoft.com/",
    "why": "Around 125 apprentices at any time, mostly at the Reading campus, which you can reach by train.",
-   "checked": "Varies by role and has not been checked for 2027 yet. Check each advert."
+   "checked": "Varies by role and has not been checked for 2027 yet. Check each advert.",
+   "chance": 2,
+   "fit": 4
   },
   {
    "company": "Generation UK",
@@ -513,7 +607,48 @@
    "when": "Cohorts run through the year",
    "url": "https://uk.generation.org/find-a-career",
    "why": "Free 10 to 12 week training, then they put you forward for interviews with partner employers. Built for people without a degree.",
-   "checked": "Open to over 18s without a university degree. Some cohorts are for London residents only."
+   "checked": "Open to over 18s without a university degree. Some cohorts are for London residents only.",
+   "chance": 4,
+   "fit": 4
+  },
+  {
+   "company": "Transport for London (TfL)",
+   "role": "Technology apprenticeships: IT Solutions Technician, Data Technician, Software Development, Cyber Security, Business Analysis",
+   "kind": "Apprenticeship",
+   "location": "London (Southwark and Westminster), hybrid",
+   "pay": "£22,915 to £28,380 last intake, plus free TfL travel",
+   "when": "2026 intake adverts ran January to March",
+   "url": "https://tfl.gov.uk/corporate/careers/technology-apprenticeships",
+   "why": "Big tech teams behind London's transport. Free travel on the TfL network helps a lot with London costs. You can only apply to one TfL scheme a year, so pick carefully.",
+   "checked": "TfL says most schemes need 2 or more GCSEs; their technology and degree schemes ask for GCSE Maths and English at 4+. You meet this.",
+   "chance": 3,
+   "fit": 4
+  },
+  {
+   "company": "Aviva",
+   "role": "Technology and Change, or Pricing and Underwriting apprenticeships",
+   "kind": "Apprenticeship",
+   "location": "London (City) plus Norwich and York",
+   "pay": "£26,700 last intake",
+   "when": "Last intake opened late February and closed mid March",
+   "url": "https://careers.aviva.co.uk/early-careers/apprenticeships/tech-change/",
+   "why": "The UK's largest insurer. Its Technology and Change pathway says you don't need to have studied or worked in tech. Not every pathway is in London, so check each advert.",
+   "checked": "Last Level 3 adverts asked for GCSE English and Maths at C or 4. You meet this.",
+   "chance": 3,
+   "fit": 3
+  },
+  {
+   "company": "Barclays",
+   "role": "Apprenticeships for GCSE holders (Level 3 or 4)",
+   "kind": "Apprenticeship",
+   "location": "London and other UK offices",
+   "pay": "£25,200",
+   "when": "2027 roles opened in autumn 2026 and close when filled",
+   "url": "https://search.jobs.barclays/apprenticeships",
+   "why": "Permanent job from day one at a major bank. Several Barclays apprenticeships ask for A levels (BCC or BBC), so only the GCSE-level ones fit you; check each advert's requirements before applying.",
+   "checked": "Barclays says its GCSE-level apprenticeships need GCSEs or National 5s only. You meet this, but its higher and degree apprenticeships need A levels you don't have.",
+   "chance": 3,
+   "fit": 2
   }
  ]
 }

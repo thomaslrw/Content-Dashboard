@@ -930,7 +930,31 @@ const openLeads = () => (state.leads?.leads || []).filter((l) => (!l.deadline ||
 const comingLeads = () => (state.leads?.coming || []).filter((l) => !tracked(l) && !(state.hiddenLeads || []).includes(norm(l.url)));
 const watchLeads = () => (state.leads?.watch || []).filter((l) => !tracked(l) && !(state.hiddenLeads || []).includes(norm(l.url)));
 
+// Sorting and filtering for job leads. chance and fit are 1 to 5 estimates set with each lead.
+const LEAD_SORTS = [["soon", "Closing soonest"], ["chance", "Best chance first"], ["fit", "Best fit first"], ["pay", "Highest pay"]];
+const isLondon = (l) => /london|\b(EC|WC)\d|\b(E|N|NW|SE|SW|W)\d{1,2}\b/i.test(l.location || "") && !/^remote/i.test(l.location || "");
+const leadPay = (l) => { const m = String(l.pay || "").replace(/,/g, "").match(/£(\d+)/g); return m ? Math.max(...m.map((x) => Number(x.slice(1)))) : 0; };
+const isApprenticeship = (l) => /apprentic|programme/i.test(l.kind || "");
+function shapeLeads(arr) {
+  const f = state.leadFilter || {};
+  let rows = arr.map((l, i) => [l, i]);
+  if (f.type === "apprenticeship") rows = rows.filter(([l]) => isApprenticeship(l));
+  if (f.type === "job") rows = rows.filter(([l]) => !isApprenticeship(l));
+  if (f.place === "london") rows = rows.filter(([l]) => isLondon(l));
+  if (f.place === "outside") rows = rows.filter(([l]) => !isLondon(l));
+  const s = f.sort || "soon";
+  const by = {
+    soon: (a, b) => (a.deadline || "9999").localeCompare(b.deadline || "9999"),
+    chance: (a, b) => (b.chance || 0) - (a.chance || 0) || (b.fit || 0) - (a.fit || 0),
+    fit: (a, b) => (b.fit || 0) - (a.fit || 0) || (b.chance || 0) - (a.chance || 0),
+    pay: (a, b) => leadPay(b) - leadPay(a),
+  }[s];
+  return rows.sort(([a], [b]) => by(a, b));
+}
+const dots = (n) => "●".repeat(n || 0) + "○".repeat(5 - (n || 0));
+
 function leadsPanel() {
+  if (!state.leadFilter) { try { state.leadFilter = JSON.parse(localStorage.getItem("content-dashboard-lead-filter-v1") || "{}"); } catch { state.leadFilter = {}; } }
   const all = (state.leads?.leads || []).filter((l) => !l.deadline || daysTo(l.deadline) >= 0);
   const soon = state.leads?.coming || [];
   const firms = state.leads?.watch || [];
@@ -943,6 +967,7 @@ function leadsPanel() {
     <div class="job-main">
       <div class="job-t"><a href="${esc(safeUrl(l.url) || "#")}" target="_blank" rel="noopener">${esc(l.company)}</a> <span class="pill">${esc(l.kind)}</span></div>
       <div class="job-r">${esc(l.role)}</div>
+      ${l.chance || l.fit ? `<div class="small lead-score"><span title="My estimate of your chance of getting it">Chance <b>${dots(l.chance)}</b></span><span title="How close it is to your interests in tech, data and AI">Fit <b>${dots(l.fit)}</b></span></div>` : ""}
       <div class="small muted">${[l.location, l.pay, l.opens ? `Opens ${l.opens}` : "", l.deadline ? `Closes ${dShort(l.deadline)} (${daysTo(l.deadline)} days)` : ""].filter(Boolean).map(esc).join(" · ")}</div>
       ${l.why ? `<div class="small job-n">${esc(l.why)}</div>` : ""}
       ${l.when ? `<div class="small muted">Usually hires: ${esc(l.when)}</div>` : ""}
@@ -957,7 +982,12 @@ function leadsPanel() {
     <summary><strong>Job leads</strong> <span class="muted small">${fresh.length} open · ${later.length} coming up · ${watch.length} to watch · updated ${esc(state.leads.updated ? dShort(state.leads.updated) : "")}</span></summary>
     <div class="pager lead-tabs"><button class="btn btn-sm ${tab === "open" ? "sel" : ""}" data-ltab="open">Open now (${fresh.length})</button><button class="btn btn-sm ${tab === "coming" ? "sel" : ""}" data-ltab="coming">Coming up (${later.length})</button><button class="btn btn-sm ${tab === "watch" ? "sel" : ""}" data-ltab="watch">Companies to watch (${watch.length})</button></div>
     ${tab === "watch" ? `<p class="muted small">No open advert right now, but these firms regularly take on people without a degree. Get on their talent lists so you hear first.</p>` : ""}
-    ${list.length ? `<ul class="jobs">${list.map((l, i) => item(l, i, key)).join("")}</ul>` : `<p class="muted small">${empty}</p>`}
+    <div class="lead-controls">
+      <label class="small">Sort <select id="lead-sort">${LEAD_SORTS.map(([v, n]) => `<option value="${v}" ${((state.leadFilter || {}).sort || "soon") === v ? "selected" : ""}>${n}</option>`).join("")}</select></label>
+      <div class="pager">${[["all", "All"], ["apprenticeship", "Apprenticeships"], ["job", "Jobs"]].map(([v, n]) => `<button class="btn btn-sm ${((state.leadFilter || {}).type || "all") === v ? "sel" : ""}" data-ltype="${v}">${n}</button>`).join("")}</div>
+      <div class="pager">${[["all", "Anywhere"], ["london", "London"], ["outside", "Outside London"]].map(([v, n]) => `<button class="btn btn-sm ${((state.leadFilter || {}).place || "all") === v ? "sel" : ""}" data-lplace="${v}">${n}</button>`).join("")}</div>
+    </div>
+    ${(() => { const shown = shapeLeads(list); return shown.length ? `<ul class="jobs">${shown.map(([l, i]) => item(l, i, key)).join("")}</ul>` : `<p class="muted small">${list.length ? "Nothing matches these filters." : empty}</p>`; })()}
   </details>`;
 }
 
@@ -1055,6 +1085,10 @@ function renderJobs() {
     renderJobs();
   };
   el.querySelector(".leads")?.addEventListener("toggle", (e) => { state.leadsOpen = e.target.open; });
+  const setLF = (k, v) => { state.leadFilter = { ...(state.leadFilter || {}), [k]: v }; try { localStorage.setItem("content-dashboard-lead-filter-v1", JSON.stringify(state.leadFilter)); } catch { /* storage unavailable */ } renderJobs(); };
+  el.querySelector("#lead-sort")?.addEventListener("change", (e) => setLF("sort", e.target.value));
+  el.querySelectorAll("[data-ltype]").forEach((b) => b.addEventListener("click", (e) => { e.preventDefault(); setLF("type", b.dataset.ltype); }));
+  el.querySelectorAll("[data-lplace]").forEach((b) => b.addEventListener("click", (e) => { e.preventDefault(); setLF("place", b.dataset.lplace); }));
   el.querySelectorAll("[data-ltab]").forEach((b) => b.addEventListener("click", (e) => { e.preventDefault(); state.leadsTab = b.dataset.ltab; renderJobs(); }));
   el.querySelectorAll("[data-lead]").forEach((b) => b.addEventListener("click", () => track(fresh[Number(b.dataset.lead)])));
   el.querySelectorAll("[data-soon]").forEach((b) => b.addEventListener("click", () => track(later[Number(b.dataset.soon)])));
