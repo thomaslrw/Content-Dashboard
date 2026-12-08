@@ -64,3 +64,7 @@ To run it locally, serve the folder with any static server, e.g. `python3 -m htt
 ## Jobs
 
 The **Jobs** section (switch at the top) tracks job and apprenticeship applications: status, deadlines, follow-ups and interviews, with a "Needs attention" list. Applications save on the device and sync once `supabase/applications.sql` has been run in the Supabase SQL Editor.
+
+## Inbox
+
+Run `supabase/inbox.sql` once in the Supabase SQL editor, then the private one-line `inbox_writer` setup. A scheduled task reads Gmail (read-only) and adds job emails through the `add_inbox_items` function. The writer token is never stored in this repo.
