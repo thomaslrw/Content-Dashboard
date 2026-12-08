@@ -36,6 +36,17 @@
    "checked": "Asks for GCSE English and Maths at 4 only. No A levels needed."
   },
   {
+   "company": "Disconsulting IT",
+   "role": "IT Helpdesk Apprentice (Level 3 ICT)",
+   "kind": "Apprenticeship",
+   "location": "Basingstoke (RG24, Chineham)",
+   "pay": "£19,000",
+   "deadline": "2026-12-14",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000059905",
+   "why": "First and second line support for an IT services firm, plus client meetings. Starts 21 December. Train via Reading then a bus out to Chineham.",
+   "checked": "Asks for 3 GCSEs at 4+, Maths and English at 3+, and a full UK driving licence. You meet all of it."
+  },
+  {
    "company": "TDM Group",
    "role": "IT Support Apprentice (Level 3)",
    "kind": "Apprenticeship",
@@ -45,6 +56,17 @@
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064819",
    "why": "A solid first technical role. IT support is a common step into cyber and systems work.",
    "checked": "Asks for GCSE English and Maths at 4+ only."
+  },
+  {
+   "company": "Thalamos",
+   "role": "Product Owner Apprenticeship (Level 4 Digital Product Manager)",
+   "kind": "Apprenticeship",
+   "location": "London Bridge (SE1), in office 3 days a week",
+   "pay": "£27,000",
+   "deadline": "2026-12-18",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066009",
+   "why": "Real software product work at a mental health tech company: writing tickets, testing features, running sprints and talking to users. Starts 25 January. One of the best fits on the list.",
+   "checked": "No qualifications listed at all. Only asks for in-person work at least 3 days a week and fit with company values."
   },
   {
    "company": "BlueKong Networks",
@@ -232,6 +254,24 @@
    "url": "https://jobs.lever.co/palantir/2f3a0a57-8f77-44d2-99c3-18aef115374f",
    "why": "The original AI deployment role, working with government and defence customers.",
    "checked": "Stretch: no degree or years listed, but it is extremely competitive. Clearance or the ability to get it is preferred, and coding is a plus."
+  },
+  {
+   "company": "Lovable",
+   "role": "Founding Business Development Representative (stretch)",
+   "kind": "Startup",
+   "location": "London",
+   "url": "https://jobs.ashbyhq.com/lovable/cf5c382b-95a1-4c94-b3f4-f1181126bb2b",
+   "why": "The AI app builder. They want proof you can find customers, and say a founder or someone who built something that found users counts. BreachFlag and your content are exactly that.",
+   "checked": "No degree or set years asked for. Wants evidence of generating pipeline (founder counts), hands-on AI and automation use, and something you've built."
+  },
+  {
+   "company": "Teya",
+   "role": "Sales Support Agent",
+   "kind": "Startup",
+   "location": "London, office 4 days a week after training",
+   "url": "https://jobs.ashbyhq.com/teya/1afa8e2e-cb66-4b5b-9b73-46cfeb307085",
+   "why": "Fintech (card payments for small businesses). Onboarding and supporting merchants, a common first step into tech companies.",
+   "checked": "No degree or set years. Asks for customer-facing experience including phone support; point to your customer-facing jobs."
   }
  ],
  "coming": [
@@ -255,6 +295,70 @@
    "url": "https://www.thalesgroup.com/en/countries/europe/united-kingdom/careers/early-careers",
    "why": "IT support for a defence company. The 2026 intake ran in Crawley, so a southern intake may open later.",
    "checked": "Asks for 5 GCSEs at 9-4 including English and Maths. You meet this."
+  }
+ ],
+ "watch": [
+  {
+   "company": "Vodafone (VodafoneThree)",
+   "role": "Level 4 Network Engineering (secure networks), Level 3 Pre-Sales, Level 4 Project and Product Management apprenticeships",
+   "kind": "Apprenticeship",
+   "location": "Newbury HQ, plus Farnborough",
+   "when": "Adverts went up January to April last year and closed in March and April",
+   "url": "https://careers.vodafone.com/uk/apprenticeships/",
+   "why": "Its UK headquarters is in Newbury. The Level 4 Network Engineering role sits in a team doing secure networks for government and defence customers.",
+   "checked": "Last Level 4 Network Engineering advert asked for 5 GCSEs including English and Maths at 4+. You meet this. Their Level 6 schemes ask for A levels, so skip those."
+  },
+  {
+   "company": "Sky",
+   "role": "Software Engineering and Cyber Security apprenticeships",
+   "kind": "Apprenticeship",
+   "location": "Osterley, West London",
+   "pay": "£27,000 last intake",
+   "when": "Usually opens in late autumn and closes December to January",
+   "url": "https://careers.sky.com/earlycareers/apprenticeships",
+   "why": "Big tech apprenticeship programme in London. Register interest so you're told the moment 2027 opens.",
+   "checked": "Last adverts asked for 5 GCSEs at 9-4 including English and Maths. You meet this."
+  },
+  {
+   "company": "IBM",
+   "role": "Junior Management Consultant Apprenticeship (Level 4)",
+   "kind": "Apprenticeship",
+   "location": "London or Hursley (near Winchester)",
+   "pay": "£27,000 last intake",
+   "when": "Rolling; last intake closed March and April",
+   "url": "https://www.ibm.com/uk-en/careers/apprenticeships",
+   "why": "Consulting on tech projects for public sector and health clients, 4 days work, 1 day study.",
+   "checked": "Asks for GCSE Maths and English at 4+, completed sixth form, and eligibility for security clearance. You meet the grades. Their degree apprenticeships need 120 UCAS, so skip those."
+  },
+  {
+   "company": "BT Group",
+   "role": "Level 3 and 4 tech apprenticeships (networks, software testing, business transformation)",
+   "kind": "Apprenticeship",
+   "location": "London and across the UK",
+   "when": "Usually opens October to March",
+   "url": "https://jobs.bt.com/content/Apprenticeships---BT-Group/",
+   "why": "Lots of entry-level tech intakes each year.",
+   "checked": "Varies by role. Past adverts asked for 3 to 5 GCSEs at 4+; the Software Tester role also asked for 2 A levels at C, which you have. Check each advert."
+  },
+  {
+   "company": "Microsoft UK",
+   "role": "Apprenticeships in sales, data and marketing",
+   "kind": "Apprenticeship",
+   "location": "Reading (Thames Valley Park) and London",
+   "when": "Usually opens in the autumn for a September start",
+   "url": "https://careers.microsoft.com/",
+   "why": "Around 125 apprentices at any time, mostly at the Reading campus, which you can reach by train.",
+   "checked": "Varies by role and has not been checked for 2027 yet. Check each advert."
+  },
+  {
+   "company": "Generation UK",
+   "role": "Free IT support, data and cloud bootcamps with job interviews at the end",
+   "kind": "Programme",
+   "location": "Online",
+   "when": "Cohorts run through the year",
+   "url": "https://uk.generation.org/find-a-career",
+   "why": "Free 10 to 12 week training, then they put you forward for interviews with partner employers. Built for people without a degree.",
+   "checked": "Open to over 18s without a university degree. Some cohorts are for London residents only."
   }
  ]
 }
