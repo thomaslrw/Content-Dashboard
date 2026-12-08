@@ -36,6 +36,28 @@
    "checked": "Asks for GCSE English and Maths at 4 only. No A levels needed."
   },
   {
+   "company": "Arcadis",
+   "role": "Apprentice Management Consultant",
+   "kind": "Apprenticeship",
+   "location": "Central London (EC3M, City)",
+   "pay": "£26,300",
+   "deadline": "2026-12-11",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064616",
+   "why": "Consulting at a global design and consultancy firm, well paid for an apprenticeship. Closes Friday.",
+   "checked": "Asks for GCSE English and Maths at 4+. You meet this."
+  },
+  {
+   "company": "Arcadis",
+   "role": "Apprentice Project Manager (degree apprenticeship)",
+   "kind": "Apprenticeship",
+   "location": "Central London (EC3M, City)",
+   "pay": "£26,300",
+   "deadline": "2026-12-11",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064643",
+   "why": "A free degree in project management while you work. Rare for one to need GCSEs only. Closes Friday.",
+   "checked": "Asks for GCSE English and Maths at 4+. You meet this."
+  },
+  {
    "company": "Disconsulting IT",
    "role": "IT Helpdesk Apprentice (Level 3 ICT)",
    "kind": "Apprenticeship",
@@ -45,6 +67,17 @@
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000059905",
    "why": "First and second line support for an IT services firm, plus client meetings. Starts 21 December. Train via Reading then a bus out to Chineham.",
    "checked": "Asks for 3 GCSEs at 4+, Maths and English at 3+, and a full UK driving licence. You meet all of it."
+  },
+  {
+   "company": "Allianz",
+   "role": "Underwriting Apprentice",
+   "kind": "Apprenticeship",
+   "location": "Central London (EC2N, City)",
+   "pay": "Competitive",
+   "deadline": "2026-12-14",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067317",
+   "why": "Insurance underwriting at a global insurer: lots of data, risk and analysis.",
+   "checked": "Asks for GCSE English and Maths at grade 6. You meet both."
   },
   {
    "company": "TDM Group",
@@ -69,6 +102,17 @@
    "checked": "No qualifications listed at all. Only asks for in-person work at least 3 days a week and fit with company values."
   },
   {
+   "company": "Ofcom",
+   "role": "People, Culture and Workplace HR Apprentice (Level 3)",
+   "kind": "Apprenticeship",
+   "location": "Central London (SE1, Southwark)",
+   "pay": "£25,662",
+   "deadline": "2026-12-18",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063235",
+   "why": "HR at the UK regulator for tech, telecoms and online safety.",
+   "checked": "Asks for GCSE English and Maths at 4+. You meet this."
+  },
+  {
    "company": "BlueKong Networks",
    "role": "Service Delivery Analyst Apprentice (Level 3)",
    "kind": "Apprenticeship",
@@ -89,6 +133,17 @@
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000065636",
    "why": "IT services company that supplies schools and businesses. Reachable by train to Oxford then bus, roughly 75 to 90 minutes each way without a car.",
    "checked": "Asks for any 3 GCSEs at 4+ and Maths and English at 3+. No A levels needed."
+  },
+  {
+   "company": "Gowling WLG",
+   "role": "Knowledge, Information and Research Apprentice",
+   "kind": "Apprenticeship",
+   "location": "Central London (SE1, London Bridge)",
+   "pay": "£26,500",
+   "deadline": "2026-12-28",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000065341",
+   "why": "Research and information work at an international law firm, a good fit for someone who likes digging into things.",
+   "checked": "Asks for GCSE Maths and English at 4+ and a basic DBS check. You meet both."
   },
   {
    "company": "Reed (for a London law firm)",
@@ -113,6 +168,17 @@
    "checked": "Asks for GCSE English, Maths and 3 more subjects at 4+."
   },
   {
+   "company": "Three Crowns",
+   "role": "HR Apprentice (Level 3)",
+   "kind": "Apprenticeship",
+   "location": "Central London (EC1M, Farringdon)",
+   "pay": "£30,128",
+   "deadline": "2026-12-30",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066137",
+   "why": "The best-paid apprenticeship on the list, at an international law firm.",
+   "checked": "Asks for GCSE English and Maths at 4+. You meet this."
+  },
+  {
    "company": "Haringey Sixth Form College",
    "role": "IT Support Apprentice (Level 3)",
    "kind": "Apprenticeship",
@@ -132,7 +198,40 @@
    "deadline": "2027-01-04",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066750",
    "why": "IT support across a group of schools. A long commute, so only worth it if the closer ones don't come off.",
-   "checked": "Asks for GCSE English at 5 and Maths at 4. You have English 6 and Maths 7."
+   "checked": "Asks for GCSE English at 5 and Maths at 4. You meet both."
+  },
+  {
+   "company": "Amazon",
+   "role": "Marketing Apprentice (Level 3 multi-channel marketer)",
+   "kind": "Apprenticeship",
+   "location": "Central London, Worship Street (EC2A, Shoreditch)",
+   "pay": "Competitive",
+   "deadline": "2027-02-01",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063269",
+   "why": "Marketing inside Amazon's London corporate office. Closes early once filled, so apply soon.",
+   "checked": "Asks for 5 GCSEs at 4+ including Maths and English. You meet this."
+  },
+  {
+   "company": "Amazon",
+   "role": "Recruitment Apprentice (Level 3 recruiter, 18 months)",
+   "kind": "Apprenticeship",
+   "location": "Central London, Worship Street (EC2A, Shoreditch)",
+   "pay": "Competitive",
+   "deadline": "2027-02-01",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063289",
+   "why": "Recruiting for one of the biggest tech companies. Closes early once filled.",
+   "checked": "Asks for 5 GCSEs at 4+ including Maths and English. You meet this."
+  },
+  {
+   "company": "Amazon",
+   "role": "Buying and Merchandising Apprentice (Level 3)",
+   "kind": "Apprenticeship",
+   "location": "Central London, Worship Street (EC2A, Shoreditch)",
+   "pay": "Competitive",
+   "deadline": "2027-02-01",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063758",
+   "why": "Retail buying and data on the commercial side of Amazon. Closes early once filled.",
+   "checked": "Asks for 5 GCSEs at 4+ including Maths and English. You meet this."
   },
   {
    "company": "Omnea",
@@ -283,6 +382,51 @@
    "url": "https://jobs.ashbyhq.com/teya/1afa8e2e-cb66-4b5b-9b73-46cfeb307085",
    "why": "Fintech (card payments for small businesses). Onboarding and supporting merchants, a common first step into tech companies.",
    "checked": "No degree or set years. Asks for customer-facing experience including phone support; point to your customer-facing jobs."
+  },
+  {
+   "company": "Blockchain.com",
+   "role": "Junior Team Assistant (CEO Office)",
+   "kind": "Startup",
+   "location": "Central London office, 4 days a week",
+   "url": "https://job-boards.greenhouse.io/blockchain/jobs/8303692",
+   "why": "Working next to the CEO and Chief of Staff at a big crypto company. A front-row seat to how a tech company is run.",
+   "checked": "Says early career is fine and no assistant experience is needed; hospitality or customer service experience is welcome."
+  },
+  {
+   "company": "Teya",
+   "role": "Office Assistant",
+   "kind": "Startup",
+   "location": "Central London office, on site",
+   "url": "https://jobs.ashbyhq.com/teya/944abc0d-b7bc-4595-b4ea-76e3ee8e1a1c",
+   "why": "Supporting the exec team at a fintech, with a path into executive support.",
+   "checked": "No degree or set years. Guest-facing experience is desirable, which you have."
+  },
+  {
+   "company": "Thought Machine",
+   "role": "Facilities Assistant",
+   "kind": "Startup",
+   "location": "Central London office",
+   "url": "https://jobs.ashbyhq.com/thought-machine/760f624a-bc02-4cbb-be17-fc925914a3c4",
+   "why": "Front of house at a fast-growing banking software company. Includes barista duties.",
+   "checked": "No degree or set years. Asks for great customer service and a strong work ethic."
+  },
+  {
+   "company": "Palantir",
+   "role": "Talent Coordinator (stretch)",
+   "kind": "Startup",
+   "location": "Central London office, 2 to 3 days a week",
+   "url": "https://jobs.lever.co/palantir/a114f925-b5cb-4076-bf68-c77310754aec",
+   "why": "Running interviews and candidate experience at Palantir.",
+   "checked": "Asks for 1 year in an admin, operations or support role; point to your showroom office admin work."
+  },
+  {
+   "company": "Anthropic",
+   "role": "Office Experience Coordinator (stretch)",
+   "kind": "Startup",
+   "location": "Central London office, full time on site",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498173008",
+   "why": "Running the front desk and office day at the company that makes Claude.",
+   "checked": "Degree or equivalent experience. Asks for front desk, scheduling, admin or hospitality experience; lean on your café and showroom work."
   }
  ],
  "coming": [
