@@ -342,3 +342,5 @@ a.pill:hover { color: var(--accent); text-decoration: none; border-color: var(--
 .leads .jobs { margin-top: 12px; }
 .lead { display: flex; justify-content: space-between; gap: 12px; padding: 12px 16px; flex-wrap: wrap; }
 .lead + .lead { border-top: 1px solid var(--border-muted); }
+.lead-check { margin-top: 6px; color: var(--success); display: flex; gap: 6px; align-items: flex-start; }
+.lead-check svg { flex: none; margin-top: 2px; }

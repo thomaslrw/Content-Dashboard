@@ -22,7 +22,8 @@ Skip anything that asks for 2+ years' experience, a degree, high UCAS points or 
 
 ## Rules
 
-- **Lead format:** `{company, role, kind (Startup|Apprenticeship|Internship|Job), location, pay, deadline (YYYY-MM-DD or ""), url, why}`.
+- **Lead format:** `{company, role, kind (Startup|Apprenticeship|Internship|Job), location, pay, deadline (YYYY-MM-DD or ""), url, why, checked}`.
+- **Entry requirements (most important):** read the full requirements on every advert, including "Essential qualifications" and "Other requirements" on apprenticeship listings. Only include a lead if the candidate meets every essential requirement (the task's own instructions hold the candidate's qualifications). Put what you checked in `checked`, in one short line. If you can't read the requirements, leave the lead out. Mark a role "(stretch)" only when it is aimed higher but has no hard requirement he fails.
 - **`why` line:** one plain-English sentence on why it fits.
 - **Links:** every URL must be the live advert. Open it and check it is still accepting applications.
 - **Keeping the list current:**

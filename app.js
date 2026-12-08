@@ -854,6 +854,7 @@ function leadsPanel() {
       <div class="job-r">${esc(l.role)}</div>
       <div class="small muted">${[l.location, l.pay, l.deadline ? `Closes ${dShort(l.deadline)} (${daysTo(l.deadline)} days)` : ""].filter(Boolean).map(esc).join(" · ")}</div>
       ${l.why ? `<div class="small job-n">${esc(l.why)}</div>` : ""}
+      ${l.checked ? `<div class="small lead-check">${CHECK} ${esc(l.checked)}</div>` : ""}
     </div>
     <div class="job-side"><button class="btn btn-sm primary" data-lead="${i}">Add to tracker</button><button class="btn btn-sm" data-hide="${i}">Not for me</button></div>
   </li>`).join("");
@@ -948,7 +949,7 @@ function renderJobs() {
   el.querySelector(".leads")?.addEventListener("toggle", (e) => { state.leadsOpen = e.target.open; });
   el.querySelectorAll("[data-lead]").forEach((b) => b.addEventListener("click", () => {
     const l = fresh[Number(b.dataset.lead)];
-    upsertJob({ id: newId(), status: "To apply", company: l.company, role: l.role, kind: JOB_KINDS.includes(l.kind) ? l.kind : "Job", url: l.url, deadline: l.deadline || "", salary: l.pay || "", notes: [l.location, l.why].filter(Boolean).join(". ") });
+    upsertJob({ id: newId(), status: "To apply", company: l.company, role: l.role, kind: JOB_KINDS.includes(l.kind) ? l.kind : "Job", url: l.url, deadline: l.deadline || "", salary: l.pay || "", notes: [l.location, l.why, l.checked].filter(Boolean).join(". ") });
     renderJobs();
   }));
   el.querySelectorAll("[data-hide]").forEach((b) => b.addEventListener("click", () => {
