@@ -333,3 +333,12 @@ a.pill:hover { color: var(--accent); text-decoration: none; border-color: var(--
 .jf-grid textarea { margin-top: 0; min-height: 80px; font-weight: 400; }
 .jf-grid input:focus, .jf-grid select:focus { background: var(--bg); border-color: var(--accent); outline: none; box-shadow: inset 0 0 0 1px var(--accent); }
 @media (max-width: 560px) { .jf-grid { grid-template-columns: 1fr; } .job-side { flex-direction: row; align-items: center; width: 100%; justify-content: space-between; } }
+
+.leads { margin: 16px 0 4px; }
+.leads summary { cursor: pointer; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; list-style: none; min-height: 24px; }
+.leads summary::-webkit-details-marker { display: none; }
+.leads summary::before { content: "▸"; color: var(--muted); }
+.leads[open] summary::before { content: "▾"; }
+.leads .jobs { margin-top: 12px; }
+.lead { display: flex; justify-content: space-between; gap: 12px; padding: 12px 16px; flex-wrap: wrap; }
+.lead + .lead { border-top: 1px solid var(--border-muted); }
