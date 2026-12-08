@@ -184,25 +184,32 @@ const dayNumber = (k) => state.allDays.indexOf(k) + 1;
 const inRange = (k) => k >= state.plan.start && k <= state.plan.end;
 const clampDay = (k) => (k < state.plan.start ? state.plan.start : k > state.plan.end ? state.plan.end : k);
 
+// Topics run in order and only move on when one is marked as posted.
+// The video to make is the first topic not yet posted, so a missed day never skips a topic:
+// the calendar date moves on, the topic doesn't.
+const currentKey = () => state.allDays.find((k) => !isPosted(k)) || null;
+const nextKey = (k) => { const i = state.allDays.indexOf(k); return i >= 0 && i < state.allDays.length - 1 ? state.allDays[i + 1] : null; };
+const behindBy = (k) => (k ? Math.max(0, Math.round((parse(todayKey()) - parse(k)) / 864e5)) : 0);
+// When an unposted topic will now go out if you post one a day from today.
+function expectedDate(k) {
+  const c = currentKey();
+  if (!c || isPosted(k)) return null;
+  const base = todayKey() > c ? todayKey() : c;
+  return addDays(base, state.allDays.indexOf(k) - state.allDays.indexOf(c));
+}
+
 // ---------- stats ----------
 function renderStats() {
-  const t = todayKey();
   const total = state.allDays.length;
   const posted = state.allDays.filter((k) => isPosted(k)).length;
-  let streak = 0;
-  let k = isPosted(t) ? t : addDays(t, -1);
-  while (inRange(k) && isPosted(k)) { streak++; k = addDays(k, -1); }
-
-  if (t < state.plan.start) {
-    const n = Math.round((parse(state.plan.start) - parse(t)) / 864e5);
-    $("#s-day").textContent = n; $("#s-day-l").textContent = n === 1 ? "Day until start" : "Days until start";
-  } else if (t > state.plan.end) {
-    $("#s-day").textContent = total; $("#s-day-l").textContent = "Days, finished";
+  const cur = currentKey();
+  if (!cur) {
+    $("#s-day").textContent = total; $("#s-day-l").textContent = "Videos, finished";
   } else {
-    $("#s-day").textContent = dayNumber(t); $("#s-day-l").textContent = `Day of ${total}`;
+    $("#s-day").textContent = dayNumber(cur); $("#s-day-l").textContent = `Next video, of ${total}`;
   }
   $("#s-posted").textContent = posted;
-  $("#s-streak").textContent = streak;
+  $("#s-streak").textContent = behindBy(cur);
   const pct = Math.round((posted / total) * 100);
   $("#s-pct").textContent = pct + "%";
   $("#yearbar-fill").style.width = pct + "%";
@@ -332,12 +339,13 @@ function playbookPanel() {
 function renderToday() {
   const el = $("#view-day");
   const t = todayKey();
-  const postK = inRange(t) ? t : null;
-  const learnK = inRange(addDays(t, 1)) ? addDays(t, 1) : null;
+  const postK = currentKey();
+  const learnK = postK ? nextKey(postK) : null;
+  const late = behindBy(postK);
 
   const postCard = postK ? `
     <section class="card step ${isPosted(postK) ? "complete" : ""}">
-      <div class="step-head"><span class="step-n">1</span><div><h3>Film, edit and post</h3><p class="muted small">Today's video, learned yesterday</p></div></div>
+      <div class="step-head"><span class="step-n">1</span><div><h3>Film, edit and post</h3><p class="muted small">Video ${dayNumber(postK)}${late ? `. Planned for ${esc(shortDate(postK))}, it stays here until you mark it posted` : ". Stays here until you mark it posted"}</p></div></div>
       ${topicHead(postK)}
       ${state.days[postK]?.format === "News" ? `<div id="friday-news" class="friday"><p class="muted small">Loading this week's stories...</p></div>` : filmingCard(postK)}
       <div class="step-body">
@@ -345,11 +353,11 @@ function renderToday() {
         ${actionBtn(postK, "post")}
       </div>
     </section>`
-    : `<section class="card step"><div class="step-head"><span class="step-n">1</span><div><h3>Nothing to post today</h3><p class="muted small">${t < state.plan.start ? "Your first video goes out tomorrow. Learn it below." : "The plan has finished."}</p></div></div></section>`;
+    : `<section class="card step"><div class="step-head"><span class="step-n">1</span><div><h3>All videos posted</h3><p class="muted small">The plan has finished.</p></div></div></section>`;
 
   const learnCard = learnK ? `
     <section class="card step ${isLearned(learnK) ? "complete" : ""}">
-      <div class="step-head"><span class="step-n">2</span><div><h3>Learn for tomorrow</h3><p class="muted small">Posting ${esc(shortDate(learnK))}</p></div></div>
+      <div class="step-head"><span class="step-n">2</span><div><h3>Learn next</h3><p class="muted small">Video ${dayNumber(learnK)}, up after this one is posted</p></div></div>
       ${topicHead(learnK)}
       <h4 class="section-h sub"><span>Learn first</span>${hrs(learnMins(learnK))}</h4>
       ${learnList(learnK)}
@@ -364,7 +372,7 @@ function renderToday() {
   el.innerHTML = `
     <div class="day-head">
       <div>
-        <div class="kicker">Today${postK ? ` · Day ${dayNumber(postK)} of ${state.allDays.length}` : ""}</div>
+        <div class="kicker">Today${postK ? ` · Video ${dayNumber(postK)} of ${state.allDays.length}` : ""}${late ? ` · ${late} ${late === 1 ? "day" : "days"} behind the original dates` : ""}</div>
         <h2>${esc(fmt(t, { weekday: "long", day: "numeric", month: "long" }))}</h2>
       </div>
     </div>
@@ -381,7 +389,7 @@ function renderDay(k) {
   el.innerHTML = `
     <div class="day-head">
       <div>
-        <div class="kicker">Day ${dayNumber(k)} of ${state.allDays.length} · Learn ${esc(shortDate(addDays(k, -1)))} · Post ${esc(shortDate(k))}</div>
+        <div class="kicker">Video ${dayNumber(k)} of ${state.allDays.length} · ${isPosted(k) ? "Posted" : k === currentKey() ? "Up now" : `Now due ${esc(shortDate(expectedDate(k)))}`} · Originally ${esc(shortDate(k))}</div>
         <h2>${esc(fmt(k, { weekday: "long", day: "numeric", month: "long", year: "numeric" }))}</h2>
       </div>
       <div class="pager">
@@ -416,7 +424,7 @@ function renderMonth(m) {
   const statusHtml = ms === "researched" ? `<span class="status researched">Research ready</span>`
     : ms === "topics" ? `<span class="status topics">Topics only</span>`
     : `<span class="status none">Not planned yet</span>`;
-  const t = todayKey();
+  const cur = currentKey();
 
   el.innerHTML = `
     <div class="month-head">
@@ -432,9 +440,9 @@ function renderMonth(m) {
     <ul class="mlist">
       ${days.map((k) => {
         const d = state.days[k] || {};
-        return `<li><a class="mrow ${k === t ? "today" : ""}" href="#day-${k}">
+        return `<li><a class="mrow ${k === cur ? "today" : ""}" href="#day-${k}">
           <span class="d">${esc(fmt(k, { day: "numeric" }))}<small>${esc(fmt(k, { weekday: "short" }))}</small></span>
-          <span><span class="t ${d.title ? "" : "empty"}">${esc(d.title || "Topic coming soon")}</span>${d.format ? `<span class="f">${esc(d.format)}</span>` : ""}</span>
+          <span><span class="t ${d.title ? "" : "empty"}">${esc(d.title || "Topic coming soon")}</span>${d.format ? `<span class="f">${esc(d.format)}</span>` : ""}${k === cur ? `<span class="f">Up now</span>` : !isPosted(k) && expectedDate(k) !== k ? `<span class="f">Now ${esc(shortDate(expectedDate(k)))}</span>` : ""}</span>
           ${isPosted(k) ? `<span class="state done" title="Posted">${CHECK}</span>` : isLearned(k) ? `<span class="state learned" title="Learned, not posted yet"></span>` : `<span class="state" title="Not started"></span>`}
         </a></li>`;
       }).join("")}
@@ -449,7 +457,7 @@ function renderMonth(m) {
 // ---------- year view ----------
 function renderYear() {
   const el = $("#view-year");
-  const t = todayKey();
+  const cur = currentKey();
   const legend = `<span><span class="cell sw"></span>Not started</span><span><span class="cell sw" data-p="1"></span>Learned</span><span><span class="cell sw" data-p="2"></span>Posted</span><span><span class="cell sw has"></span>Topic planned</span>`;
   el.innerHTML = `
     <div class="legend">${legend}</div>
@@ -465,7 +473,7 @@ function renderYear() {
           if (!inRange(k)) return `<span class="cell out"></span>`;
           const d = state.days[k];
           const label = `${fmt(k, { day: "numeric", month: "short" })}: ${d?.title || "Topic coming soon"} (${isPosted(k) ? "posted" : isLearned(k) ? "learned" : "not started"})`;
-          return `<a class="cell ${d?.title ? "has" : ""} ${k === t ? "today" : ""}" data-p="${isPosted(k) ? 2 : isLearned(k) ? 1 : 0}" href="#day-${k}" title="${esc(label)}" aria-label="${esc(label)}"></a>`;
+          return `<a class="cell ${d?.title ? "has" : ""} ${k === cur ? "today" : ""}" data-p="${isPosted(k) ? 2 : isLearned(k) ? 1 : 0}" href="#day-${k}" title="${esc(label)}" aria-label="${esc(label)}"></a>`;
         }));
         return `<div class="ymonth">
           <h3><a href="#month" data-m="${m}">${esc(monthName(m))}</a><span>${posted} posted</span></h3>
@@ -1048,7 +1056,7 @@ function render() {
 
   if (view === "day") today ? renderToday() : renderDay(day);
   else if (view === "month") {
-    if (!state.viewMonth) state.viewMonth = monthOf(clampDay(todayKey()));
+    if (!state.viewMonth) state.viewMonth = monthOf(currentKey() || clampDay(todayKey()));
     renderMonth(state.viewMonth);
   } else if (view === "year") renderYear();
   else if (view === "news") renderNews();
