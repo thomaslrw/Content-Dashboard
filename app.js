@@ -126,7 +126,10 @@ async function onAuth(session) {
     setSync("Syncing", false);
     await loadCloud();
     await loadJobsCloud();
+    loadInbox().then(() => { if (location.hash === "#inbox") renderInbox(); });
   } else {
+    state.inbox = null;
+    updateInboxCount();
     btn.textContent = "Sign in to sync";
     setSync("Saved on this device", false);
   }
@@ -763,6 +766,76 @@ async function renderFridayNews(k) {
   bindStories(box, items, k, () => render());
 }
 
+
+// ---------- Inbox: job emails ----------
+// A scheduled task reads Gmail (read-only) and adds a short summary of every job-related
+// email to the Supabase "inbox_items" table. Only the signed-in owner can read them.
+const INBOX_KINDS = ["Interview", "Offer", "Assessment", "Reply", "Rejection", "Confirmation", "Registration", "Other"];
+async function loadInbox() {
+  if (!state.sb || !state.user) { state.inbox = null; return; }
+  const { data, error } = await state.sb.from("inbox_items").select("*").order("received_at", { ascending: false }).limit(300);
+  state.inboxMissing = !!error;
+  state.inbox = error ? [] : data;
+  updateInboxCount();
+}
+function updateInboxCount() {
+  const n = (state.inbox || []).filter((i) => !i.done).length;
+  const el = $("#inbox-count");
+  if (!el) return;
+  el.hidden = !n;
+  el.textContent = n;
+}
+async function setInboxDone(item, done) {
+  item.done = done;
+  updateInboxCount();
+  renderInbox();
+  const { error } = await state.sb.from("inbox_items").update({ done }).eq("id", item.id);
+  setSync(error ? "Couldn't save, try again" : "Synced", !error);
+}
+function inboxRow(i) {
+  const when = i.received_at ? new Date(i.received_at).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }) : "";
+  const kind = INBOX_KINDS.includes(i.kind) ? i.kind : "Other";
+  return `<li class="inbox-item ${i.done ? "done" : ""}">
+    <div class="job-main">
+      <div class="job-t"><strong>${esc(i.company || i.sender || "Unknown sender")}</strong> <span class="pill ik-${kind.toLowerCase()}">${esc(kind)}</span> <span class="muted small">${esc(when)}</span></div>
+      <div class="job-r">${esc(i.subject || "")}</div>
+      ${i.summary ? `<div class="small job-n">${esc(i.summary)}</div>` : ""}
+      ${i.action ? `<div class="small inbox-action">To do: ${esc(i.action)}${i.due ? ` · by ${esc(dShort(i.due))}` : ""}</div>` : ""}
+    </div>
+    <div class="job-side">
+      ${safeUrl(i.link) ? `<a class="btn btn-sm" href="${esc(i.link)}" target="_blank" rel="noopener">Open email</a>` : ""}
+      <button class="btn btn-sm ${i.done ? "" : "primary"}" data-done="${esc(i.id)}">${i.done ? "Undo" : "Done"}</button>
+    </div>
+  </li>`;
+}
+async function renderInbox() {
+  const el = $("#view-inbox");
+  if (!state.sb || !state.user) {
+    el.innerHTML = `<div class="li-head news-head"><div><h2>Inbox</h2><p class="muted">Every job email in one place: replies, interviews, assessments, confirmations and talent sign-ups.</p></div></div>
+      <p class="notice">Sign in (top right) to see your inbox. Your emails are private to your account and never stored in the website's code.</p>`;
+    return;
+  }
+  if (state.inbox == null) { el.innerHTML = `<p class="muted">Loading your inbox...</p>`; await loadInbox(); }
+  const filter = state.inboxFilter || "New";
+  const items = state.inbox || [];
+  const shown = items.filter((i) => filter === "All" ? true : filter === "New" ? !i.done : !i.done && i.action);
+  const toAct = items.filter((i) => !i.done && i.action).length;
+  el.innerHTML = `
+    <div class="li-head news-head">
+      <div><h2>Inbox</h2><p class="muted">Every job email in one place: replies, interviews, assessments, confirmations and talent sign-ups. Checked in Gmail three times a day.</p></div>
+      <button class="btn" id="inbox-refresh">Refresh</button>
+    </div>
+    ${state.inboxMissing ? `<p class="notice">The inbox table isn't set up yet. Run <code>supabase/inbox.sql</code> in Supabase once, plus the private setup line.</p>` : ""}
+    <div class="pager job-filter">${["New", "To do", "All"].map((f) => `<button class="btn btn-sm ${f === filter ? "sel" : ""}" data-ifilter="${f}">${f}${f === "To do" ? ` (${toAct})` : f === "New" ? ` (${items.filter((i) => !i.done).length})` : ""}</button>`).join("")}</div>
+    ${shown.length ? `<ul class="jobs">${shown.map(inboxRow).join("")}</ul>` : `<div class="blankslate"><h3>${items.length ? "All caught up" : "Nothing here yet"}</h3><p class="muted">${items.length ? "New job emails will show up here." : "Job emails appear after the next Gmail check."}</p></div>`}`;
+  el.querySelectorAll("[data-ifilter]").forEach((b) => b.addEventListener("click", () => { state.inboxFilter = b.dataset.ifilter; renderInbox(); }));
+  el.querySelectorAll("[data-done]").forEach((b) => b.addEventListener("click", () => {
+    const it = items.find((i) => i.id === b.dataset.done);
+    if (it) setInboxDone(it, !it.done);
+  }));
+  $("#inbox-refresh").addEventListener("click", async () => { state.inbox = null; renderInbox(); });
+}
+
 // ---------- Jobs: application tracker ----------
 // Saved on this device, and synced to the Supabase "applications" table when signed in.
 const JOBS_KEY = "content-dashboard-jobs-v1";
@@ -1022,13 +1095,20 @@ function renderJobs() {
 // ---------- routing ----------
 function render() {
   const h = location.hash.slice(1) || "today";
-  const jobs = h === "jobs";
-  $("#content-head").hidden = jobs;
+  const app = h === "jobs" ? "jobs" : h === "inbox" ? "inbox" : "content";
+  const jobs = app === "jobs";
+  $("#content-head").hidden = app !== "content";
   document.querySelectorAll(".apps a").forEach((a) => {
-    const on = (a.dataset.app === "jobs") === jobs;
+    const on = a.dataset.app === app;
     a.classList.toggle("on", on);
     if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
   });
+  $("#view-inbox").hidden = app !== "inbox";
+  if (app === "inbox") {
+    for (const v of ["day", "month", "year", "news", "linkedin", "roadmap", "jobs"]) $("#view-" + v).hidden = true;
+    renderInbox();
+    return;
+  }
   if (jobs) {
     for (const v of ["day", "month", "year", "news", "linkedin", "roadmap"]) $("#view-" + v).hidden = true;
     $("#view-jobs").hidden = false;

@@ -347,3 +347,10 @@ a.pill:hover { color: var(--accent); text-decoration: none; border-color: var(--
 
 .film-apply { border-left: 3px solid var(--accent, #3b82f6); padding-left: 10px; }
 .film-apply p { margin: 4px 0; }
+
+.nav-count { display: inline-block; min-width: 18px; padding: 0 5px; margin-left: 4px; border-radius: 9px; background: var(--accent, #2563eb); color: #fff; font-size: 11px; line-height: 18px; text-align: center; }
+.inbox-item.done { opacity: .55; }
+.inbox-action { margin-top: 4px; font-weight: 600; }
+.ik-interview, .ik-offer { background: #dcfce7; color: #166534; }
+.ik-assessment, .ik-reply { background: #dbeafe; color: #1e40af; }
+.ik-rejection { background: #fee2e2; color: #991b1b; }
