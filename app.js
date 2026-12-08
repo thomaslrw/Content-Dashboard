@@ -312,6 +312,7 @@ function filmingCard(k) {
     ${introBlock(k)}
     ${d.hooks ? `<div class="film-sec"><span class="film-l">Hook options</span><ol class="hooks">${d.hooks.map((h) => `<li>${esc(h)}</li>`).join("")}</ol></div>` : ""}
     ${d.points ? `<div class="film-sec"><span class="film-l">Key points</span><ol>${d.points.map((p) => `<li>${esc(p)}</li>`).join("")}</ol></div>` : ""}
+    ${d.apply ? `<div class="film-sec film-apply"><span class="film-l">Make them do something</span><p><strong>${esc(d.apply.do)}</strong></p>${d.apply.steps?.length ? `<ol>${d.apply.steps.map((s) => `<li>${esc(s)}</li>`).join("")}</ol>` : ""}<p class="muted small">One clear action, said out loud after your points. Information is what they learn, education is what they do next.</p></div>` : ""}
     ${d.cta ? `<div class="film-sec"><span class="film-l">End on</span><p>${esc(d.cta)}</p></div>` : ""}
   </div>`;
 }

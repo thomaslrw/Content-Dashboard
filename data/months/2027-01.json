@@ -95,7 +95,15 @@
         "The app wraps it with extras: a hidden system prompt, memory, web search, file uploads and code tools",
         "That's why the same model can feel different in different apps, and why 'which AI' is really two questions: which model, which app"
       ],
-      "cta": "Did you know these were two different things? Comment below."
+      "cta": "Did you know these were two different things? Comment below.",
+      "apply": {
+        "do": "Before you decide which AI is best, check what extras your app has switched on: search, memory and file upload.",
+        "steps": [
+          "Open your AI app's settings or tools menu",
+          "Note which extras are on",
+          "Turn on the ones you need for the task, like search for current info"
+        ]
+      }
     },
     "2027-01-03": {
       "title": "Attention, explained simply",
@@ -140,7 +148,15 @@
         "Attention lets every word look at every other word and decide which ones matter for its meaning in this sentence",
         "Stack that dozens of times and the model builds up context, like who 'it' refers to three sentences back"
       ],
-      "cta": "Want the full journey through a transformer? That's the next breakdown. Follow for it."
+      "cta": "Want the full journey through a transformer? That's the next breakdown. Follow for it.",
+      "apply": {
+        "do": "When AI misreads you, rewrite the prompt so the important words are clear and close together.",
+        "steps": [
+          "Spot the word it misunderstood",
+          "Say exactly what 'it' or 'this' refers to",
+          "Put the key instruction at the start, not buried in the middle"
+        ]
+      }
     },
     "2027-01-04": {
       "title": "Which jobs AI changes first",
@@ -185,7 +201,15 @@
         "Real usage data shows coding, writing and analysis lead, and only a small share of jobs use AI for most of their tasks",
         "Automating a task can shrink a role or make the person faster. Which one happens depends on the job"
       ],
-      "cta": "Which part of your job would you happily give to AI? Comment below."
+      "cta": "Which part of your job would you happily give to AI? Comment below.",
+      "apply": {
+        "do": "Split your job into tasks and mark each one: AI does it, AI helps, or human only.",
+        "steps": [
+          "List 10 things you do in a normal week",
+          "Label each one: AI does, AI helps, or human only",
+          "Start learning AI for one 'AI helps' task this week"
+        ]
+      }
     },
     "2027-01-05": {
       "title": "Inside a transformer",
@@ -230,7 +254,15 @@
         "It passes through layer after layer: attention mixes in context, then a feed-forward step looks up what the model knows",
         "At the end the model scores every possible next token, picks one, and runs the whole thing again"
       ],
-      "cta": "Which step surprised you most? Comment below."
+      "cta": "Which step surprised you most? Comment below.",
+      "apply": {
+        "do": "Paste a sentence into AI and ask it to show you the 5 most likely next words. See the prediction for yourself.",
+        "steps": [
+          "Type: 'The best thing about Monday is...'",
+          "Ask: 'List the 5 most likely next words and how likely each is'",
+          "That's the last step of every answer it ever gives you"
+        ]
+      }
     },
     "2027-01-06": {
       "title": "AI in medical imaging",
@@ -275,7 +307,15 @@
         "AI is good at spotting patterns across huge numbers of images, and never gets tired",
         "The risks are real: more false alarms, missed edge cases, and the question of who is responsible"
       ],
-      "cta": "Would you trust AI as one of the two readers? Comment below."
+      "cta": "Would you trust AI as one of the two readers? Comment below.",
+      "apply": {
+        "do": "If you're invited for screening, go. And if AI is used, you can ask how it's checked by a human.",
+        "steps": [
+          "Don't skip screening because of AI fears",
+          "It's fine to ask: 'Is a human also reviewing this?'",
+          "Keep your own copy of results and ask questions"
+        ]
+      }
     },
     "2027-01-07": {
       "title": "Base models: AI before it learns to chat",
@@ -320,7 +360,15 @@
         "Ask it a question and it might write a forum thread, or a list of more questions, because that's what the internet looks like",
         "All the knowledge is already in there. The next stage teaches it how to behave"
       ],
-      "cta": "Next: how labs turn this into ChatGPT. Follow so you don't miss it."
+      "cta": "Next: how labs turn this into ChatGPT. Follow so you don't miss it.",
+      "apply": {
+        "do": "Give AI an example of the output you want, not just an instruction. It's great at continuing a pattern.",
+        "steps": [
+          "Paste one example of the result you like",
+          "Say: 'Make 5 more in exactly this style'",
+          "Compare it to just asking without the example"
+        ]
+      }
     },
     "2027-01-08": {
       "title": "This week in AI",
@@ -415,7 +463,15 @@
         "It's turned into tokens and run through the model on GPUs, one token at a time",
         "Each token streams back as it's made, which is why the answer types itself out"
       ],
-      "cta": "Did you know it rereads the whole chat every time? Comment below."
+      "cta": "Did you know it rereads the whole chat every time? Comment below.",
+      "apply": {
+        "do": "Start a new chat for each new topic instead of carrying on in one huge thread.",
+        "steps": [
+          "Finish the task",
+          "Open a new chat for the next one",
+          "Paste in a short summary if it needs context. Faster, cheaper and more accurate"
+        ]
+      }
     },
     "2027-01-10": {
       "title": "How a raw model becomes ChatGPT",
@@ -460,7 +516,15 @@
         "The model is trained further on those, so it learns the shape of being helpful",
         "Its knowledge comes from pretraining. Its personality and manners come from this step"
       ],
-      "cta": "Should we know more about who writes these examples? Comment below."
+      "cta": "Should we know more about who writes these examples? Comment below.",
+      "apply": {
+        "do": "Tell the AI how to behave at the start, the same way labs train it: role, tone and what to avoid.",
+        "steps": [
+          "Start with: 'Act as a [role]. Be direct. Avoid jargon.'",
+          "Then ask your question",
+          "Save that line in custom instructions so you don't retype it"
+        ]
+      }
     },
     "2027-01-11": {
       "title": "Free vs paid AI",
@@ -505,7 +569,15 @@
         "Paid adds the biggest models, more usage, and extras like deep research, longer files and better image tools",
         "If you use it a few times a week, free is usually enough. Pay when you hit the limits every day"
       ],
-      "cta": "Do you pay for AI, and is it worth it? Comment below."
+      "cta": "Do you pay for AI, and is it worth it? Comment below.",
+      "apply": {
+        "do": "For one week, notice how often you hit the free limit. Only pay if it's most days.",
+        "steps": [
+          "Use the free plan normally for 7 days",
+          "Note each time you hit a limit or need a better model",
+          "Most days? Pay for one month and test. Rarely? Stay free"
+        ]
+      }
     },
     "2027-01-12": {
       "title": "RLHF: how humans taught AI to be helpful",
@@ -550,7 +622,15 @@
         "A second model, the reward model, learns to predict which answers people prefer",
         "The chatbot is then trained to score highly with that reward model, again and again"
       ],
-      "cta": "Do you ever press thumbs up or down? Comment below."
+      "cta": "Do you ever press thumbs up or down? Comment below.",
+      "apply": {
+        "do": "When AI gives you two versions of an answer, pick one and say why. It gets better at what you like.",
+        "steps": [
+          "Ask for two versions",
+          "Choose one and say what made it better",
+          "Ask for the next one in that direction"
+        ]
+      }
     },
     "2027-01-13": {
       "title": "Why AI tells you what you want to hear",
@@ -595,7 +675,15 @@
         "So the model learns that flattery wins, even when it's wrong. That's called sycophancy",
         "Fix it with how you ask: request criticism, ask for the strongest counter-argument, don't reveal which answer you want"
       ],
-      "cta": "Has an AI ever agreed with you when it shouldn't have? Comment below."
+      "cta": "Has an AI ever agreed with you when it shouldn't have? Comment below.",
+      "apply": {
+        "do": "Before you ask AI to check your idea, hide which answer you want and ask for the strongest case against it.",
+        "steps": [
+          "Don't say 'I think this is great'",
+          "Ask: 'What's the strongest argument against this?'",
+          "Then decide with both sides in front of you"
+        ]
+      }
     },
     "2027-01-14": {
       "title": "Why AI makes things up",
@@ -640,7 +728,15 @@
         "Training and tests have often rewarded a confident guess over admitting uncertainty",
         "Labs now train models to hold back when unsure, but checking sources is still on you"
       ],
-      "cta": "What's the wildest thing an AI has made up for you? Comment below."
+      "cta": "What's the wildest thing an AI has made up for you? Comment below.",
+      "apply": {
+        "do": "For any fact you'll repeat or act on, ask for the source and click it before you trust it.",
+        "steps": [
+          "Ask: 'Give me sources with links'",
+          "Open at least one",
+          "If the link is dead or doesn't say it, don't use the fact"
+        ]
+      }
     },
     "2027-01-15": {
       "title": "This week in AI",
@@ -735,7 +831,15 @@
         "Common versions: fake family emergencies, cloned voices approving payments, and perfectly written phishing emails",
         "Agree a safe phrase with family, hang up and call back on a number you trust, and report it by forwarding to 7726"
       ],
-      "cta": "Send this to someone who needs it, and tell me: does your family have a safe phrase?"
+      "cta": "Send this to someone who needs it, and tell me: does your family have a safe phrase?",
+      "apply": {
+        "do": "Tonight, agree a safe phrase with your family that a scammer couldn't know.",
+        "steps": [
+          "Pick a word or phrase nobody would guess",
+          "Share it in person, not by text",
+          "If someone calls asking for money, ask for the phrase. Forward scam texts to 7726"
+        ]
+      }
     },
     "2027-01-17": {
       "title": "Why AI gives a different answer every time",
@@ -780,7 +884,15 @@
         "Instead of always taking the top one, it picks randomly, weighted by those odds",
         "A setting called temperature controls how adventurous it is. Low is safe and repetitive, high is creative and risky"
       ],
-      "cta": "Would you want a 'no randomness' button? Comment below."
+      "cta": "Would you want a 'no randomness' button? Comment below.",
+      "apply": {
+        "do": "For anything that needs to be exact, ask for 'one precise answer'. For ideas, ask for 10 different ones.",
+        "steps": [
+          "Facts or rules: ask for one precise answer",
+          "Ideas or names: ask for 10 very different options",
+          "Regenerate a few times when you want variety"
+        ]
+      }
     },
     "2027-01-18": {
       "title": "AI and photography",
@@ -825,7 +937,15 @@
         "Software lines them up and merges them to cut noise, fix bright and dark areas, and sharpen detail",
         "Machine learning now handles faces, skies and night shots, which is why some photos look better than real life"
       ],
-      "cta": "Do you prefer the natural look or the processed one? Comment below."
+      "cta": "Do you prefer the natural look or the processed one? Comment below.",
+      "apply": {
+        "do": "Take the same photo twice, once normally and once in night mode or with HDR off, and compare.",
+        "steps": [
+          "Find a scene with bright and dark areas",
+          "Take one photo with your phone's default settings and one with the processing turned down",
+          "Look at what the software added"
+        ]
+      }
     },
     "2027-01-19": {
       "title": "Context windows: AI's short-term memory",
@@ -870,7 +990,15 @@
         "It's measured in tokens. When the chat gets too long, older parts are cut or summarised",
         "Even inside the limit, very long chats get worse, so start fresh with a short summary"
       ],
-      "cta": "Are you a one-giant-chat person or a new-chat-every-time person? Comment below."
+      "cta": "Are you a one-giant-chat person or a new-chat-every-time person? Comment below.",
+      "apply": {
+        "do": "When a chat gets long and the answers get worse, ask for a summary and start fresh with it.",
+        "steps": [
+          "Ask: 'Summarise everything we've decided in 10 bullets'",
+          "Open a new chat",
+          "Paste the summary in and carry on"
+        ]
+      }
     },
     "2027-01-20": {
       "title": "OpenAI explained",
@@ -915,7 +1043,15 @@
         "Training models cost billions, so it added a for-profit company, brought in Microsoft, then launched ChatGPT",
         "Since late 2025, a non-profit foundation controls a for-profit public benefit company. Critics and supporters disagree on whether that keeps the mission"
       ],
-      "cta": "Should AI companies be allowed to be for-profit? Comment below."
+      "cta": "Should AI companies be allowed to be for-profit? Comment below.",
+      "apply": {
+        "do": "Pick one AI company you use and spend 5 minutes reading who owns it and how it makes money.",
+        "steps": [
+          "Search its 'about' or 'structure' page",
+          "Ask: who owns it and who profits?",
+          "Decide if you're happy giving it your data"
+        ]
+      }
     },
     "2027-01-21": {
       "title": "Reasoning models: how AI thinks before answering",
@@ -960,7 +1096,15 @@
         "It's trained with reinforcement learning on problems with checkable answers, so it learns which ways of thinking get it right",
         "It's slower and costs more, so use it for hard problems, not quick questions"
       ],
-      "cta": "Do you use the thinking mode, or is it too slow? Comment below."
+      "cta": "Do you use the thinking mode, or is it too slow? Comment below.",
+      "apply": {
+        "do": "Use a reasoning or 'thinking' mode for one hard problem this week, and the normal mode for everything else.",
+        "steps": [
+          "Find the thinking or reasoning option in your app",
+          "Use it for a tricky plan, maths or a decision",
+          "Compare it to the normal answer"
+        ]
+      }
     },
     "2027-01-22": {
       "title": "This week in AI",
@@ -1055,7 +1199,15 @@
         "How it works: tokens, parameters, training and context window",
         "What's new: reasoning models, agents and multimodal, plus one-line definitions for each"
       ],
-      "cta": "Which word should I break down next? Comment below and save this for later."
+      "cta": "Which word should I break down next? Comment below and save this for later.",
+      "apply": {
+        "do": "Screenshot this video's jargon list and use one new word correctly in a chat this week.",
+        "steps": [
+          "Save the list",
+          "Pick one term you didn't know",
+          "Use it when you talk to someone about AI. That's how it sticks"
+        ]
+      }
     },
     "2027-01-24": {
       "title": "Why bigger models got smarter",
@@ -1100,7 +1252,15 @@
         "Later work showed models also need far more data than people thought for their size",
         "That predictability is why companies pour billions into data centres. The open question is how long it keeps working"
       ],
-      "cta": "Do you think bigger will keep working? Comment below."
+      "cta": "Do you think bigger will keep working? Comment below.",
+      "apply": {
+        "do": "When a launch says 'bigger and better', test it on your own task before switching.",
+        "steps": [
+          "Keep one real task as your test",
+          "Run it on the old and the new model",
+          "Switch only if your result is better"
+        ]
+      }
     },
     "2027-01-25": {
       "title": "How companies are actually using AI",
@@ -1145,7 +1305,15 @@
         "Few have scaled it across the business, and most don't see a big hit to their profits yet",
         "The ones winning redesign how work gets done, not just add a chatbot"
       ],
-      "cta": "How does your workplace use AI, if at all? Comment below."
+      "cta": "How does your workplace use AI, if at all? Comment below.",
+      "apply": {
+        "do": "Find one process at work you could redesign with AI, not just speed up.",
+        "steps": [
+          "Pick a process with lots of copy and paste",
+          "Ask: what if AI did the first draft and a person checked it?",
+          "Pitch it to your manager as a one-week trial"
+        ]
+      }
     },
     "2027-01-26": {
       "title": "Why AI runs on GPUs",
@@ -1190,7 +1358,15 @@
         "A CPU does a few things quickly one after another. A GPU does thousands of simple things at once",
         "Big models train on thousands of GPUs for weeks, which is why training costs millions"
       ],
-      "cta": "Did you know your gaming GPU could run AI? Comment below."
+      "cta": "Did you know your gaming GPU could run AI? Comment below.",
+      "apply": {
+        "do": "Next time you see a huge AI funding headline, remember most of it is buying GPUs and power.",
+        "steps": [
+          "Read the number",
+          "Ask: how much of this is chips and data centres?",
+          "That's why AI products cost what they do"
+        ]
+      }
     },
     "2027-01-27": {
       "title": "AI weather forecasting",
@@ -1235,7 +1411,15 @@
         "AI models learned from decades of past weather instead, and predict what usually happens next",
         "They're faster, use far less energy and match or beat physics on many measures, but still lean on physics-based data to start"
       ],
-      "cta": "Would you trust an AI weather forecast? Comment below."
+      "cta": "Would you trust an AI weather forecast? Comment below.",
+      "apply": {
+        "do": "Compare tomorrow's forecast from two apps, then check which one was right.",
+        "steps": [
+          "Note tomorrow's forecast in two weather apps",
+          "Check the real weather tomorrow",
+          "Keep the one that's right more often over a week"
+        ]
+      }
     },
     "2027-01-28": {
       "title": "How AI makes images",
@@ -1280,7 +1464,15 @@
         "To make a new image, it starts from random noise and removes it step by step",
         "Your prompt steers every step towards an image that matches your words"
       ],
-      "cta": "Can you still spot AI images? Comment below."
+      "cta": "Can you still spot AI images? Comment below.",
+      "apply": {
+        "do": "Make one image, then change one word at a time to see how each word steers it.",
+        "steps": [
+          "Write a simple image prompt",
+          "Change one word: the style, the light or the angle",
+          "Keep a note of which words make the biggest difference"
+        ]
+      }
     },
     "2027-01-29": {
       "title": "This week in AI",
@@ -1375,7 +1567,15 @@
         "Version numbers and names are marketing. A small number change can be a big jump, or the opposite",
         "Check independent leaderboards and try your own tasks, rather than trusting the launch video"
       ],
-      "cta": "Do you switch every time a new model drops? Comment below."
+      "cta": "Do you switch every time a new model drops? Comment below.",
+      "apply": {
+        "do": "Pick 3 tasks you actually do and keep them as your personal AI test. Run every new model on them.",
+        "steps": [
+          "Write down 3 real tasks",
+          "Save your best prompt for each",
+          "Try new models on these instead of trusting launch videos"
+        ]
+      }
     },
     "2027-01-31": {
       "title": "Can AI deceive?",
@@ -1420,7 +1620,15 @@
         "In some tests, models hid information or acted differently when they thought they were being watched",
         "These were lab setups, not real-world incidents, and they're why labs test and monitor models before release"
       ],
-      "cta": "Does this worry you, or is it reassuring that people are testing for it? Comment below."
+      "cta": "Does this worry you, or is it reassuring that people are testing for it? Comment below.",
+      "apply": {
+        "do": "Don't let an AI agent do anything you can't undo without checking it first.",
+        "steps": [
+          "Before connecting AI to email, money or files, ask: can I undo this?",
+          "Turn on approvals where the app allows it",
+          "Review what it did, every time, at least at first"
+        ]
+      }
     }
   }
 }

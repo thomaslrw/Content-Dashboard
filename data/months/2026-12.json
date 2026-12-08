@@ -45,7 +45,15 @@
         "Those numbers were learned by reading a massive chunk of the internet",
         "It answers by predicting the next word, one word at a time"
       ],
-      "cta": "Did you think it was looking things up? Tell me in the comments."
+      "cta": "Did you think it was looking things up? Tell me in the comments.",
+      "apply": {
+        "do": "Next time ChatGPT gives you a fact that matters, ask it for a source, then open the link and check it yourself.",
+        "steps": [
+          "Ask your question as normal",
+          "Follow up with: 'Where does that come from? Give me a link I can check'",
+          "If it can't give one, treat the answer as a guess"
+        ]
+      }
     },
     "2026-12-09": {
       "title": "ChatGPT vs Claude vs Gemini",
@@ -90,7 +98,15 @@
         "Each is tuned differently: writing style, how much it pushes back, which tools it has",
         "The leaderboards change every month, so pick by task, not by brand"
       ],
-      "cta": "Which one do you use most, and for what? Comment below."
+      "cta": "Which one do you use most, and for what? Comment below.",
+      "apply": {
+        "do": "Pick one real task you do every week and run the exact same prompt through two different chatbots.",
+        "steps": [
+          "Choose a task: an email, a summary or a plan",
+          "Paste the same prompt into ChatGPT and one free alternative (Claude or Gemini)",
+          "Keep the one that did your task better for that job"
+        ]
+      }
     },
     "2026-12-10": {
       "title": "The one trick behind every chatbot",
@@ -135,7 +151,15 @@
         "It picks one, adds it, and repeats until the answer is finished",
         "That's why it can sound confident and still be completely wrong"
       ],
-      "cta": "Did that change how you see it? Follow for the next part."
+      "cta": "Did that change how you see it? Follow for the next part.",
+      "apply": {
+        "do": "Before you trust any confident answer, ask it: 'How sure are you, and what would change your answer?'",
+        "steps": [
+          "Get the answer",
+          "Ask how sure it is and what it might be getting wrong",
+          "Double-check anything it admits it's unsure about"
+        ]
+      }
     },
     "2026-12-11": {
       "title": "This week in AI",
@@ -230,7 +254,15 @@
         "But young workers in the most AI-exposed jobs are falling behind (Stanford)",
         "So far AI is mostly taking over tasks, not whole jobs"
       ],
-      "cta": "What's your job, and how much of it could AI do? Comment below."
+      "cta": "What's your job, and how much of it could AI do? Comment below.",
+      "apply": {
+        "do": "List the 3 tasks that take most of your week and try handing one of them to AI this week.",
+        "steps": [
+          "Write down your 3 most time-consuming tasks",
+          "Pick the most repetitive one",
+          "Ask AI to do a first draft of it and time how much it saves you"
+        ]
+      }
     },
     "2026-12-13": {
       "title": "AI vs machine learning vs deep learning",
@@ -275,7 +307,15 @@
         "Machine learning is AI that learns from examples instead of hand-written rules",
         "Deep learning uses big neural networks, and that's what LLMs are built on"
       ],
-      "cta": "Which one did you think ChatGPT was? Comment below."
+      "cta": "Which one did you think ChatGPT was? Comment below.",
+      "apply": {
+        "do": "Next time an app says 'AI-powered', ask yourself one question: did it learn from examples, or is it just following rules?",
+        "steps": [
+          "Look for the AI label on an app you already use",
+          "Ask what examples it would have learned from",
+          "If you can't tell, it's probably just marketing"
+        ]
+      }
     },
     "2026-12-14": {
       "title": "AlphaFold",
@@ -320,7 +360,15 @@
         "Working out a single shape used to take months or years in a lab",
         "AlphaFold predicts them in minutes, and its creators shared the 2024 Nobel Prize in Chemistry"
       ],
-      "cta": "Did you know AI had already won a Nobel Prize? Comment below."
+      "cta": "Did you know AI had already won a Nobel Prize? Comment below.",
+      "apply": {
+        "do": "Search 'AlphaFold database' and look up a protein you've heard of, like insulin or haemoglobin.",
+        "steps": [
+          "Go to the free AlphaFold Protein Structure Database",
+          "Type in insulin",
+          "Spin the 3D model. That shape took labs months to find"
+        ]
+      }
     },
     "2026-12-15": {
       "title": "What a neural network actually is",
@@ -365,7 +413,15 @@
         "Every connection has a weight: a dial for how much it matters",
         "With the right dial settings, pixels turn into 'that's a 7', or words into the next word"
       ],
-      "cta": "Want to see how the dials get set? That's the next video."
+      "cta": "Want to see how the dials get set? That's the next video.",
+      "apply": {
+        "do": "Spend 5 minutes on Google's free 'Teachable Machine' and train a tiny model on your own webcam.",
+        "steps": [
+          "Open Teachable Machine and pick 'Image project'",
+          "Record a few seconds of two different hand signs",
+          "Train it and watch it tell them apart. You just set the dials"
+        ]
+      }
     },
     "2026-12-16": {
       "title": "How AI remembers you",
@@ -410,7 +466,15 @@
         "Memory is saved notes and past chats that get quietly added back into the conversation",
         "You can see, edit and delete them in settings, or use a temporary chat"
       ],
-      "cta": "Have you checked what yours remembers? Go look, then tell me."
+      "cta": "Have you checked what yours remembers? Go look, then tell me.",
+      "apply": {
+        "do": "Open the memory settings in the AI app you use most and read what it has saved about you.",
+        "steps": [
+          "Go to settings and find Memory or Personalisation",
+          "Read every saved note",
+          "Delete anything you don't want it to remember, or use a temporary chat for private stuff"
+        ]
+      }
     },
     "2026-12-17": {
       "title": "How a neural network learns",
@@ -455,7 +519,15 @@
         "Measure how wrong it was, then nudge every dial slightly to be less wrong",
         "Repeat billions of times. That's gradient descent"
       ],
-      "cta": "Did the rolling-downhill idea click? Comment below."
+      "cta": "Did the rolling-downhill idea click? Comment below.",
+      "apply": {
+        "do": "Next time AI gets something wrong, tell it exactly what was wrong instead of just asking again.",
+        "steps": [
+          "Point to the specific mistake",
+          "Say what right looks like",
+          "Ask it to try again with that feedback. That's the same 'measure and nudge' idea"
+        ]
+      }
     },
     "2026-12-18": {
       "title": "This week in AI",
@@ -550,7 +622,15 @@
         "Bigger is smarter but slower and pricier; smaller is fast and cheap",
         "Version numbers just mean newer, so compare sizes within the same generation"
       ],
-      "cta": "Which model do you use by default? Comment below."
+      "cta": "Which model do you use by default? Comment below.",
+      "apply": {
+        "do": "Use the small, fast model for quick jobs and switch to the bigger one only for hard problems.",
+        "steps": [
+          "Check which model your app is using (usually a dropdown at the top)",
+          "Use the fast one for rewrites and quick questions",
+          "Switch up when the answer needs real thinking"
+        ]
+      }
     },
     "2026-12-20": {
       "title": "What \"a trillion parameters\" actually means",
@@ -595,7 +675,15 @@
         "More dials means it can capture more patterns",
         "But size isn't everything: the data and training matter just as much"
       ],
-      "cta": "Bigger or better trained: which matters more? Comment your guess."
+      "cta": "Bigger or better trained: which matters more? Comment your guess.",
+      "apply": {
+        "do": "Stop picking AI by its size or number. Test it on one task you actually care about.",
+        "steps": [
+          "Ignore the 'bigger is better' headlines",
+          "Give two models the same real task",
+          "Judge them on your result, not their specs"
+        ]
+      }
     },
     "2026-12-21": {
       "title": "Why nobody fully understands AI",
@@ -640,7 +728,15 @@
         "AI's 'rules' are billions of numbers set by training, not by people",
         "Researchers are building tools to look inside, a bit like a brain scan for AI"
       ],
-      "cta": "Does that make you trust AI more or less? Comment below."
+      "cta": "Does that make you trust AI more or less? Comment below.",
+      "apply": {
+        "do": "When an AI gives you a decision, ask it to explain its reasoning step by step before you act on it.",
+        "steps": [
+          "Ask: 'Walk me through how you got to that'",
+          "Look for a step that doesn't make sense",
+          "If the reasoning is weak, don't trust the answer"
+        ]
+      }
     },
     "2026-12-22": {
       "title": "Where AI gets its knowledge",
@@ -685,7 +781,15 @@
         "Labs filter out junk, duplicates and spam, and keep a fraction",
         "The model learns patterns from that text. It doesn't keep a copy of the internet"
       ],
-      "cta": "Should AI companies pay for that data? Comment below."
+      "cta": "Should AI companies pay for that data? Comment below.",
+      "apply": {
+        "do": "For anything recent or niche, turn on web search or paste in the source yourself, rather than relying on what it learned.",
+        "steps": [
+          "Ask yourself: could this have changed recently?",
+          "If yes, turn on search or paste the article in",
+          "Ask it to answer only from what you gave it"
+        ]
+      }
     },
     "2026-12-23": {
       "title": "What happens to your chats",
@@ -730,7 +834,15 @@
         "Saved chats can be kept for a long time. Temporary chats aren't",
         "Simple rule: never paste passwords, client data or anything private"
       ],
-      "cta": "Did you know about the training setting? Comment below."
+      "cta": "Did you know about the training setting? Comment below.",
+      "apply": {
+        "do": "Today, check your AI app's data settings and decide if you want your chats used for training.",
+        "steps": [
+          "Open settings and find Data controls or Privacy",
+          "Switch off training on your chats if you don't want it",
+          "Make a rule: no passwords, client details or private info, ever"
+        ]
+      }
     },
     "2026-12-24": {
       "title": "Tokens: how AI really reads text",
@@ -775,7 +887,15 @@
         "Each token becomes a number the model works with",
         "AI pricing and limits are counted in tokens, not words"
       ],
-      "cta": "Next up: why this means AI can't count the r's in strawberry. Follow for it."
+      "cta": "Next up: why this means AI can't count the r's in strawberry. Follow for it.",
+      "apply": {
+        "do": "Paste a paragraph into OpenAI's free Tokenizer tool and see how it splits your words.",
+        "steps": [
+          "Search 'OpenAI tokenizer'",
+          "Paste in a sentence with your name and a long word",
+          "Count the tokens. That's what you're paying for and what fills the limit"
+        ]
+      }
     },
     "2026-12-25": {
       "title": "This week in AI",
@@ -870,7 +990,15 @@
         "The model predicts the next sound token, the same way ChatGPT predicts words",
         "Your prompt steers the style, mood and lyrics"
       ],
-      "cta": "Could you tell an AI song from a real one? Comment below."
+      "cta": "Could you tell an AI song from a real one? Comment below.",
+      "apply": {
+        "do": "Make one 30-second song about something in your life with a free AI music tool.",
+        "steps": [
+          "Open Suno or Udio",
+          "Describe a style, a mood and one line about your day",
+          "Change one word in the prompt and hear how much it changes"
+        ]
+      }
     },
     "2026-12-27": {
       "title": "Why AI can't count the r's in strawberry",
@@ -915,7 +1043,15 @@
         "'Strawberry' gets split into chunks, so the individual letters are hidden",
         "Newer reasoning models work around it by spelling the word out first"
       ],
-      "cta": "What's the dumbest thing you've seen AI get wrong? Comment below."
+      "cta": "What's the dumbest thing you've seen AI get wrong? Comment below.",
+      "apply": {
+        "do": "For any task with letters or numbers (counting, spelling, maths), ask the AI to show its working first.",
+        "steps": [
+          "Add 'spell it out letter by letter first' or 'show your working'",
+          "Check the steps, not just the answer",
+          "Use a calculator for anything that matters"
+        ]
+      }
     },
     "2026-12-28": {
       "title": "Why Nvidia became so valuable",
@@ -960,7 +1096,15 @@
         "Nvidia bet early on CUDA, software that let researchers use GPUs for AI",
         "Now most of the biggest AI models are trained on Nvidia chips"
       ],
-      "cta": "Did you know a gaming GPU is basically a small AI computer? Comment below."
+      "cta": "Did you know a gaming GPU is basically a small AI computer? Comment below.",
+      "apply": {
+        "do": "Next time you see an AI headline, ask: who sells the chips, the cloud or the app here?",
+        "steps": [
+          "Read the headline",
+          "Ask who makes money from it: chips (Nvidia), cloud, or the app",
+          "That tells you who's hyping it and why"
+        ]
+      }
     },
     "2026-12-29": {
       "title": "Embeddings: turning words into meaning",
@@ -1005,7 +1149,15 @@
         "Words with similar meanings end up close together",
         "That's how AI search finds what you meant, not just what you typed"
       ],
-      "cta": "Did the map idea click? Comment below."
+      "cta": "Did the map idea click? Comment below.",
+      "apply": {
+        "do": "Next time you search your notes, emails or photos, search for what you meant, not the exact words.",
+        "steps": [
+          "Try a meaning search, like 'receipt for the trainers' in your photos or email",
+          "Notice it finds things without the exact words",
+          "Use that instead of digging through folders"
+        ]
+      }
     },
     "2026-12-30": {
       "title": "Prompting principles that actually work",
@@ -1050,7 +1202,15 @@
         "Say what good looks like: format, length, audience, an example",
         "Ask it to ask you questions before it starts"
       ],
-      "cta": "What's your best prompting tip? Comment below."
+      "cta": "What's your best prompting tip? Comment below.",
+      "apply": {
+        "do": "Before your next prompt, add one line: 'Ask me 3 questions before you start.'",
+        "steps": [
+          "Write your request",
+          "Add who it's for, how long, and an example of good",
+          "End with: 'Ask me 3 questions before you start'"
+        ]
+      }
     },
     "2026-12-31": {
       "title": "The 2017 paper that started it all",
@@ -1095,7 +1255,15 @@
         "The transformer lets every word look at every other word at once. That's attention",
         "It also trains fast on GPUs, which made today's giant models possible"
       ],
-      "cta": "Should this paper be as famous as the iPhone? Comment below."
+      "cta": "Should this paper be as famous as the iPhone? Comment below.",
+      "apply": {
+        "do": "Copy any long email or article into AI and ask: 'What does each part of this refer back to?'",
+        "steps": [
+          "Paste in something long and messy",
+          "Ask it to explain who or what each 'it' and 'they' means",
+          "That's attention doing its job, and it's a great way to read faster"
+        ]
+      }
     }
   }
 }
