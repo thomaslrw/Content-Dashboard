@@ -760,14 +760,6 @@ const JOBS_KEY = "content-dashboard-jobs-v1";
 const JOB_STATUSES = ["To apply", "Applied", "Interview", "Offer", "Rejected"];
 const JOB_KINDS = ["Startup", "Apprenticeship", "Internship", "Job"];
 const FOLLOW_UP_DAYS = 7;
-const SUGGESTED_JOBS = [
-  { company: "Amazon", role: "Digital and Technology Solutions degree apprenticeship (Level 6)", kind: "Apprenticeship",
-    url: "https://www.findapprenticeship.service.gov.uk/apprenticeships?searchTerm=amazon", deadline: "2027-02-01",
-    notes: "London. Starts 6 Sept 2027. Check the entry requirements on the listing." },
-  { company: "Thales UK", role: "Cyber Security Technologist apprenticeship (Level 4)", kind: "Apprenticeship",
-    url: "https://www.findapprenticeship.service.gov.uk/apprenticeships?searchTerm=cyber", deadline: "2027-02-17",
-    notes: "Crawley. £24,000 a year. Starts 6 Sept 2027." },
-];
 
 function loadJobs() {
   try { const j = JSON.parse(localStorage.getItem(JOBS_KEY)); return Array.isArray(j) ? j : []; } catch { return []; }
@@ -839,6 +831,36 @@ function attentionItems() {
       out.push({ j, when: j.interview, text: `Interview ${dShort(j.interview)}` });
   }
   return out.sort((a, b) => a.when.localeCompare(b.when));
+}
+
+// Job leads: adverts researched for you, refreshed twice a week by a scheduled task.
+async function loadLeads() {
+  if (state.leads) return;
+  try {
+    const r = await fetch("data/job-leads.json", { cache: "no-cache" });
+    state.leads = r.ok ? await r.json() : { leads: [] };
+  } catch { state.leads = { leads: [] }; }
+}
+const norm = (u) => (u || "").replace(/[?#].*$/, "").replace(/\/$/, "").toLowerCase();
+const tracked = (l) => state.jobs.some((j) => norm(j.url) === norm(l.url) || (j.company === l.company && j.role === l.role));
+
+function leadsPanel() {
+  const all = (state.leads?.leads || []).filter((l) => !l.deadline || daysTo(l.deadline) >= 0);
+  if (!all.length) return "";
+  const fresh = all.filter((l) => !tracked(l) && !(state.hiddenLeads || []).includes(norm(l.url)));
+  const rows = fresh.map((l, i) => `<li class="lead">
+    <div class="job-main">
+      <div class="job-t"><a href="${esc(safeUrl(l.url) || "#")}" target="_blank" rel="noopener">${esc(l.company)}</a> <span class="pill">${esc(l.kind)}</span></div>
+      <div class="job-r">${esc(l.role)}</div>
+      <div class="small muted">${[l.location, l.pay, l.deadline ? `Closes ${dShort(l.deadline)} (${daysTo(l.deadline)} days)` : ""].filter(Boolean).map(esc).join(" · ")}</div>
+      ${l.why ? `<div class="small job-n">${esc(l.why)}</div>` : ""}
+    </div>
+    <div class="job-side"><button class="btn btn-sm primary" data-lead="${i}">Add to tracker</button><button class="btn btn-sm" data-hide="${i}">Not for me</button></div>
+  </li>`).join("");
+  return `<details class="card leads" ${state.leadsOpen === false ? "" : "open"}>
+    <summary><strong>Job leads</strong> <span class="muted small">${fresh.length} new · updated ${esc(state.leads.updated ? dShort(state.leads.updated) : "")}</span></summary>
+    ${fresh.length ? `<ul class="jobs">${rows}</ul>` : `<p class="muted small">You've added or hidden every lead. New ones arrive twice a week.</p>`}
+  </details>`;
 }
 
 function jobForm(j) {
@@ -915,19 +937,27 @@ function renderJobs() {
     </div>
     ${state.jobEdit ? jobForm(editing) : ""}
     ${attn.length ? `<div class="card attn"><h3>Needs attention</h3><ul>${attn.map((a) => `<li><strong>${esc(a.j.company)}</strong> <span class="muted">${esc(a.j.role)}</span><br><span class="small">${esc(a.text)}</span></li>`).join("")}</ul></div>` : ""}
+    ${leadsPanel()}
     <div class="pager job-filter">${["Active", ...JOB_STATUSES, "All"].map((f) => `<button class="btn btn-sm ${f === filter ? "sel" : ""}" data-filter="${f}">${f}</button>`).join("")}</div>
     ${shown.length ? `<ul class="jobs">${shown.map(jobRow).join("")}</ul>` : `<div class="blankslate">
       <h3>${state.jobs.length ? "Nothing here" : "No applications yet"}</h3>
-      <p class="muted">${state.jobs.length ? "Try another filter." : "Add your first one, or start with the two London-area apprenticeships we looked at."}</p>
-      ${state.jobs.length ? "" : `<button class="btn" id="job-suggest">Add Amazon and Thales apprenticeships</button>`}
+      <p class="muted">${state.jobs.length ? "Try another filter." : "Add one yourself, or add a job lead above."}</p>
     </div>`}`;
 
+  const fresh = (state.leads?.leads || []).filter((l) => (!l.deadline || daysTo(l.deadline) >= 0) && !tracked(l) && !(state.hiddenLeads || []).includes(norm(l.url)));
+  el.querySelector(".leads")?.addEventListener("toggle", (e) => { state.leadsOpen = e.target.open; });
+  el.querySelectorAll("[data-lead]").forEach((b) => b.addEventListener("click", () => {
+    const l = fresh[Number(b.dataset.lead)];
+    upsertJob({ id: newId(), status: "To apply", company: l.company, role: l.role, kind: JOB_KINDS.includes(l.kind) ? l.kind : "Job", url: l.url, deadline: l.deadline || "", salary: l.pay || "", notes: [l.location, l.why].filter(Boolean).join(". ") });
+    renderJobs();
+  }));
+  el.querySelectorAll("[data-hide]").forEach((b) => b.addEventListener("click", () => {
+    state.hiddenLeads = [...(state.hiddenLeads || []), norm(fresh[Number(b.dataset.hide)].url)];
+    try { localStorage.setItem("content-dashboard-hidden-leads-v1", JSON.stringify(state.hiddenLeads)); } catch { /* storage unavailable */ }
+    renderJobs();
+  }));
   $("#job-add").addEventListener("click", () => { state.jobEdit = "new"; renderJobs(); $("#job-form input")?.focus(); });
   el.querySelectorAll("[data-filter]").forEach((b) => b.addEventListener("click", () => { state.jobFilter = b.dataset.filter; renderJobs(); }));
-  $("#job-suggest")?.addEventListener("click", () => {
-    for (const s of SUGGESTED_JOBS) upsertJob({ id: newId(), status: "To apply", ...s });
-    renderJobs();
-  });
   const form = $("#job-form");
   if (form) {
     $("#job-cancel").addEventListener("click", () => { state.jobEdit = null; renderJobs(); });
@@ -970,6 +1000,7 @@ function render() {
     for (const v of ["day", "month", "year", "news", "linkedin", "roadmap"]) $("#view-" + v).hidden = true;
     $("#view-jobs").hidden = false;
     renderJobs();
+    if (!state.leads) loadLeads().then(() => { if (location.hash === "#jobs") renderJobs(); });
     return;
   }
   $("#view-jobs").hidden = true;
@@ -1004,6 +1035,7 @@ function render() {
 (async () => {
   state.progress = loadLocal();
   state.jobs = loadJobs();
+  try { state.hiddenLeads = JSON.parse(localStorage.getItem("content-dashboard-hidden-leads-v1")) || []; } catch { state.hiddenLeads = []; }
   bindLogin();
   try {
     await loadData();
