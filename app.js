@@ -968,7 +968,7 @@ function leadsPanel() {
       <div class="job-t"><a href="${esc(safeUrl(l.url) || "#")}" target="_blank" rel="noopener">${esc(l.company)}</a> <span class="pill">${esc(l.kind)}</span></div>
       <div class="job-r">${esc(l.role)}</div>
       ${l.chance || l.fit ? `<div class="small lead-score"><span title="My estimate of your chance of getting it">Chance <b>${dots(l.chance)}</b></span><span title="How close it is to your interests in tech, data and AI">Fit <b>${dots(l.fit)}</b></span></div>` : ""}
-      <div class="small muted">${[l.location, l.pay, l.opens ? `Opens ${l.opens}` : "", l.deadline ? `Closes ${dShort(l.deadline)} (${daysTo(l.deadline)} days)` : ""].filter(Boolean).map(esc).join(" · ")}</div>
+      <div class="small muted">${[l.location, l.pay, l.opens ? `Opens ${l.opens}` : "", l.deadline ? `Closes ${dShort(l.deadline)} (${daysTo(l.deadline)} day${daysTo(l.deadline) === 1 ? "" : "s"})` : ""].filter(Boolean).map(esc).join(" · ")}</div>
       ${l.why ? `<div class="small job-n">${esc(l.why)}</div>` : ""}
       ${l.when ? `<div class="small muted">Usually hires: ${esc(l.when)}</div>` : ""}
       ${l.checked ? `<div class="small lead-check">${CHECK} ${esc(l.checked)}</div>` : ""}
