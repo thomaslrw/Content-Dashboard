@@ -60,3 +60,7 @@ Anything ticked on a device before signing in is copied up the first time you si
 `.github/workflows/deploy.yml` publishes the site to GitHub Pages on every push to `main`. It also checks that every data file is valid JSON first, so a broken file can't take the site down. In the repo's **Settings > Pages**, the source should be **GitHub Actions**.
 
 To run it locally, serve the folder with any static server, e.g. `python3 -m http.server`, and open `http://localhost:8000`.
+
+## Jobs
+
+The **Jobs** section (switch at the top) tracks job and apprenticeship applications: status, deadlines, follow-ups and interviews, with a "Needs attention" list. Applications save on the device and sync once `supabase/applications.sql` has been run in the Supabase SQL Editor.
