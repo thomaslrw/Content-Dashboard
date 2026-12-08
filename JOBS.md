@@ -40,3 +40,7 @@ Skip anything that asks for 2+ years' experience, a degree, high UCAS points or 
 ## Coming up
 
 Schemes that are not open yet but fit go in the `coming` array of data/job-leads.json, with an `opens` field (for example "January 2027") instead of a deadline. Requirements must still be checked and written in `checked`. When a scheme opens, move it into `leads` with its real advert link and deadline. Remove it if it opens with requirements the candidate does not meet.
+
+## Companies to watch
+
+The `watch` array lists employers with no open advert that regularly hire people without a degree into tech roles (big apprenticeship employers, free train-and-place programmes). Each entry has `when` (when they usually hire) and `checked` (the requirements from their last advert). When one of them posts an advert the candidate qualifies for, add it to `leads` and keep the company on the watch list.
