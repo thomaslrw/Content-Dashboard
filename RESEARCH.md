@@ -10,6 +10,7 @@ A scheduled task researches next month's videos once a month. This is the brief 
    - `hooks`: 3 hook options.
    - `points`: 3 key points.
    - `cta`: the closing question.
+   - `apply`: `{ "do": one clear action the viewer can take today, "steps": [3 short steps to do it] }`. Information is what they learn; education is what they change. Give one action, not a menu: more options means less action. Make it specific and doable in minutes with free tools.
 3. Give every **News** day the same `learn` list as the month's first News day.
 4. Set `"status": "researched"`.
 5. In `data/linkedin.json`, add one week for each Monday in the month (`start` is the Monday's date). Each week gets 3 posts `{type, hook, angle, outline[]}` drawn from that week's videos. Types are Journey, Insight and Weekly recap. Follow `voice.style`.

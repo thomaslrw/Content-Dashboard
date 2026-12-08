@@ -344,3 +344,6 @@ a.pill:hover { color: var(--accent); text-decoration: none; border-color: var(--
 .lead + .lead { border-top: 1px solid var(--border-muted); }
 .lead-check { margin-top: 6px; color: var(--success); display: flex; gap: 6px; align-items: flex-start; }
 .lead-check svg { flex: none; margin-top: 2px; }
+
+.film-apply { border-left: 3px solid var(--accent, #3b82f6); padding-left: 10px; }
+.film-apply p { margin: 4px 0; }

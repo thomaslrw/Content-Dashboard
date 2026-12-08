@@ -23,6 +23,9 @@ for day, e in d["days"].items():
                 problems.append(f"{day}: needs {n} {f}")
         if not e.get("cta"):
             problems.append(f"{day}: no cta")
+        ap = e.get("apply") or {}
+        if not ap.get("do") or len(ap.get("steps", [])) != 3:
+            problems.append(f"{day}: needs apply with one 'do' action and 3 steps")
 if d.get("status") != "researched":
     problems.append("status is not 'researched'")
 
