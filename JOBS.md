@@ -19,6 +19,7 @@ Skip anything that asks for 2+ years' experience, a degree, high UCAS points or 
 - **Board scanner:** run `python3 tools/scan_boards.py /tmp/roles.json`. It checks Ashby, Greenhouse and Lever boards for about 200 UK tech and AI companies and saves entry-level UK roles with their full descriptions. Read each description for requirements. Add new company slugs to its list when you find them.
 - **Startups on Ashby:** `https://api.ashbyhq.com/posting-api/job-board/<company>` lists every open job. Check London AI startups, and add new boards you find.
 - **Startups elsewhere:** Greenhouse (`boards-api.greenhouse.io/v1/boards/<company>/jobs`), company careers pages, and Welcome to the Jungle.
+- **Defence, maritime and industrial tech:** AWE (Aldermaston), QinetiQ (Farnborough), Thales UK, BAE Systems, Babcock, Leonardo, MBDA, Ocean Infinity (Workable board `ocean-infinity`), and startups Helsing (Greenhouse `helsing`), Anduril UK, Chaos Industries, Palantir (Lever), Oxa and Cambridge Aerospace (Ashby). Many of these roles need security clearance eligibility, which the candidate is working towards.
 - **Apprenticeships:** findapprenticeship.service.gov.uk. Search software, AI, automation, data, cyber, IT support, digital, developer, technology, infrastructure and network, near London, Reading, Newbury, Basingstoke, Slough and Guildford (15 to 25 miles). Many Level 3 and 4 roles ask only for GCSE English and Maths.
 
 ## Rules

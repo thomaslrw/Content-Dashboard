@@ -14,6 +14,17 @@
       "checked": "Asks for GCSE English and Maths at 4+, plus Excel, Word and Outlook. No A levels needed."
     },
     {
+      "company": "AWE",
+      "role": "Laboratory Technician (Physics) Apprenticeship, Level 3",
+      "kind": "Apprenticeship",
+      "location": "Aldermaston, near Newbury",
+      "pay": "£24,500",
+      "deadline": "2026-12-13",
+      "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064922",
+      "why": "Nuclear defence lab work about 15 minutes from Newbury. Starts September 2027. Closes in 5 days.",
+      "checked": "Asks for 5 GCSEs at 4+, including Maths and English plus 3 more. No A levels. Security clearance and an AWE medical required."
+    },
+    {
       "company": "TDM Group",
       "role": "IT Support Apprentice (Level 3)",
       "kind": "Apprenticeship",
@@ -56,6 +67,50 @@
       "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066905",
       "why": "A London IT role that builds the basics behind cyber and infrastructure.",
       "checked": "Asks for GCSE English and Maths at 4+, plus a DBS check and references."
+    },
+    {
+      "company": "AWE",
+      "role": "Operations Apprenticeship, Level 3",
+      "kind": "Apprenticeship",
+      "location": "Aldermaston, near Newbury",
+      "pay": "£16,750 (rises in year 2)",
+      "deadline": "2027-01-10",
+      "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000059076",
+      "why": "Manufacturing operations at the UK's nuclear defence site, close to home.",
+      "checked": "Asks for 5 GCSEs at 4+ including English and Maths. No A levels. You must be able to get security clearance and pass an AWE medical."
+    },
+    {
+      "company": "AWE",
+      "role": "Control and Instrumentation Maintenance Apprenticeship, Level 3",
+      "kind": "Apprenticeship",
+      "location": "Aldermaston, near Newbury",
+      "pay": "£16,750 (rises in year 2)",
+      "deadline": "2027-01-31",
+      "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064266",
+      "why": "Control and instrumentation is the automation side of engineering, the closest of the AWE roles to tech.",
+      "checked": "Asks for 5 GCSEs at 4+ including English and Maths. No A levels. You must be able to get security clearance and pass an AWE medical."
+    },
+    {
+      "company": "AWE",
+      "role": "Mechanical Maintenance Apprenticeship, Level 3",
+      "kind": "Apprenticeship",
+      "location": "Aldermaston, near Newbury",
+      "pay": "£16,750 (rises in year 2)",
+      "deadline": "2027-01-31",
+      "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064269",
+      "why": "Builds directly on your marine engineering work, at a defence employer that values clearance.",
+      "checked": "Asks for 5 GCSEs at 4+ including English and Maths. No A levels. You must be able to get security clearance and pass an AWE medical."
+    },
+    {
+      "company": "AWE",
+      "role": "Electrical Maintenance Apprenticeship, Level 3",
+      "kind": "Apprenticeship",
+      "location": "Aldermaston, near Newbury",
+      "pay": "£16,750 (rises in year 2)",
+      "deadline": "2027-01-31",
+      "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064267",
+      "why": "Electrical maintenance at AWE, with a qualification and a defence career path.",
+      "checked": "Asks for 5 GCSEs at 4+ including English and Maths. No A levels. You must be able to get security clearance and pass an AWE medical."
     },
     {
       "company": "Omnea",
@@ -135,6 +190,50 @@
       "checked": "Asks for a driven, personable communicator. No degree or years of experience listed."
     },
     {
+      "company": "Helsing",
+      "role": "Field Engineer, Drones",
+      "kind": "Startup",
+      "location": "London, with UK and Europe travel",
+      "pay": "",
+      "deadline": "",
+      "url": "https://helsing.ai/jobs/4345720101",
+      "why": "Europe's leading defence AI company. Field engineers test and support drones with military users, so your hands-on engineering counts.",
+      "checked": "No degree or years of experience listed. They want technical aptitude, clear communication and problem solving, and they say to apply even if you don't meet every point."
+    },
+    {
+      "company": "Helsing",
+      "role": "Field Engineer, Drone Interceptors",
+      "kind": "Startup",
+      "location": "London, with trials travel",
+      "pay": "",
+      "deadline": "",
+      "url": "https://helsing.ai/jobs/5032670101",
+      "why": "Hands-on trials work in all weather, a lot like ship work but on AI-guided drones.",
+      "checked": "No degree required. Asks for technical aptitude, safety discipline and eligibility for security clearance. Trials experience is only a nice-to-have."
+    },
+    {
+      "company": "Helsing",
+      "role": "Assembly Technician (6-month contract)",
+      "kind": "Startup",
+      "location": "Oxford",
+      "pay": "",
+      "deadline": "",
+      "url": "https://helsing.ai/jobs/5056432101",
+      "why": "A short contract that gets Helsing on your CV, building electro-mechanical defence products.",
+      "checked": "Asks for practical engineering skills, reading technical drawings, clearance eligibility and a full driving licence. No qualifications listed."
+    },
+    {
+      "company": "Ocean Infinity",
+      "role": "Expeditor",
+      "kind": "Startup",
+      "location": "Southampton, in office",
+      "pay": "",
+      "deadline": "",
+      "url": "https://apply.workable.com/j/C8294EC6C5",
+      "why": "Marine robotics and autonomous ships company, currently building the Royal Navy's uncrewed vessel network. Your Ocado and ship work both count.",
+      "checked": "Asks for supply chain or logistics experience, or strong transferable skills. 2 to 4 years is desirable, not required."
+    },
+    {
       "company": "Omnea",
       "role": "AI Solutions Associate (stretch)",
       "kind": "Startup",
@@ -177,6 +276,17 @@
       "url": "https://jobs.ashbyhq.com/PostHog/db808740-242e-4a40-ad43-d41f26c049d7",
       "why": "Remote support role where you also ship fixes to the code. Says people came from various backgrounds.",
       "checked": "Stretch: no degree or years listed, but they want an engineer who happens to do support."
+    },
+    {
+      "company": "Palantir",
+      "role": "Deployment Strategist, UK Government (stretch)",
+      "kind": "Startup",
+      "location": "London, 25 to 75% travel",
+      "pay": "",
+      "deadline": "",
+      "url": "https://jobs.lever.co/palantir/2f3a0a57-8f77-44d2-99c3-18aef115374f",
+      "why": "The original AI deployment role, working with government and defence customers.",
+      "checked": "Stretch: no degree or years listed, but it is extremely competitive. Clearance or the ability to get it is preferred, and coding is a plus."
     }
   ]
 }
