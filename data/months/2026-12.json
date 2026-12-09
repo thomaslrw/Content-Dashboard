@@ -91,7 +91,17 @@
           "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
           "date": "Nov 2023"
         }
-      ]
+      ],
+      "reel": {
+        "platform": "Instagram",
+        "url": "https://www.instagram.com/reel/DTffUGjDLUE/",
+        "author": "@samriddhiliv",
+        "views": 10346368,
+        "posted": "2026-01-14",
+        "secs": 41,
+        "hook": "Calm down. Hey Chan, can I eat this?",
+        "why": "Skit, not a lecture: a fake chat where the AI flips its answer on a poisonous mushroom. Instant tension, a relatable fear and a punchline in under 45 seconds. Proof that one acted-out example beats explaining."
+      }
     },
     "2026-12-10": {
       "title": "ChatGPT vs Claude vs Gemini",
@@ -173,7 +183,17 @@
           "url": "https://arena.ai/leaderboard",
           "date": "Check on filming day"
         }
-      ]
+      ],
+      "reel": {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@maverickgpt/video/7700444273329671455",
+        "author": "@maverickgpt",
+        "views": 1225541,
+        "posted": "2026-10-25",
+        "secs": 26,
+        "hook": "Writing emails. ChatGPT. Turning notes into a plan. Claude.",
+        "why": "A fast list of 'best tool for each job' with no intro. Saveable and shareable (people bookmark lists), and the comment-for-the-list CTA games engagement."
+      }
     },
     "2026-12-11": {
       "title": "This week in AI",
@@ -312,7 +332,17 @@
           "url": "https://poloclub.github.io/transformer-explainer/",
           "date": "Live demo"
         }
-      ]
+      ],
+      "reel": {
+        "platform": "Instagram",
+        "url": "https://www.instagram.com/reel/Df7HCySvIjm/",
+        "author": "@datasciencebrain",
+        "views": 543680,
+        "posted": "2026-11-19",
+        "secs": 91,
+        "hook": "If you type 'I cut the apple with a', an LLM has to predict the next token.",
+        "why": "Opens on a concrete half-sentence the viewer finishes in their head, then animates each step. Curiosity plus a clean visual for a 90-second explainer."
+      }
     },
     "2026-12-13": {
       "title": "Will AI take your job?",
@@ -410,7 +440,17 @@
           "date": "Jan 2025",
           "check": "This is a survey of employers' expectations, not a measurement. Say 'employers expect'"
         }
-      ]
+      ],
+      "reel": {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@drjoe_md/video/7657259192205577503",
+        "author": "@drjoe_md",
+        "views": 4943270,
+        "posted": "2026-06-30",
+        "secs": 67,
+        "hook": "The first job that AI will destroy... is radiology.",
+        "why": "Borrowed authority (Nvidia's CEO) plus a bold, specific, scary prediction about a named job. Fear and debate drive comments. Note: the data in your evidence tells a calmer story, which is your angle."
+      }
     },
     "2026-12-14": {
       "title": "AI vs machine learning vs deep learning",
@@ -492,7 +532,17 @@
           "url": "https://www.elementsofai.com/",
           "date": "Ongoing"
         }
-      ]
+      ],
+      "reel": {
+        "platform": "Instagram",
+        "url": "https://www.instagram.com/reel/DblNV7zCgcu/",
+        "author": "@sundaskhalidd",
+        "views": 7399,
+        "posted": "2026-08-03",
+        "secs": 77,
+        "hook": "AI versus machine learning versus deep learning. What exactly is the difference?",
+        "why": "Low views for a topic people search a lot: explainers of definitions don't spread on their own. The self-driving car analogy is the strongest part. Your version needs a sharper hook than the title."
+      }
     },
     "2026-12-15": {
       "title": "AlphaFold",
@@ -581,7 +631,17 @@
           "url": "https://deepmind.google/science/alphafold/",
           "date": "2026"
         }
-      ]
+      ],
+      "reel": {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@the.revolution.of.ai/video/7709620012641733910",
+        "author": "@the.revolution.of.ai",
+        "views": 771231,
+        "posted": "2026-11-18",
+        "secs": 28,
+        "hook": "Scientists painstakingly found about 150,000 protein structures. Then AlphaFold unveiled 200 million.",
+        "why": "One number contrast in 28 seconds. Big-vs-small numbers are the whole video, and the ending lands on awe. Short, rewatchable, no setup."
+      }
     },
     "2026-12-16": {
       "title": "What a neural network actually is",
@@ -663,7 +723,17 @@
           "url": "https://playground.tensorflow.org/",
           "date": "Live demo"
         }
-      ]
+      ],
+      "reel": {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@clipmind_7_/video/7703893072416869664",
+        "author": "@clipmind_7_",
+        "views": 113071,
+        "posted": "2026-11-03",
+        "secs": 183,
+        "hook": "(MIT lecture clip) 'The final layer might look like this...'",
+        "why": "A clip of a famous MIT professor at a whiteboard. Spread on authority and the 'free Ivy League lecture' feeling, not on its hook, which starts mid-sentence."
+      }
     },
     "2026-12-17": {
       "title": "How AI remembers you",
@@ -745,7 +815,17 @@
           "url": "https://help.openai.com/en/articles/8982990",
           "date": "2026"
         }
-      ]
+      ],
+      "reel": {
+        "platform": "Instagram",
+        "url": "https://www.instagram.com/reel/DadgrA9PDMs/",
+        "author": "@openai",
+        "views": 77195,
+        "posted": "2026-07-06",
+        "secs": 132,
+        "hook": "How does ChatGPT remember important details about you? Through a process called 'dreaming'.",
+        "why": "OpenAI's own account, so official news value, and a strange word ('dreaming') that sparks curiosity about a feature people already use."
+      }
     },
     "2026-12-18": {
       "title": "This week in AI",
@@ -877,7 +957,17 @@
           "url": "https://playground.tensorflow.org/",
           "date": "Live demo"
         }
-      ]
+      ],
+      "reel": {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@machinelearningtogo/video/7685845582262439201",
+        "author": "@machinelearningtogo",
+        "views": 374511,
+        "posted": "2026-09-15",
+        "secs": 95,
+        "hook": "This is the smallest program that truly learns from data. 13 lines of Python.",
+        "why": "Tiny, concrete promise (13 lines, no library) and a numbered series ('part 1') that makes people follow for the next part. Same series trick as your Day X format."
+      }
     },
     "2026-12-20": {
       "title": "Why AI models have such confusing names",
@@ -959,7 +1049,17 @@
           "url": "https://artificialanalysis.ai/leaderboards/models",
           "date": "Check on filming day"
         }
-      ]
+      ],
+      "reel": {
+        "platform": "Instagram",
+        "url": "https://www.instagram.com/reel/De2AboOx08L/",
+        "author": "@lewismenelaws",
+        "views": 443828,
+        "posted": "2026-10-23",
+        "secs": 74,
+        "hook": "This is the AI model iceberg.",
+        "why": "Borrowed a meme format everyone recognises. Each layer down is a mini reveal that keeps people watching, and naming models people argue about invites comments."
+      }
     },
     "2026-12-21": {
       "title": "What \"a trillion parameters\" actually means",
@@ -1048,7 +1148,17 @@
           "url": "https://bbycroft.net/llm",
           "date": "Live demo"
         }
-      ]
+      ],
+      "reel": {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@futurewithai.dev/video/7684107280886828302",
+        "author": "@futurewithai.dev",
+        "views": 140886,
+        "posted": "2026-09-11",
+        "secs": 387,
+        "hook": "Suppose it's roughly 10 trillion. What does that even mean?",
+        "why": "Takes a huge abstract number and promises to make it make sense. Runs long (6+ mins) but holds people with a character ('Professor Whitaker') and analogies."
+      }
     },
     "2026-12-22": {
       "title": "Why nobody fully understands AI",
@@ -1130,7 +1240,17 @@
           "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
           "date": "Mar 2025"
         }
-      ]
+      ],
+      "reel": {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@tuckercarlson/video/7685871046230150430",
+        "author": "@tuckercarlson",
+        "views": 509423,
+        "posted": "2026-09-15",
+        "secs": 60,
+        "hook": "So nobody knows why AI works the way it does.",
+        "why": "A big-name interview clip with a shocking, simple admission from an AI researcher. Counter-intuitive claim plus authority. Your evidence (Amodei, Anthropic) backs the same point without the politics."
+      }
     },
     "2026-12-23": {
       "title": "Where AI gets its knowledge",
@@ -1219,7 +1339,17 @@
           "url": "https://ai.meta.com/blog/meta-llama-3/",
           "date": "Apr 2024"
         }
-      ]
+      ],
+      "reel": {
+        "platform": "Instagram",
+        "url": "https://www.instagram.com/reel/DV6POTyiZ8h/",
+        "author": "@socho.abhi",
+        "views": 385952,
+        "posted": "2026-03-15",
+        "secs": 173,
+        "hook": "The clean internet you see every day has a hidden layer of labour behind it.",
+        "why": "Reveals something hidden behind something everyone uses. 'Hidden cost' and 'people behind the machine' stories trigger shares and outrage."
+      }
     },
     "2026-12-24": {
       "title": "What happens to your chats",
@@ -1309,7 +1439,17 @@
           "date": "June 2025",
           "check": "Check whether the order still applies before filming"
         }
-      ]
+      ],
+      "reel": {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@reneelouisetech/video/7703177645042797856",
+        "author": "@reneelouisetech",
+        "views": 3048296,
+        "posted": "2026-11-01",
+        "secs": 42,
+        "hook": "Do you know that your chats with ChatGPT are actually not private at all?",
+        "why": "Direct personal threat in the first line, then a fix. Fear plus a quick action is the most shareable combo in the research ('send this to your mum')."
+      }
     },
     "2026-12-25": {
       "title": "This week in AI",
@@ -1441,7 +1581,17 @@
           "url": "https://platform.claude.com/docs/en/about-claude/pricing",
           "date": "Check on filming day"
         }
-      ]
+      ],
+      "reel": {
+        "platform": "Instagram",
+        "url": "https://www.instagram.com/reel/DXCRt5ch54M/",
+        "author": "@soojintech",
+        "views": 33561,
+        "posted": "2026-04-12",
+        "secs": 62,
+        "hook": "What are tokens in AI? Let me explain in 60 seconds.",
+        "why": "Names a frustration people have hit ('token limit reached') and promises a fix in 60 seconds. Clear time promise keeps watch time high."
+      }
     },
     "2026-12-27": {
       "title": "How AI music generators work",
@@ -1530,7 +1680,17 @@
           "url": "https://latent.space/reading/suno-transformers-sing/",
           "date": "2024"
         }
-      ]
+      ],
+      "reel": {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@hustle.faceless/video/7704469640784776468",
+        "author": "@hustle.faceless",
+        "views": 132144,
+        "posted": "2026-11-04",
+        "secs": 41,
+        "hook": "Did you know these viral songs were made entirely with AI?",
+        "why": "Plays the viral songs first, then the reveal. Surprise about something they've already heard, then a how-to. It's also an ad, so treat the claims carefully."
+      }
     },
     "2026-12-28": {
       "title": "Why AI can't count the r's in strawberry",
@@ -1612,7 +1772,17 @@
           "url": "",
           "date": "Film it"
         }
-      ]
+      ],
+      "reel": {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@christianunser/video/7672449307974339870",
+        "author": "@christianunser",
+        "views": 2724489,
+        "posted": "2026-08-10",
+        "secs": 119,
+        "hook": "How many R's are in strawberry? Two.",
+        "why": "Screen recording of the AI failing and doubling down. Watching a 'smart' tool be confidently wrong is funny and satisfying. No explanation needed for it to spread, which is the gap you fill."
+      }
     },
     "2026-12-29": {
       "title": "Why Nvidia became so valuable",
@@ -1702,7 +1872,17 @@
           "url": "https://www.companiesmarketcap.com/nvidia/marketcap/",
           "date": "Check on filming day"
         }
-      ]
+      ],
+      "reel": {
+        "platform": "Instagram",
+        "url": "https://www.instagram.com/reel/DfHf1JdEUpP/",
+        "author": "@technology",
+        "views": 1561746,
+        "posted": "2026-10-30",
+        "secs": 97,
+        "hook": "This right here is $10 billion.",
+        "why": "Physical prop and a huge dollar figure in the first three words. Bloomberg's brand adds trust. A money number is the strongest hook in the research."
+      }
     },
     "2026-12-30": {
       "title": "Embeddings: turning words into meaning",
@@ -1784,7 +1964,17 @@
           "url": "https://www.youtube.com/watch?v=wjZofJX0v4M",
           "date": "2024"
         }
-      ]
+      ],
+      "reel": {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@harpercarrollai/video/7702513383433686302",
+        "author": "@harpercarrollai",
+        "views": 71078,
+        "posted": "2026-10-30",
+        "secs": 108,
+        "hook": "Something not a lot of people know is that AI is just math.",
+        "why": "Insider framing from a credentialed creator, then everyday examples (your photos, your movie tastes) to make an abstract idea personal."
+      }
     },
     "2026-12-31": {
       "title": "Prompting principles that actually work",
@@ -1866,7 +2056,17 @@
           "url": "",
           "date": "Film it"
         }
-      ]
+      ],
+      "reel": {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@sabrina_ramonov/video/7694694514350361869",
+        "author": "@sabrina_ramonov",
+        "views": 660070,
+        "posted": "2026-10-09",
+        "secs": 58,
+        "hook": "10 secret codes to learn anything.",
+        "why": "Numbered list of 'secret codes' that are really prompt tips. Feels like a hack, very saveable. The 'secret' framing oversells it; your lab-sourced angle is the honest version."
+      }
     }
   }
 }

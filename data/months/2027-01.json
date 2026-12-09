@@ -132,7 +132,17 @@
           "url": "https://arxiv.org/abs/2005.14165",
           "date": "2020"
         }
-      ]
+      ],
+      "reel": {
+        "platform": "Instagram",
+        "url": "https://www.instagram.com/reel/DYHl35Pq1Cn/",
+        "author": "@nataindata",
+        "views": 509671,
+        "posted": "2026-05-09",
+        "secs": 6,
+        "hook": "I finally read the actual paper. Here are my thoughts.",
+        "why": "6-second text-on-screen video: people pause to read the caption, which inflates watch time and replays. The 'I read the original, not a summary' angle is exactly your learning-in-public position."
+      }
     },
     "2027-01-03": {
       "title": "The model vs the app",

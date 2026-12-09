@@ -254,6 +254,19 @@ function learnList(k) {
   }).join("")}</ul>`;
 }
 
+const views = (n) => (n >= 1e6 ? `${Math.round(n / 1e5) / 10}M` : n >= 1e3 ? `${Math.round(n / 100) / 10}K` : String(n || 0));
+function reelBlock(k) {
+  const r = state.days[k]?.reel;
+  const url = r && safeUrl(r.url);
+  if (!url) return "";
+  return `<div class="reel">
+    <div class="reel-h"><span class="type">${esc(r.platform)}</span> <strong>Top reel on this topic to break down</strong></div>
+    <a href="${esc(url)}" target="_blank" rel="noopener">${esc(r.author)} · ${views(r.views)} views${r.secs ? ` · ${esc(r.secs)}s` : ""}${r.posted ? ` · ${esc(fmt(r.posted, { day: "numeric", month: "short", year: "numeric" }))}` : ""}</a>
+    ${r.hook ? `<div class="reel-hook">Hook: "${esc(r.hook)}"</div>` : ""}
+    ${r.why ? `<div class="muted small">Why it likely spread: ${esc(r.why)}</div>` : ""}
+  </div>`;
+}
+
 const learnMins = (k) => (state.days[k]?.learn || []).reduce((a, r) => a + (Number(r.minutes) || 0), 0);
 const hrs = (m) => (m ? `<span class="muted small">${Math.round(m / 6) / 10} hrs</span>` : "");
 
@@ -385,7 +398,7 @@ function renderToday() {
         <div class="phase"><span class="phase-n">2</span><div><strong>Film and edit</strong><div class="muted small">Use the filming card and the evidence for graphics</div></div></div>
         <div class="phase ${isPosted(k) ? "done" : ""}"><span class="phase-n">3</span><div><strong>Post</strong><div class="muted small">Mark it posted to move on</div></div></div>
       </div>
-      ${isNews ? "" : `<h4 class="section-h sub"><span>1. Learn first</span>${hrs(learnMins(k))}</h4>${learnList(k)}`}
+      ${isNews ? "" : `<h4 class="section-h sub"><span>1. Learn first</span>${hrs(learnMins(k))}</h4>${learnList(k)}${reelBlock(k)}`}
       ${isNews ? `<div id="friday-news" class="friday"><p class="muted small">Loading this week's stories...</p></div>` : filmingCard(k)}
       <div class="step-body">
         ${notesBox(k, isNews ? "Stories you saved this week" : "What you learned", "Hook, key points, examples, things that surprised you...")}
@@ -432,6 +445,7 @@ function renderDay(k) {
       <section class="card">
         <h3 class="section-h"><span>Learn first</span>${hrs(learnMins(k))}</h3>
         ${learnList(k)}
+        ${reelBlock(k)}
       </section>
       <section class="card">
         <h3 class="section-h"><span>Status</span></h3>
