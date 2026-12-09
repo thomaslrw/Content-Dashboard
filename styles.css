@@ -394,3 +394,10 @@ li.lead .job-side .btn { min-width: 112px; justify-content: center; }
 .ev-src { font-size: 12px; color: var(--muted); margin-top: 2px; }
 .ev-check { color: var(--attention); }
 .btn-row .post-btn { flex: 1; width: auto; }
+
+/* Viral reel to break down */
+.reel { margin-top: 16px; padding: 12px 16px; border: 1px solid var(--border); border-left: 3px solid var(--tab-active); border-radius: var(--radius); background: var(--bg); font-size: 14px; }
+.reel-h { margin-bottom: 4px; }
+.reel .type { display: inline-flex; align-items: center; height: 20px; padding: 0 7px; font-size: 12px; border-radius: 2em; border: 1px solid var(--border); color: var(--muted); }
+.reel a { font-weight: 600; }
+.reel-hook { margin: 6px 0 2px; font-style: italic; }

@@ -30,6 +30,9 @@ for day, e in d["days"].items():
             problems.append(f"{day}: apply needs a 'why' for the viewer")
         if not (e.get("audience") or {}).get("who"):
             problems.append(f"{day}: needs audience.who")
+        rl = e.get("reel") or {}
+        if not (rl.get("url", "").startswith("https://") and rl.get("hook") and rl.get("why")):
+            problems.append(f"{day}: needs a reel with url, hook and why")
         ev = e.get("evidence") or []
         if not 3 <= len(ev) <= 5:
             problems.append(f"{day}: needs 3 to 5 evidence items")
