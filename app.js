@@ -832,6 +832,12 @@ async function setInboxDone(item, done) {
   const { error } = await state.sb.from("inbox_items").update({ done }).eq("id", item.id);
   setSync(error ? "Couldn't save, try again" : "Synced", !error);
 }
+// Apple Mail opens a specific email from its Message-ID header: message://%3C<id>%3E
+const mailLink = (id) => {
+  if (typeof id !== "string") return null;
+  const clean = id.trim().replace(/^<|>$/g, "");
+  return /^[^\s<>]+@[^\s<>]+$/.test(clean) ? `message://%3C${encodeURIComponent(clean)}%3E` : null;
+};
 function inboxRow(i) {
   const when = i.received_at ? new Date(i.received_at).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }) : "";
   const kind = INBOX_KINDS.includes(i.kind) ? i.kind : "Other";
@@ -843,7 +849,8 @@ function inboxRow(i) {
       ${i.action ? `<div class="small inbox-action">To do: ${esc(i.action)}${i.due ? ` · by ${esc(dShort(i.due))}` : ""}</div>` : ""}
     </div>
     <div class="job-side">
-      ${safeUrl(i.link) ? `<a class="btn btn-sm" href="${esc(i.link)}" target="_blank" rel="noopener">Open email</a>` : ""}
+      ${mailLink(i.message_id) ? `<a class="btn btn-sm" href="${esc(mailLink(i.message_id))}">Open in Mail</a>${safeUrl(i.link) ? `<a class="small muted gmail-link" href="${esc(i.link)}" target="_blank" rel="noopener">Gmail</a>` : ""}`
+        : safeUrl(i.link) ? `<a class="btn btn-sm" href="${esc(i.link)}" target="_blank" rel="noopener">Open in Gmail</a>` : ""}
       <button class="btn btn-sm ${i.done ? "" : "primary"}" data-done="${esc(i.id)}">${i.done ? "Undo" : "Done"}</button>
     </div>
   </li>`;
