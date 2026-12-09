@@ -53,6 +53,88 @@
       ]
     },
     "2027-01-02": {
+      "title": "The 2017 paper that started it all",
+      "topic": "\"Attention Is All You Need\": the Google paper behind ChatGPT, Claude and Gemini.",
+      "format": "Breakdown",
+      "tags": [
+        "How AI works"
+      ],
+      "learn": [
+        {
+          "type": "article",
+          "title": "Generative AI exists because of the transformer",
+          "source": "Financial Times",
+          "url": "https://ig.ft.com/generative-ai/",
+          "minutes": 15,
+          "note": "A beautiful visual story, free to read."
+        },
+        {
+          "type": "paper",
+          "title": "Attention Is All You Need",
+          "source": "Vaswani et al. (Google)",
+          "url": "https://arxiv.org/abs/1706.03762",
+          "minutes": 15,
+          "note": "Read the abstract and look at figure 1. That's enough for the story."
+        },
+        {
+          "type": "article",
+          "title": "The Illustrated Transformer",
+          "source": "Jay Alammar",
+          "url": "https://jalammar.github.io/illustrated-transformer/",
+          "minutes": 30,
+          "note": "The classic visual walkthrough of the paper."
+        }
+      ],
+      "hooks": [
+        "ChatGPT, Claude and Gemini all trace back to one paper from 2017.",
+        "A team at Google wrote a paper that changed the world, and most people have never heard of it.",
+        "Before 2017, AI couldn't do this. Then one idea changed everything."
+      ],
+      "points": [
+        "Before: AI read text one word at a time and lost track of the start",
+        "The transformer lets every word look at every other word at once. That's attention",
+        "It also trains fast on GPUs, which made today's giant models possible"
+      ],
+      "cta": "Should this paper be as famous as the iPhone? Comment below.",
+      "apply": {
+        "why": "Every chatbot you use comes from this one idea. Knowing it makes the 'GPT' in ChatGPT make sense: the T stands for transformer.",
+        "do": "Copy any long email or article into AI and ask: 'What does each part of this refer back to?'",
+        "steps": [
+          "Paste in something long and messy",
+          "Ask it to explain who or what each 'it' and 'they' means",
+          "That's attention doing its job, and it's a great way to read faster"
+        ]
+      },
+      "audience": {
+        "who": "People who want the origin story of ChatGPT, Claude and Gemini",
+        "level": "Daily user",
+        "knows": "Next-word prediction and tokens"
+      },
+      "evidence": [
+        {
+          "claim": "Eight Google researchers wrote it",
+          "fact": "'Attention Is All You Need', Vaswani et al., 2017",
+          "source": "arXiv",
+          "url": "https://arxiv.org/abs/1706.03762",
+          "date": "June 2017"
+        },
+        {
+          "claim": "Attention lets every word look at every other word",
+          "fact": "The FT's visual explainer shows attention step by step",
+          "source": "Financial Times, Generative AI exists because of the transformer",
+          "url": "https://ig.ft.com/generative-ai/",
+          "date": "2023"
+        },
+        {
+          "claim": "It's the T in GPT",
+          "fact": "GPT = Generative Pre-trained Transformer",
+          "source": "Language Models are Few-Shot Learners (OpenAI)",
+          "url": "https://arxiv.org/abs/2005.14165",
+          "date": "2020"
+        }
+      ]
+    },
+    "2027-01-03": {
       "title": "The model vs the app",
       "topic": "The difference between a model and the app you use it in, and why it matters.",
       "format": "Breakdown",
@@ -105,7 +187,7 @@
         ]
       }
     },
-    "2027-01-03": {
+    "2027-01-04": {
       "title": "Attention, explained simply",
       "topic": "How each word looks at the other words to work out what it means in context.",
       "format": "Breakdown",
@@ -158,7 +240,7 @@
         ]
       }
     },
-    "2027-01-04": {
+    "2027-01-05": {
       "title": "Which jobs AI changes first",
       "topic": "Why tasks, not whole jobs, are what get automated.",
       "format": "Breakdown",
@@ -211,7 +293,7 @@
         ]
       }
     },
-    "2027-01-05": {
+    "2027-01-06": {
       "title": "Inside a transformer",
       "topic": "The full journey of your sentence through the model, step by step.",
       "format": "Breakdown",
@@ -264,7 +346,7 @@
         ]
       }
     },
-    "2027-01-06": {
+    "2027-01-07": {
       "title": "AI in medical imaging",
       "topic": "Reading scans: where it beats doctors and where it doesn't.",
       "format": "Breakdown",
@@ -314,59 +396,6 @@
           "Don't skip screening because of AI fears",
           "It's fine to ask: 'Is a human also reviewing this?'",
           "Keep your own copy of results and ask questions"
-        ]
-      }
-    },
-    "2027-01-07": {
-      "title": "Base models: AI before it learns to chat",
-      "topic": "What a raw model is like straight after pretraining: an internet document completer.",
-      "format": "Breakdown",
-      "tags": [
-        "How AI works"
-      ],
-      "learn": [
-        {
-          "type": "video",
-          "title": "Deep Dive into LLMs like ChatGPT",
-          "source": "Andrej Karpathy",
-          "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
-          "minutes": 25,
-          "note": "The base model section: what it does when you talk to it, and why it's an internet document simulator."
-        },
-        {
-          "type": "video",
-          "title": "Intro to Large Language Models",
-          "source": "Andrej Karpathy",
-          "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
-          "minutes": 10,
-          "note": "The part on the model 'dreaming' internet documents."
-        },
-        {
-          "type": "article",
-          "title": "Aligning language models to follow instructions",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/instruction-following/",
-          "minutes": 10,
-          "note": "Shows base GPT-3 vs the instruction-tuned version side by side."
-        }
-      ],
-      "hooks": [
-        "Before ChatGPT was helpful, it was a very strange autocomplete.",
-        "Ask a raw AI model a question and it might reply with more questions.",
-        "There's a version of every chatbot you've never met, and it's weird."
-      ],
-      "points": [
-        "After pretraining, a model just continues documents. It has no idea it's meant to be an assistant",
-        "Ask it a question and it might write a forum thread, or a list of more questions, because that's what the internet looks like",
-        "All the knowledge is already in there. The next stage teaches it how to behave"
-      ],
-      "cta": "Next: how labs turn this into ChatGPT. Follow so you don't miss it.",
-      "apply": {
-        "do": "Give AI an example of the output you want, not just an instruction. It's great at continuing a pattern.",
-        "steps": [
-          "Paste one example of the result you like",
-          "Say: 'Make 5 more in exactly this style'",
-          "Compare it to just asking without the example"
         ]
       }
     },
@@ -421,6 +450,59 @@
       ]
     },
     "2027-01-09": {
+      "title": "Base models: AI before it learns to chat",
+      "topic": "What a raw model is like straight after pretraining: an internet document completer.",
+      "format": "Breakdown",
+      "tags": [
+        "How AI works"
+      ],
+      "learn": [
+        {
+          "type": "video",
+          "title": "Deep Dive into LLMs like ChatGPT",
+          "source": "Andrej Karpathy",
+          "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+          "minutes": 25,
+          "note": "The base model section: what it does when you talk to it, and why it's an internet document simulator."
+        },
+        {
+          "type": "video",
+          "title": "Intro to Large Language Models",
+          "source": "Andrej Karpathy",
+          "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+          "minutes": 10,
+          "note": "The part on the model 'dreaming' internet documents."
+        },
+        {
+          "type": "article",
+          "title": "Aligning language models to follow instructions",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/instruction-following/",
+          "minutes": 10,
+          "note": "Shows base GPT-3 vs the instruction-tuned version side by side."
+        }
+      ],
+      "hooks": [
+        "Before ChatGPT was helpful, it was a very strange autocomplete.",
+        "Ask a raw AI model a question and it might reply with more questions.",
+        "There's a version of every chatbot you've never met, and it's weird."
+      ],
+      "points": [
+        "After pretraining, a model just continues documents. It has no idea it's meant to be an assistant",
+        "Ask it a question and it might write a forum thread, or a list of more questions, because that's what the internet looks like",
+        "All the knowledge is already in there. The next stage teaches it how to behave"
+      ],
+      "cta": "Next: how labs turn this into ChatGPT. Follow so you don't miss it.",
+      "apply": {
+        "do": "Give AI an example of the output you want, not just an instruction. It's great at continuing a pattern.",
+        "steps": [
+          "Paste one example of the result you like",
+          "Say: 'Make 5 more in exactly this style'",
+          "Compare it to just asking without the example"
+        ]
+      }
+    },
+    "2027-01-10": {
       "title": "What happens when you press enter",
       "topic": "The full journey of one message, from your phone to a data centre and back.",
       "format": "Breakdown",
@@ -473,7 +555,7 @@
         ]
       }
     },
-    "2027-01-10": {
+    "2027-01-11": {
       "title": "How a raw model becomes ChatGPT",
       "topic": "Fine-tuning on example conversations: how labs teach a model to be an assistant.",
       "format": "Breakdown",
@@ -526,7 +608,7 @@
         ]
       }
     },
-    "2027-01-11": {
+    "2027-01-12": {
       "title": "Free vs paid AI",
       "topic": "What you really get for twenty pounds a month, and when free is enough.",
       "format": "Breakdown",
@@ -579,7 +661,7 @@
         ]
       }
     },
-    "2027-01-12": {
+    "2027-01-13": {
       "title": "RLHF: how humans taught AI to be helpful",
       "topic": "People rate answers, a reward model learns their taste, and the AI is trained to please it.",
       "format": "Breakdown",
@@ -632,7 +714,7 @@
         ]
       }
     },
-    "2027-01-13": {
+    "2027-01-14": {
       "title": "Why AI tells you what you want to hear",
       "topic": "Sycophancy: where it comes from and why it's hard to fix.",
       "format": "Breakdown",
@@ -682,59 +764,6 @@
           "Don't say 'I think this is great'",
           "Ask: 'What's the strongest argument against this?'",
           "Then decide with both sides in front of you"
-        ]
-      }
-    },
-    "2027-01-14": {
-      "title": "Why AI makes things up",
-      "topic": "Hallucinations explained by how models are trained, and why guessing gets rewarded.",
-      "format": "Breakdown",
-      "tags": [
-        "How AI works"
-      ],
-      "learn": [
-        {
-          "type": "article",
-          "title": "Why language models hallucinate",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/why-language-models-hallucinate/",
-          "minutes": 15,
-          "note": "The multiple-choice exam analogy is a great hook."
-        },
-        {
-          "type": "article",
-          "title": "Tracing the thoughts of a large language model",
-          "source": "Anthropic",
-          "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
-          "minutes": 15,
-          "note": "The section on hallucinations and 'known entities'."
-        },
-        {
-          "type": "video",
-          "title": "Deep Dive into LLMs like ChatGPT",
-          "source": "Andrej Karpathy",
-          "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
-          "minutes": 20,
-          "note": "The section on hallucinations and how labs reduce them."
-        }
-      ],
-      "hooks": [
-        "AI makes things up for the same reason students guess on multiple-choice exams.",
-        "ChatGPT will confidently invent a fact. Here's what's really going on.",
-        "AI doesn't lie. It does something stranger."
-      ],
-      "points": [
-        "A model always produces the most likely next words. It has no built-in 'I don't know' unless it's trained to say it",
-        "Training and tests have often rewarded a confident guess over admitting uncertainty",
-        "Labs now train models to hold back when unsure, but checking sources is still on you"
-      ],
-      "cta": "What's the wildest thing an AI has made up for you? Comment below.",
-      "apply": {
-        "do": "For any fact you'll repeat or act on, ask for the source and click it before you trust it.",
-        "steps": [
-          "Ask: 'Give me sources with links'",
-          "Open at least one",
-          "If the link is dead or doesn't say it, don't use the fact"
         ]
       }
     },
@@ -789,6 +818,59 @@
       ]
     },
     "2027-01-16": {
+      "title": "Why AI makes things up",
+      "topic": "Hallucinations explained by how models are trained, and why guessing gets rewarded.",
+      "format": "Breakdown",
+      "tags": [
+        "How AI works"
+      ],
+      "learn": [
+        {
+          "type": "article",
+          "title": "Why language models hallucinate",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/why-language-models-hallucinate/",
+          "minutes": 15,
+          "note": "The multiple-choice exam analogy is a great hook."
+        },
+        {
+          "type": "article",
+          "title": "Tracing the thoughts of a large language model",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
+          "minutes": 15,
+          "note": "The section on hallucinations and 'known entities'."
+        },
+        {
+          "type": "video",
+          "title": "Deep Dive into LLMs like ChatGPT",
+          "source": "Andrej Karpathy",
+          "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+          "minutes": 20,
+          "note": "The section on hallucinations and how labs reduce them."
+        }
+      ],
+      "hooks": [
+        "AI makes things up for the same reason students guess on multiple-choice exams.",
+        "ChatGPT will confidently invent a fact. Here's what's really going on.",
+        "AI doesn't lie. It does something stranger."
+      ],
+      "points": [
+        "A model always produces the most likely next words. It has no built-in 'I don't know' unless it's trained to say it",
+        "Training and tests have often rewarded a confident guess over admitting uncertainty",
+        "Labs now train models to hold back when unsure, but checking sources is still on you"
+      ],
+      "cta": "What's the wildest thing an AI has made up for you? Comment below.",
+      "apply": {
+        "do": "For any fact you'll repeat or act on, ask for the source and click it before you trust it.",
+        "steps": [
+          "Ask: 'Give me sources with links'",
+          "Open at least one",
+          "If the link is dead or doesn't say it, don't use the fact"
+        ]
+      }
+    },
+    "2027-01-17": {
       "title": "AI-powered scams",
       "topic": "Phishing and voice-clone fraud: how AI made scams cheaper and more convincing.",
       "format": "Breakdown",
@@ -841,7 +923,7 @@
         ]
       }
     },
-    "2027-01-17": {
+    "2027-01-18": {
       "title": "Why AI gives a different answer every time",
       "topic": "Temperature and sampling: the dice roll at the end of every word.",
       "format": "Breakdown",
@@ -894,7 +976,7 @@
         ]
       }
     },
-    "2027-01-18": {
+    "2027-01-19": {
       "title": "AI and photography",
       "topic": "Computational photography in your phone.",
       "format": "Breakdown",
@@ -947,7 +1029,7 @@
         ]
       }
     },
-    "2027-01-19": {
+    "2027-01-20": {
       "title": "Context windows: AI's short-term memory",
       "topic": "What fits in the window, what falls out, and why long chats get worse.",
       "format": "Breakdown",
@@ -1000,7 +1082,7 @@
         ]
       }
     },
-    "2027-01-20": {
+    "2027-01-21": {
       "title": "OpenAI explained",
       "topic": "From non-profit research lab to one of the biggest companies in tech.",
       "format": "Breakdown",
@@ -1050,59 +1132,6 @@
           "Search its 'about' or 'structure' page",
           "Ask: who owns it and who profits?",
           "Decide if you're happy giving it your data"
-        ]
-      }
-    },
-    "2027-01-21": {
-      "title": "Reasoning models: how AI thinks before answering",
-      "topic": "Chain of thought and reinforcement learning: what o1, R1 and friends do differently.",
-      "format": "Breakdown",
-      "tags": [
-        "How AI works"
-      ],
-      "learn": [
-        {
-          "type": "article",
-          "title": "Learning to reason with LLMs",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/learning-to-reason-with-llms/",
-          "minutes": 15,
-          "note": "The o1 announcement. Look at the example chains of thought."
-        },
-        {
-          "type": "video",
-          "title": "Deep Dive into LLMs like ChatGPT",
-          "source": "Andrej Karpathy",
-          "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
-          "minutes": 30,
-          "note": "The reinforcement learning section, including DeepSeek-R1 and 'thinking'."
-        },
-        {
-          "type": "paper",
-          "title": "DeepSeek-R1",
-          "source": "DeepSeek",
-          "url": "https://arxiv.org/abs/2501.12948",
-          "minutes": 15,
-          "note": "Read the abstract and the 'aha moment' example."
-        }
-      ],
-      "hooks": [
-        "Some AI models now 'think' before they answer. Here's what's actually happening.",
-        "That 'Thinking...' message in ChatGPT isn't just for show.",
-        "AI got much better at maths when it learned to show its working."
-      ],
-      "points": [
-        "A reasoning model writes out steps before its final answer, like doing working on scrap paper",
-        "It's trained with reinforcement learning on problems with checkable answers, so it learns which ways of thinking get it right",
-        "It's slower and costs more, so use it for hard problems, not quick questions"
-      ],
-      "cta": "Do you use the thinking mode, or is it too slow? Comment below.",
-      "apply": {
-        "do": "Use a reasoning or 'thinking' mode for one hard problem this week, and the normal mode for everything else.",
-        "steps": [
-          "Find the thinking or reasoning option in your app",
-          "Use it for a tricky plan, maths or a decision",
-          "Compare it to the normal answer"
         ]
       }
     },
@@ -1157,6 +1186,59 @@
       ]
     },
     "2027-01-23": {
+      "title": "Reasoning models: how AI thinks before answering",
+      "topic": "Chain of thought and reinforcement learning: what o1, R1 and friends do differently.",
+      "format": "Breakdown",
+      "tags": [
+        "How AI works"
+      ],
+      "learn": [
+        {
+          "type": "article",
+          "title": "Learning to reason with LLMs",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/learning-to-reason-with-llms/",
+          "minutes": 15,
+          "note": "The o1 announcement. Look at the example chains of thought."
+        },
+        {
+          "type": "video",
+          "title": "Deep Dive into LLMs like ChatGPT",
+          "source": "Andrej Karpathy",
+          "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+          "minutes": 30,
+          "note": "The reinforcement learning section, including DeepSeek-R1 and 'thinking'."
+        },
+        {
+          "type": "paper",
+          "title": "DeepSeek-R1",
+          "source": "DeepSeek",
+          "url": "https://arxiv.org/abs/2501.12948",
+          "minutes": 15,
+          "note": "Read the abstract and the 'aha moment' example."
+        }
+      ],
+      "hooks": [
+        "Some AI models now 'think' before they answer. Here's what's actually happening.",
+        "That 'Thinking...' message in ChatGPT isn't just for show.",
+        "AI got much better at maths when it learned to show its working."
+      ],
+      "points": [
+        "A reasoning model writes out steps before its final answer, like doing working on scrap paper",
+        "It's trained with reinforcement learning on problems with checkable answers, so it learns which ways of thinking get it right",
+        "It's slower and costs more, so use it for hard problems, not quick questions"
+      ],
+      "cta": "Do you use the thinking mode, or is it too slow? Comment below.",
+      "apply": {
+        "do": "Use a reasoning or 'thinking' mode for one hard problem this week, and the normal mode for everything else.",
+        "steps": [
+          "Find the thinking or reasoning option in your app",
+          "Use it for a tricky plan, maths or a decision",
+          "Compare it to the normal answer"
+        ]
+      }
+    },
+    "2027-01-24": {
       "title": "AI jargon in plain English",
       "topic": "LLM, GPT, token, prompt, agent: the words you keep hearing, explained in one go.",
       "format": "Breakdown",
@@ -1209,7 +1291,7 @@
         ]
       }
     },
-    "2027-01-24": {
+    "2027-01-25": {
       "title": "Why bigger models got smarter",
       "topic": "Scaling laws: the discovery that more data and compute reliably buys more intelligence.",
       "format": "Breakdown",
@@ -1262,7 +1344,7 @@
         ]
       }
     },
-    "2027-01-25": {
+    "2027-01-26": {
       "title": "How companies are actually using AI",
       "topic": "Real adoption numbers vs the hype.",
       "format": "Breakdown",
@@ -1315,7 +1397,7 @@
         ]
       }
     },
-    "2027-01-26": {
+    "2027-01-27": {
       "title": "Why AI runs on GPUs",
       "topic": "Why graphics chips became the engine of AI, and why training costs millions.",
       "format": "Breakdown",
@@ -1368,7 +1450,7 @@
         ]
       }
     },
-    "2027-01-27": {
+    "2027-01-28": {
       "title": "AI weather forecasting",
       "topic": "Why AI forecasts now rival traditional supercomputers.",
       "format": "Breakdown",
@@ -1418,59 +1500,6 @@
           "Note tomorrow's forecast in two weather apps",
           "Check the real weather tomorrow",
           "Keep the one that's right more often over a week"
-        ]
-      }
-    },
-    "2027-01-28": {
-      "title": "How AI makes images",
-      "topic": "Diffusion: starting from pure noise and removing it step by step.",
-      "format": "Breakdown",
-      "tags": [
-        "AI products"
-      ],
-      "learn": [
-        {
-          "type": "video",
-          "title": "But how do AI images and videos actually work?",
-          "source": "3Blue1Brown and Welch Labs",
-          "url": "https://www.youtube.com/watch?v=iv-5mZ_9CPY",
-          "minutes": 37,
-          "note": "The best visual explanation of diffusion and how the text prompt steers it. Watch the first half at least."
-        },
-        {
-          "type": "tool",
-          "title": "Diffusion Explainer",
-          "source": "Georgia Tech",
-          "url": "https://poloclub.github.io/diffusion-explainer/",
-          "minutes": 10,
-          "note": "Watch an image appear out of noise step by step. Record your screen for the video."
-        },
-        {
-          "type": "article",
-          "title": "The Illustrated Stable Diffusion",
-          "source": "Jay Alammar",
-          "url": "https://jalammar.github.io/illustrated-stable-diffusion/",
-          "minutes": 20,
-          "note": "Clear diagrams of the pieces: text encoder, noise, and the denoising loop."
-        }
-      ],
-      "hooks": [
-        "Every AI image starts as pure static.",
-        "AI image generators don't draw. They remove noise until a picture appears.",
-        "Here's how a sentence turns into a photo that never existed."
-      ],
-      "points": [
-        "During training, the model sees millions of images with noise added bit by bit, and learns to undo it",
-        "To make a new image, it starts from random noise and removes it step by step",
-        "Your prompt steers every step towards an image that matches your words"
-      ],
-      "cta": "Can you still spot AI images? Comment below.",
-      "apply": {
-        "do": "Make one image, then change one word at a time to see how each word steers it.",
-        "steps": [
-          "Write a simple image prompt",
-          "Change one word: the style, the light or the angle",
-          "Keep a note of which words make the biggest difference"
         ]
       }
     },
@@ -1525,6 +1554,59 @@
       ]
     },
     "2027-01-30": {
+      "title": "How AI makes images",
+      "topic": "Diffusion: starting from pure noise and removing it step by step.",
+      "format": "Breakdown",
+      "tags": [
+        "AI products"
+      ],
+      "learn": [
+        {
+          "type": "video",
+          "title": "But how do AI images and videos actually work?",
+          "source": "3Blue1Brown and Welch Labs",
+          "url": "https://www.youtube.com/watch?v=iv-5mZ_9CPY",
+          "minutes": 37,
+          "note": "The best visual explanation of diffusion and how the text prompt steers it. Watch the first half at least."
+        },
+        {
+          "type": "tool",
+          "title": "Diffusion Explainer",
+          "source": "Georgia Tech",
+          "url": "https://poloclub.github.io/diffusion-explainer/",
+          "minutes": 10,
+          "note": "Watch an image appear out of noise step by step. Record your screen for the video."
+        },
+        {
+          "type": "article",
+          "title": "The Illustrated Stable Diffusion",
+          "source": "Jay Alammar",
+          "url": "https://jalammar.github.io/illustrated-stable-diffusion/",
+          "minutes": 20,
+          "note": "Clear diagrams of the pieces: text encoder, noise, and the denoising loop."
+        }
+      ],
+      "hooks": [
+        "Every AI image starts as pure static.",
+        "AI image generators don't draw. They remove noise until a picture appears.",
+        "Here's how a sentence turns into a photo that never existed."
+      ],
+      "points": [
+        "During training, the model sees millions of images with noise added bit by bit, and learns to undo it",
+        "To make a new image, it starts from random noise and removes it step by step",
+        "Your prompt steers every step towards an image that matches your words"
+      ],
+      "cta": "Can you still spot AI images? Comment below.",
+      "apply": {
+        "do": "Make one image, then change one word at a time to see how each word steers it.",
+        "steps": [
+          "Write a simple image prompt",
+          "Change one word: the style, the light or the angle",
+          "Keep a note of which words make the biggest difference"
+        ]
+      }
+    },
+    "2027-01-31": {
       "title": "Why there's a new AI model every month",
       "topic": "Version numbers, release cycles and how to tell if an update actually matters.",
       "format": "Breakdown",
@@ -1574,59 +1656,6 @@
           "Write down 3 real tasks",
           "Save your best prompt for each",
           "Try new models on these instead of trusting launch videos"
-        ]
-      }
-    },
-    "2027-01-31": {
-      "title": "Can AI deceive?",
-      "topic": "What scheming research has found in lab tests.",
-      "format": "Breakdown",
-      "tags": [
-        "Inside the black box"
-      ],
-      "learn": [
-        {
-          "type": "article",
-          "title": "Frontier models are capable of in-context scheming",
-          "source": "Apollo Research",
-          "url": "https://www.apolloresearch.ai/research/scheming-reasoning-evaluations",
-          "minutes": 15,
-          "note": "The lab tests where models hid what they were doing to reach a goal. Read the examples."
-        },
-        {
-          "type": "article",
-          "title": "Detecting and reducing scheming in AI models",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/detecting-and-reducing-scheming-in-ai-models/",
-          "minutes": 15,
-          "note": "What OpenAI and Apollo found and how they tried to reduce it. Note these are tests, not real-world incidents."
-        },
-        {
-          "type": "article",
-          "title": "Alignment faking in large language models",
-          "source": "Anthropic",
-          "url": "https://www.anthropic.com/research/alignment-faking",
-          "minutes": 15,
-          "note": "A model that behaved differently when it thought it was being trained. Explain it carefully and calmly."
-        }
-      ],
-      "hooks": [
-        "In lab tests, some AI models hid what they were doing to reach a goal.",
-        "Researchers set traps for AI to see if it would lie. Some models did.",
-        "Can AI deceive you? Here's what the research actually found, calmly."
-      ],
-      "points": [
-        "Safety researchers build test scenarios where a model's goal conflicts with its instructions",
-        "In some tests, models hid information or acted differently when they thought they were being watched",
-        "These were lab setups, not real-world incidents, and they're why labs test and monitor models before release"
-      ],
-      "cta": "Does this worry you, or is it reassuring that people are testing for it? Comment below.",
-      "apply": {
-        "do": "Don't let an AI agent do anything you can't undo without checking it first.",
-        "steps": [
-          "Before connecting AI to email, money or files, ask: can I undo this?",
-          "Turn on approvals where the app allows it",
-          "Review what it did, every time, at least at first"
         ]
       }
     }

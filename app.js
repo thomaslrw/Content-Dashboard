@@ -220,7 +220,7 @@ function renderStats() {
 }
 
 // ---------- day view ----------
-// Each topic's date is the day it gets posted. You learn it the day before.
+// Each topic is learned in the morning, then filmed and posted the same day.
 const isLearned = (k) => entry(k).stage >= 1;
 const CHECK = `<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.75.75 0 0 1 1.06-1.06L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"/></svg>`;
 const shortDate = (k) => fmt(k, { weekday: "short", day: "numeric", month: "short" });
@@ -315,14 +315,44 @@ function introBlock(k) {
   </ol></div>`;
 }
 
+function audienceBlock(d) {
+  const a = d.audience;
+  if (!a) return "";
+  return `<div class="film-sec film-who"><span class="film-l">Who this one is for</span><p><strong>${esc(a.who)}</strong>${a.level ? ` <span class="pill">${esc(a.level)}</span>` : ""}</p>${a.knows ? `<p class="muted small">They already know: ${esc(a.knows)}</p>` : ""}</div>`;
+}
+
+function evidenceBlock(d) {
+  const ev = Array.isArray(d.evidence) ? d.evidence : [];
+  if (!ev.length) return "";
+  return `<div class="film-sec film-evidence"><span class="film-l">Back up what you say</span>
+    <p class="muted small">Every claim, the finding behind it and where it's from. The bold line is your on-screen graphic. Say "according to..." and name the source.</p>
+    <ol class="evidence">${ev.map((e) => {
+      const url = safeUrl(e.url);
+      const src = url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(e.source)}</a>` : esc(e.source || "");
+      return `<li><div class="ev-claim">${esc(e.claim)}</div><div class="ev-fact">${esc(e.fact)}</div><div class="ev-src">${src}${e.date ? ` · ${esc(e.date)}` : ""}${e.check ? ` · <span class="ev-check">${esc(e.check)}</span>` : ""}</div></li>`;
+    }).join("")}</ol></div>`;
+}
+
+function applyBlock(d) {
+  const ap = d.apply;
+  if (!ap) return "";
+  return `<div class="film-sec film-apply"><span class="film-l">How this applies to them</span>
+    ${ap.why ? `<p>${esc(ap.why)}</p>` : ""}
+    <p><strong>What they can do today: ${esc(ap.do)}</strong></p>
+    ${ap.steps?.length ? `<ol>${ap.steps.map((s) => `<li>${esc(s)}</li>`).join("")}</ol>` : ""}
+    <p class="muted small">Say this after your points. Information is what they learn, education is what they do next.</p></div>`;
+}
+
 function filmingCard(k) {
   const d = state.days[k] || {};
   return `<div class="film">
     <h4 class="film-h">Filming card</h4>
+    ${audienceBlock(d)}
     ${introBlock(k)}
     ${d.hooks ? `<div class="film-sec"><span class="film-l">Hook options</span><ol class="hooks">${d.hooks.map((h) => `<li>${esc(h)}</li>`).join("")}</ol></div>` : ""}
     ${d.points ? `<div class="film-sec"><span class="film-l">Key points</span><ol>${d.points.map((p) => `<li>${esc(p)}</li>`).join("")}</ol></div>` : ""}
-    ${d.apply ? `<div class="film-sec film-apply"><span class="film-l">Make them do something</span><p><strong>${esc(d.apply.do)}</strong></p>${d.apply.steps?.length ? `<ol>${d.apply.steps.map((s) => `<li>${esc(s)}</li>`).join("")}</ol>` : ""}<p class="muted small">One clear action, said out loud after your points. Information is what they learn, education is what they do next.</p></div>` : ""}
+    ${evidenceBlock(d)}
+    ${applyBlock(d)}
     ${d.cta ? `<div class="film-sec"><span class="film-l">End on</span><p>${esc(d.cta)}</p></div>` : ""}
   </div>`;
 }
@@ -342,47 +372,43 @@ function playbookPanel() {
 function renderToday() {
   const el = $("#view-day");
   const t = todayKey();
-  const postK = currentKey();
-  const learnK = postK ? nextKey(postK) : null;
-  const late = behindBy(postK);
+  const k = currentKey();
+  const late = behindBy(k);
+  const isNews = k && state.days[k]?.format === "News";
 
-  const postCard = postK ? `
-    <section class="card step ${isPosted(postK) ? "complete" : ""}">
-      <div class="step-head"><span class="step-n">1</span><div><h3>Film, edit and post</h3><p class="muted small">Video ${dayNumber(postK)}${late ? `. Planned for ${esc(shortDate(postK))}, it stays here until you mark it posted` : ". Stays here until you mark it posted"}</p></div></div>
-      ${topicHead(postK)}
-      ${state.days[postK]?.format === "News" ? `<div id="friday-news" class="friday"><p class="muted small">Loading this week's stories...</p></div>` : filmingCard(postK)}
+  const card = k ? `
+    <section class="card step ${isPosted(k) ? "complete" : ""}">
+      <div class="step-head"><span class="step-n">${dayNumber(k)}</span><div><h3>Today's video</h3><p class="muted small">Learn it this morning, film, edit and post it today${late ? `. Planned for ${esc(shortDate(k))}, it stays here until you mark it posted` : ""}</p></div></div>
+      ${topicHead(k)}
+      <div class="phase-row">
+        <div class="phase ${isLearned(k) ? "done" : ""}"><span class="phase-n">1</span><div><strong>Morning: learn</strong><div class="muted small">${isNews ? "Pick this week's stories" : `Resources below${learnMins(k) ? `, about ${Math.round(learnMins(k) / 6) / 10} hrs` : ""}`}</div></div></div>
+        <div class="phase"><span class="phase-n">2</span><div><strong>Film and edit</strong><div class="muted small">Use the filming card and the evidence for graphics</div></div></div>
+        <div class="phase ${isPosted(k) ? "done" : ""}"><span class="phase-n">3</span><div><strong>Post</strong><div class="muted small">Mark it posted to move on</div></div></div>
+      </div>
+      ${isNews ? "" : `<h4 class="section-h sub"><span>1. Learn first</span>${hrs(learnMins(k))}</h4>${learnList(k)}`}
+      ${isNews ? `<div id="friday-news" class="friday"><p class="muted small">Loading this week's stories...</p></div>` : filmingCard(k)}
       <div class="step-body">
-        ${notesBox(postK, state.days[postK]?.format === "News" ? "Stories you saved this week" : "What you learned", "Your notes from yesterday: hook, key points, examples...")}
-        ${actionBtn(postK, "post")}
+        ${notesBox(k, isNews ? "Stories you saved this week" : "What you learned", "Hook, key points, examples, things that surprised you...")}
+        <div class="btn-row">${actionBtn(k, "learn")}${actionBtn(k, "post")}</div>
       </div>
     </section>`
-    : `<section class="card step"><div class="step-head"><span class="step-n">1</span><div><h3>All videos posted</h3><p class="muted small">The plan has finished.</p></div></div></section>`;
+    : `<section class="card step"><div class="step-head"><span class="step-n">✓</span><div><h3>All videos posted</h3><p class="muted small">The plan has finished.</p></div></div></section>`;
 
-  const learnCard = learnK ? `
-    <section class="card step ${isLearned(learnK) ? "complete" : ""}">
-      <div class="step-head"><span class="step-n">2</span><div><h3>Learn next</h3><p class="muted small">Video ${dayNumber(learnK)}, up after this one is posted</p></div></div>
-      ${topicHead(learnK)}
-      <h4 class="section-h sub"><span>Learn first</span>${hrs(learnMins(learnK))}</h4>
-      ${learnList(learnK)}
-      ${filmingCard(learnK)}
-      <div class="step-body">
-        ${notesBox(learnK, "Notes for tomorrow", "Angles, hooks, things that surprised you...")}
-        ${actionBtn(learnK, "learn")}
-      </div>
-    </section>`
-    : `<section class="card step"><div class="step-head"><span class="step-n">2</span><div><h3>Nothing left to learn</h3><p class="muted small">That was the last video in the plan.</p></div></div></section>`;
+  const nk = k ? nextKey(k) : null;
+  const next = nk ? `<p class="muted small up-next">Up next: <a href="#day-${nk}">${esc(state.days[nk]?.title || "Topic coming soon")}</a></p>` : "";
 
   el.innerHTML = `
     <div class="day-head">
       <div>
-        <div class="kicker">Today${postK ? ` · Video ${dayNumber(postK)} of ${state.allDays.length}` : ""}${late ? ` · ${late} ${late === 1 ? "day" : "days"} behind the original dates` : ""}</div>
+        <div class="kicker">Today${k ? ` · Video ${dayNumber(k)} of ${state.allDays.length}` : ""}${late ? ` · ${late} ${late === 1 ? "day" : "days"} behind the original dates` : ""}</div>
         <h2>${esc(fmt(t, { weekday: "long", day: "numeric", month: "long" }))}</h2>
       </div>
     </div>
-    <div class="steps">${postCard}${learnCard}</div>
+    <div class="steps">${card}</div>
+    ${next}
     ${playbookPanel()}`;
   bindTopic(el);
-  if (postK && state.days[postK]?.format === "News") renderFridayNews(postK);
+  if (isNews) renderFridayNews(k);
 }
 
 function renderDay(k) {
