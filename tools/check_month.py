@@ -26,6 +26,19 @@ for day, e in d["days"].items():
         ap = e.get("apply") or {}
         if not ap.get("do") or len(ap.get("steps", [])) != 3:
             problems.append(f"{day}: needs apply with one 'do' action and 3 steps")
+        if not ap.get("why"):
+            problems.append(f"{day}: apply needs a 'why' for the viewer")
+        if not (e.get("audience") or {}).get("who"):
+            problems.append(f"{day}: needs audience.who")
+        ev = e.get("evidence") or []
+        if not 3 <= len(ev) <= 5:
+            problems.append(f"{day}: needs 3 to 5 evidence items")
+        for x in ev:
+            for f in ("claim", "fact", "source"):
+                if not x.get(f):
+                    problems.append(f"{day}: evidence missing {f}")
+            if x.get("url"):
+                urls.add(x["url"])
 if d.get("status") != "researched":
     problems.append("status is not 'researched'")
 

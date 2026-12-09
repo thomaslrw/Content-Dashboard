@@ -3,6 +3,14 @@
   "status": "topics",
   "days": {
     "2027-11-01": {
+      "title": "Natively multimodal models",
+      "topic": "Models trained on text, images and audio from day one.",
+      "format": "Breakdown",
+      "tags": [
+        "Research frontier"
+      ]
+    },
+    "2027-11-02": {
       "title": "Was my data used to train this?",
       "topic": "Membership inference attacks explained.",
       "format": "Breakdown",
@@ -10,7 +18,7 @@
         "AI security"
       ]
     },
-    "2027-11-02": {
+    "2027-11-03": {
       "title": "Prompt caching",
       "topic": "Reusing work to make AI cheaper and faster.",
       "format": "Breakdown",
@@ -18,20 +26,12 @@
         "Building with AI"
       ]
     },
-    "2027-11-03": {
+    "2027-11-04": {
       "title": "Scaling laws in 2027",
       "topic": "What still scales, and what's hitting limits.",
       "format": "Breakdown",
       "tags": [
         "Research frontier"
-      ]
-    },
-    "2027-11-04": {
-      "title": "Adversarial examples",
-      "topic": "Tiny changes that completely fool AI.",
-      "format": "Breakdown",
-      "tags": [
-        "AI security"
       ]
     },
     "2027-11-05": {
@@ -43,6 +43,14 @@
       ]
     },
     "2027-11-06": {
+      "title": "Adversarial examples",
+      "topic": "Tiny changes that completely fool AI.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
+    },
+    "2027-11-07": {
       "title": "Model routing",
       "topic": "Sending each request to the cheapest model that can handle it.",
       "format": "Breakdown",
@@ -50,7 +58,7 @@
         "Building with AI"
       ]
     },
-    "2027-11-07": {
+    "2027-11-08": {
       "title": "Benchmarks that aren't solved yet",
       "topic": "ARC-AGI, Humanity's Last Exam and the hardest tests.",
       "format": "Breakdown",
@@ -58,7 +66,7 @@
         "Research frontier"
       ]
     },
-    "2027-11-08": {
+    "2027-11-09": {
       "title": "Red-teaming tools",
       "topic": "Open-source tools for attacking your own AI app.",
       "format": "Breakdown",
@@ -66,7 +74,7 @@
         "AI security"
       ]
     },
-    "2027-11-09": {
+    "2027-11-10": {
       "title": "Controlling AI costs",
       "topic": "Where the money goes in an AI app.",
       "format": "Breakdown",
@@ -74,20 +82,12 @@
         "Building with AI"
       ]
     },
-    "2027-11-10": {
+    "2027-11-11": {
       "title": "Memory architectures",
       "topic": "Giving models a real long-term memory.",
       "format": "Breakdown",
       "tags": [
         "Research frontier"
-      ]
-    },
-    "2027-11-11": {
-      "title": "AI for defenders",
-      "topic": "How security teams use AI to keep up.",
-      "format": "Breakdown",
-      "tags": [
-        "AI security"
       ]
     },
     "2027-11-12": {
@@ -99,6 +99,14 @@
       ]
     },
     "2027-11-13": {
+      "title": "AI for defenders",
+      "topic": "How security teams use AI to keep up.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
+    },
+    "2027-11-14": {
       "title": "Handling hallucinations in products",
       "topic": "Designing apps that catch AI mistakes.",
       "format": "Breakdown",
@@ -106,7 +114,7 @@
         "Building with AI"
       ]
     },
-    "2027-11-14": {
+    "2027-11-15": {
       "title": "World models, revisited",
       "topic": "Why many researchers think they're the next big step.",
       "format": "Breakdown",
@@ -114,7 +122,7 @@
         "Research frontier"
       ]
     },
-    "2027-11-15": {
+    "2027-11-16": {
       "title": "Secrets in AI apps",
       "topic": "Keeping keys and tokens away from the model.",
       "format": "Breakdown",
@@ -122,7 +130,7 @@
         "AI security"
       ]
     },
-    "2027-11-16": {
+    "2027-11-17": {
       "title": "Guardrails for builders",
       "topic": "Input and output checks you can actually add.",
       "format": "Breakdown",
@@ -130,20 +138,12 @@
         "Building with AI"
       ]
     },
-    "2027-11-17": {
+    "2027-11-18": {
       "title": "Energy-efficient AI",
       "topic": "Doing more with less power.",
       "format": "Breakdown",
       "tags": [
         "Research frontier"
-      ]
-    },
-    "2027-11-18": {
-      "title": "Personal data in AI apps",
-      "topic": "Logging, PII and what you should never store.",
-      "format": "Breakdown",
-      "tags": [
-        "AI security"
       ]
     },
     "2027-11-19": {
@@ -155,6 +155,14 @@
       ]
     },
     "2027-11-20": {
+      "title": "Personal data in AI apps",
+      "topic": "Logging, PII and what you should never store.",
+      "format": "Breakdown",
+      "tags": [
+        "AI security"
+      ]
+    },
+    "2027-11-21": {
       "title": "The open-source stack",
       "topic": "Ollama, llama.cpp and vLLM explained.",
       "format": "Breakdown",
@@ -162,7 +170,7 @@
         "Building with AI"
       ]
     },
-    "2027-11-21": {
+    "2027-11-22": {
       "title": "Open vs closed research",
       "topic": "Why labs stopped publishing, and who still does.",
       "format": "Breakdown",
@@ -170,7 +178,7 @@
         "Research frontier"
       ]
     },
-    "2027-11-22": {
+    "2027-11-23": {
       "title": "Securing RAG",
       "topic": "Poisoned documents and permission leaks in retrieval.",
       "format": "Breakdown",
@@ -178,7 +186,7 @@
         "AI security"
       ]
     },
-    "2027-11-23": {
+    "2027-11-24": {
       "title": "How inference servers work",
       "topic": "Batching, memory and serving models at scale.",
       "format": "Breakdown",
@@ -186,20 +194,12 @@
         "Building with AI"
       ]
     },
-    "2027-11-24": {
+    "2027-11-25": {
       "title": "Securing AI browsers",
       "topic": "Keeping computer-use agents safe.",
       "format": "Breakdown",
       "tags": [
         "AI security"
-      ]
-    },
-    "2027-11-25": {
-      "title": "AI product design patterns",
-      "topic": "Copilots, agents and assistants: which pattern fits.",
-      "format": "Breakdown",
-      "tags": [
-        "Building with AI"
       ]
     },
     "2027-11-26": {
@@ -211,6 +211,14 @@
       ]
     },
     "2027-11-27": {
+      "title": "AI product design patterns",
+      "topic": "Copilots, agents and assistants: which pattern fits.",
+      "format": "Breakdown",
+      "tags": [
+        "Building with AI"
+      ]
+    },
+    "2027-11-28": {
       "title": "AI bug bounties",
       "topic": "How labs pay people to find flaws.",
       "format": "Breakdown",
@@ -218,7 +226,7 @@
         "AI security"
       ]
     },
-    "2027-11-28": {
+    "2027-11-29": {
       "title": "A builder's security checklist",
       "topic": "The security basics every AI app needs before launch.",
       "format": "Breakdown",
@@ -226,17 +234,9 @@
         "Building with AI"
       ]
     },
-    "2027-11-29": {
+    "2027-11-30": {
       "title": "AI security standards",
       "topic": "NIST AI RMF and ISO 42001 in plain English.",
-      "format": "Breakdown",
-      "tags": [
-        "AI security"
-      ]
-    },
-    "2027-11-30": {
-      "title": "The future of AI security",
-      "topic": "Where attacks and defences are heading.",
       "format": "Breakdown",
       "tags": [
         "AI security"
