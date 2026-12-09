@@ -401,3 +401,4 @@ li.lead .job-side .btn { min-width: 112px; justify-content: center; }
 .reel .type { display: inline-flex; align-items: center; height: 20px; padding: 0 7px; font-size: 12px; border-radius: 2em; border: 1px solid var(--border); color: var(--muted); }
 .reel a { font-weight: 600; }
 .reel-hook { margin: 6px 0 2px; font-style: italic; }
+.gmail-link { display: block; text-align: center; margin-top: 4px; }

@@ -15,9 +15,12 @@ create table if not exists public.inbox_items (
   action text,
   due date,
   link text,
+  message_id text,
   done boolean not null default false,
   created_at timestamptz not null default now()
 );
+
+alter table public.inbox_items add column if not exists message_id text;
 
 alter table public.inbox_items enable row level security;
 
@@ -57,16 +60,17 @@ begin
   if uid is null then raise exception 'not allowed'; end if;
   if jsonb_typeof(items) <> 'array' or jsonb_array_length(items) > 100 then raise exception 'bad items'; end if;
   for it in select * from jsonb_array_elements(items) loop
-    insert into public.inbox_items (id, user_id, received_at, sender, company, subject, kind, summary, action, due, link)
+    insert into public.inbox_items (id, user_id, received_at, sender, company, subject, kind, summary, action, due, link, message_id)
     values (
       left(it->>'id', 200), uid, (it->>'received_at')::timestamptz,
       left(it->>'sender', 300), left(it->>'company', 200), left(it->>'subject', 500),
       left(it->>'kind', 40), left(it->>'summary', 2000), left(it->>'action', 1000),
-      nullif(it->>'due', '')::date, left(it->>'link', 500)
+      nullif(it->>'due', '')::date, left(it->>'link', 500), nullif(left(it->>'message_id', 500), '')
     )
     on conflict (id) do update set
       company = excluded.company, kind = excluded.kind, summary = excluded.summary,
-      action = excluded.action, due = excluded.due
+      action = excluded.action, due = excluded.due,
+      message_id = coalesce(excluded.message_id, public.inbox_items.message_id)
     where public.inbox_items.user_id = uid;
     n := n + 1;
   end loop;
