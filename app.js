@@ -989,12 +989,13 @@ const watchLeads = () => (state.leads?.watch || []).filter((l) => !tracked(l) &&
 const LEAD_SORTS = [["soon", "Closing soonest"], ["chance", "Best chance first"], ["fit", "Best fit first"], ["pay", "Highest pay"]];
 const isLondon = (l) => /london|\b(EC|WC)\d|\b(E|N|NW|SE|SW|W)\d{1,2}\b/i.test(l.location || "") && !/^remote/i.test(l.location || "");
 const leadPay = (l) => { const m = String(l.pay || "").replace(/,/g, "").match(/£(\d+)/g); return m ? Math.max(...m.map((x) => Number(x.slice(1)))) : 0; };
-const isApprenticeship = (l) => /apprentic|programme/i.test(l.kind || "");
+const LEAD_TYPES = [["all", "All"], ["startup", "Startups"], ["job", "Jobs"], ["internship", "Internships"]];
+const leadType = (l) => /intern|programme/i.test(l.kind || "") ? "internship" : /startup/i.test(l.kind || "") ? "startup" : "job";
+const leadTypeSel = () => { const t = (state.leadFilter || {}).type; return LEAD_TYPES.some(([v]) => v === t) ? t : "all"; };
 function shapeLeads(arr) {
   const f = state.leadFilter || {};
   let rows = arr.map((l, i) => [l, i]);
-  if (f.type === "apprenticeship") rows = rows.filter(([l]) => isApprenticeship(l));
-  if (f.type === "job") rows = rows.filter(([l]) => !isApprenticeship(l));
+  if (leadTypeSel() !== "all") rows = rows.filter(([l]) => leadType(l) === leadTypeSel());
   if (f.place === "london") rows = rows.filter(([l]) => isLondon(l));
   if (f.place === "outside") rows = rows.filter(([l]) => !isLondon(l));
   const s = f.sort || "soon";
@@ -1039,7 +1040,7 @@ function leadsPanel() {
     ${tab === "watch" ? `<p class="muted small">No open advert right now, but these firms regularly take on people without a degree. Get on their talent lists so you hear first.</p>` : ""}
     <div class="lead-controls">
       <label class="small">Sort <select id="lead-sort">${LEAD_SORTS.map(([v, n]) => `<option value="${v}" ${((state.leadFilter || {}).sort || "soon") === v ? "selected" : ""}>${n}</option>`).join("")}</select></label>
-      <div class="pager">${[["all", "All"], ["apprenticeship", "Apprenticeships"], ["job", "Jobs"]].map(([v, n]) => `<button class="btn btn-sm ${((state.leadFilter || {}).type || "all") === v ? "sel" : ""}" data-ltype="${v}">${n}</button>`).join("")}</div>
+      <div class="pager">${LEAD_TYPES.map(([v, n]) => `<button class="btn btn-sm ${leadTypeSel() === v ? "sel" : ""}" data-ltype="${v}">${n}</button>`).join("")}</div>
       <div class="pager">${[["all", "Anywhere"], ["london", "London"], ["outside", "Outside London"]].map(([v, n]) => `<button class="btn btn-sm ${((state.leadFilter || {}).place || "all") === v ? "sel" : ""}" data-lplace="${v}">${n}</button>`).join("")}</div>
     </div>
     ${(() => { const shown = shapeLeads(list); return shown.length ? `<ul class="jobs">${shown.map(([l, i]) => item(l, i, key)).join("")}</ul>` : `<p class="muted small">${list.length ? "Nothing matches these filters." : empty}</p>`; })()}
