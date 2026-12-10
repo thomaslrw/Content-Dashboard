@@ -1107,26 +1107,34 @@ function renderJobs() {
     .sort((a, b) => JOB_STATUSES.indexOf(a.status) - JOB_STATUSES.indexOf(b.status) || (b.updated || "").localeCompare(a.updated || ""));
   const attn = attentionItems();
   const editing = state.jobEdit === "new" ? null : state.jobs.find((j) => j.id === state.jobEdit);
+  if (!state.jobsTab) { try { state.jobsTab = localStorage.getItem("content-dashboard-jobs-tab-v1") || "pipeline"; } catch { state.jobsTab = "pipeline"; } }
+  const jt = state.jobsTab === "leads" ? "leads" : "pipeline";
+  const leadCount = openLeads().length;
+  const pipeCount = state.jobs.filter(active).length;
   el.innerHTML = `
     <div class="li-head news-head">
       <div><h2>Job applications</h2><p class="muted">Every role you're going for, what's due, and who to chase.</p></div>
       <button class="btn primary" id="job-add">Add application</button>
     </div>
+    <div class="pager jobs-tabs" role="tablist">
+      <button class="btn ${jt === "pipeline" ? "sel" : ""}" role="tab" aria-selected="${jt === "pipeline"}" data-jtab="pipeline">Pipeline <span class="muted small">${pipeCount}</span></button>
+      <button class="btn ${jt === "leads" ? "sel" : ""}" role="tab" aria-selected="${jt === "leads"}" data-jtab="leads">Job leads <span class="muted small">${leadCount}</span></button>
+    </div>
     ${state.jobsCloud === false && state.user ? `<p class="notice">Applications are only saved on this device until the jobs table is added in Supabase. Run <code>supabase/applications.sql</code> once to sync them.</p>` : ""}
+    ${state.jobEdit ? jobForm(editing) : ""}
+    ${jt === "leads" ? (leadsPanel() || `<div class="blankslate"><h3>No job leads right now</h3><p class="muted">New ones arrive twice a week.</p></div>`) : `
     <div class="stats job-stats">
       <div class="stat"><span class="stat-n">${count("To apply")}</span><span class="stat-l">To apply</span></div>
       <div class="stat"><span class="stat-n">${count("Applied")}</span><span class="stat-l">Applied</span></div>
       <div class="stat"><span class="stat-n">${count("Interview")}</span><span class="stat-l">Interviews</span></div>
       <div class="stat"><span class="stat-n">${count("Offer")}</span><span class="stat-l">Offers</span></div>
     </div>
-    ${state.jobEdit ? jobForm(editing) : ""}
     ${attn.length ? `<div class="card attn"><h3>Needs attention</h3><ul>${attn.map((a) => `<li><strong>${esc(a.j.company)}</strong> <span class="muted">${esc(a.j.role)}</span><br><span class="small">${esc(a.text)}</span></li>`).join("")}</ul></div>` : ""}
-    ${leadsPanel()}
     <div class="pager job-filter">${["Active", ...JOB_STATUSES, "All"].map((f) => `<button class="btn btn-sm ${f === filter ? "sel" : ""}" data-filter="${f}">${f}</button>`).join("")}</div>
     ${shown.length ? `<ul class="jobs">${shown.map(jobRow).join("")}</ul>` : `<div class="blankslate">
       <h3>${state.jobs.length ? "Nothing here" : "No applications yet"}</h3>
-      <p class="muted">${state.jobs.length ? "Try another filter." : "Add one yourself, or add a job lead above."}</p>
-    </div>`}`;
+      <p class="muted">${state.jobs.length ? "Try another filter." : "Add one yourself, or add one from the Job leads tab."}</p>
+    </div>`}`}`;
 
   const fresh = openLeads();
   const later = comingLeads();
@@ -1140,6 +1148,7 @@ function renderJobs() {
     upsertJob({ id: newId(), status: "To apply", company: l.company, role: l.role, kind: JOB_KINDS.includes(l.kind) ? l.kind : "Job", url: l.url, deadline: l.deadline || "", salary: l.pay || "", notes: [l.opens ? `Opens ${l.opens}` : "", l.when ? `Usually hires ${l.when}` : "", l.location, l.why, l.checked].filter(Boolean).join(". ") });
     renderJobs();
   };
+  el.querySelectorAll("[data-jtab]").forEach((b) => b.addEventListener("click", () => { state.jobsTab = b.dataset.jtab; try { localStorage.setItem("content-dashboard-jobs-tab-v1", state.jobsTab); } catch { /* storage unavailable */ } renderJobs(); }));
   el.querySelector(".leads")?.addEventListener("toggle", (e) => { state.leadsOpen = e.target.open; });
   const setLF = (k, v) => { state.leadFilter = { ...(state.leadFilter || {}), [k]: v }; try { localStorage.setItem("content-dashboard-lead-filter-v1", JSON.stringify(state.leadFilter)); } catch { /* storage unavailable */ } renderJobs(); };
   el.querySelector("#lead-sort")?.addEventListener("change", (e) => setLF("sort", e.target.value));
