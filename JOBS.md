@@ -6,6 +6,8 @@ A scheduled task refreshes `data/job-leads.json` twice a week (Monday and Thursd
 
 Any realistic entry route into tech or AI where ambition counts more than experience:
 
+**Tech companies only.** The employer must be a software, AI, fintech or other tech business. No retail store jobs (for example Apple Store), no energy-supplier or call-centre customer roles (for example Octopus Energy), and no jobs at non-tech companies even if the title sounds techy.
+
 - **Startup roles:** associate, implementation, solutions, customer success, support, operations, founder's associate, growth, marketing, product specialist or sales development, at AI and software startups.
 - **Jobs at established tech companies:** junior IT support, service desk, technical support, junior data or QA, customer success, sales development, growth and operations roles.
 - **Internships:** only those open to non-students and non-graduates.
@@ -24,6 +26,9 @@ Skip anything that needs a degree, high UCAS points, 2+ years' experience or a s
 - **Never list physical engineering roles** (maintenance, assembly, field engineering, lab technician, operations, mechanical or electrical trades). The candidate wants the tech side only.
 - **Entry-level IT jobs:** company careers pages and Lever, Greenhouse and Workable boards for junior IT support, service desk and technical support jobs in London and the Thames Valley. Glassdoor, Indeed and Reed searches help find them, but always link the employer's own live advert.
 - **Founder's associate and generalist roles:** Y Combinator's Work at a Startup, Welcome to the Jungle and startup careers pages.
+- **Investor job boards (Getro):** talent.seedcamp.com, talent.octopusventures.com, jobs.dawncapital.com, indexventures.getro.com, jobs.mmc.vc, jobs.kindredcapital.vc, jobs.firstminute.capital, jobs.accel.com and jobs.generalcatalyst.com. Each page's `/jobs?filter=<base64 JSON>` accepts `{"seniority":["entry_level"]}` (also `associate`, `internship`) and `{"job_functions":["Sales & Business Development"]}`. Read the jobs from the page's `__NEXT_DATA__`, keep London and UK ones, and add new companies' Ashby, Greenhouse or Lever slugs to the scanner.
+- **Y Combinator London jobs:** `https://www.ycombinator.com/jobs/location/london`. Roles marked "Any (new grads ok)" are the best starting point.
+- **Weekly newsletters:** London Startup Map, Londonmaxxing (freddievc.substack.com) and The Week In UK Startups list new London startup roles.
 
 ## Rules
 
