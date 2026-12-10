@@ -7,8 +7,13 @@
   <link rel="icon" type="image/png" href="img/favicon.png?v=__V__">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=__V__">
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#f6f8fa">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Caveat:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="preconnect" href="https://images.unsplash.com">
   <link rel="stylesheet" href="styles.css?v=__V__">
+  <link rel="stylesheet" href="theme.css?v=__V__">
 </head>
 <body>
   <header class="top">
@@ -51,6 +56,7 @@
   </header>
 
   <main class="wrap">
+    <section id="studio" class="studio" hidden></section>
     <section id="view-day" class="view" hidden></section>
     <section id="view-month" class="view" hidden></section>
     <section id="view-year" class="view" hidden></section>
@@ -79,5 +85,6 @@
   <script src="config.js?v=__V__"></script>
   <script src="vendor/supabase.js?v=__V__"></script>
   <script type="module" src="app.js?v=__V__"></script>
+  <script type="module" src="vision.js?v=__V__"></script>
 </body>
 </html>
