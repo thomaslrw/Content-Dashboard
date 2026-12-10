@@ -402,3 +402,6 @@ li.lead .job-side .btn { min-width: 112px; justify-content: center; }
 .reel a { font-weight: 600; }
 .reel-hook { margin: 6px 0 2px; font-style: italic; }
 .gmail-link { display: block; text-align: center; margin-top: 4px; }
+
+.jobs-tabs { margin: 4px 0 16px; }
+.jobs-tabs .btn .small { margin-left: 4px; }
