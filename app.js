@@ -1108,7 +1108,7 @@ function renderJobs() {
   const attn = attentionItems();
   const editing = state.jobEdit === "new" ? null : state.jobs.find((j) => j.id === state.jobEdit);
   if (!state.jobsTab) { try { state.jobsTab = localStorage.getItem("content-dashboard-jobs-tab-v1") || "pipeline"; } catch { state.jobsTab = "pipeline"; } }
-  const jt = state.jobsTab === "leads" ? "leads" : "pipeline";
+  const jt = ["leads", "interview"].includes(state.jobsTab) ? state.jobsTab : "pipeline";
   const leadCount = openLeads().length;
   const pipeCount = state.jobs.filter(active).length;
   el.innerHTML = `
@@ -1119,10 +1119,11 @@ function renderJobs() {
     <div class="pager jobs-tabs" role="tablist">
       <button class="btn ${jt === "pipeline" ? "sel" : ""}" role="tab" aria-selected="${jt === "pipeline"}" data-jtab="pipeline">Pipeline <span class="muted small">${pipeCount}</span></button>
       <button class="btn ${jt === "leads" ? "sel" : ""}" role="tab" aria-selected="${jt === "leads"}" data-jtab="leads">Job leads <span class="muted small">${leadCount}</span></button>
+      <button class="btn ${jt === "interview" ? "sel" : ""}" role="tab" aria-selected="${jt === "interview"}" data-jtab="interview">Interview trainer</button>
     </div>
     ${state.jobsCloud === false && state.user ? `<p class="notice">Applications are only saved on this device until the jobs table is added in Supabase. Run <code>supabase/applications.sql</code> once to sync them.</p>` : ""}
     ${state.jobEdit ? jobForm(editing) : ""}
-    ${jt === "leads" ? (leadsPanel() || `<div class="blankslate"><h3>No job leads right now</h3><p class="muted">New ones arrive twice a week.</p></div>`) : `
+    ${jt === "interview" ? `<div id="iv-trainer"></div>` : jt === "leads" ? (leadsPanel() || `<div class="blankslate"><h3>No job leads right now</h3><p class="muted">New ones arrive twice a week.</p></div>`) : `
     <div class="stats job-stats">
       <div class="stat"><span class="stat-n">${count("To apply")}</span><span class="stat-l">To apply</span></div>
       <div class="stat"><span class="stat-n">${count("Applied")}</span><span class="stat-l">Applied</span></div>
@@ -1136,6 +1137,7 @@ function renderJobs() {
       <p class="muted">${state.jobs.length ? "Try another filter." : "Add one yourself, or add one from the Job leads tab."}</p>
     </div>`}`}`;
 
+  if (jt === "interview" && window.InterviewTrainer) window.InterviewTrainer.mount(el.querySelector("#iv-trainer"));
   const fresh = openLeads();
   const later = comingLeads();
   const watch = watchLeads();
